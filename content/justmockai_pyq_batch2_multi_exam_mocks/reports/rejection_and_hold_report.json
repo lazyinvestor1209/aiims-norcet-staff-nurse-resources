@@ -1,0 +1,762 @@
+{
+  "rejectedDuplicates": [
+    {
+      "candidateId": "ssc-cgl:2024:23sep-s2:q002",
+      "matchedId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q016",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What will come in place of the question mark (?) in the following equation, if '+' and '−' are interchanged and '×' and '÷' are interchanged? 6408 × 8 + 27 − 15"
+    },
+    {
+      "candidateId": "ssc-cgl:2024:23sep-s2:q015",
+      "matchedId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q025",
+      "level": "exact",
+      "reason": "exact_text_match",
+      "candidateText": "The same operation(s) are followed in all the given number pairs except one. Find that odd number pair."
+    },
+    {
+      "candidateId": "ssc-cgl:2024:23sep-s2:q019",
+      "matchedId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q003",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Which of the following numbers will replace the question mark (?) in the given series? 81, 65, 50, ?, 23, 11"
+    },
+    {
+      "candidateId": "ssc-cgl:2024:23sep-s2:q022",
+      "matchedId": "ssc:cgl:2024:tier-1:2024-09-19:shift-01:q016",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What will come in place of the question mark (?) in the following equation if '+' and '−' are interchanged and '×' and '÷' are interchanged? 15 − 7 ÷ 4 + 36 × 9"
+    },
+    {
+      "candidateId": "ssc-cgl:2024:24sep-s1:q009",
+      "matchedId": "ssc-cgl:2024:24sep-s1:q004",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What will come in place of '?' if '+' and '÷' are interchanged and '×' and '−' are interchanged? 20 + 4 ÷ 2 × 3 − 6 = ?"
+    },
+    {
+      "candidateId": "ssc-cgl:2024:24sep-s1:q091",
+      "matchedId": "ssc-cgl:2024:24sep-s1:q083",
+      "level": "exact",
+      "reason": "exact_text_match",
+      "candidateText": "Select the INCORRECTLY spelt word."
+    },
+    {
+      "candidateId": "ssc-cgl:2024:17sep-s2:q014",
+      "matchedId": "ssc-cgl:2024:17sep-s2:q006",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "If '+' and '−' are interchanged and '×' and '÷' are interchanged: 31 ÷ 3 − 186 × 6 + 17 = ?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:24mar-s3:q033",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q004",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Evaluate: (-9) - (-56) ÷ (-8) + (-4) × 6"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:24mar-s3:q049",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q024",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What should come in place of '?' in the given series? 21, 22, 26, 35, 51, ?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:16mar-s1:q039",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q004",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Evaluate: (-9) - (-56) ÷ (-14) + (-4) × 7"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:16mar-s1:q046",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q041",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Which option follows the same operations as: 7 − 21 − 31 − 62 ; 9 − 27 − 37 − 74 ?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q001",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q003",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "20% of a number is more than 20% of 620 by 170. The number is:"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q008",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q073",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "There are 48 members in group A, 46 members in group B and 36 members in group C. Average amounts spent per member are ₹477, ₹236 and ₹348, respectively. The ov"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q058",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q066",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "A typist takes 40 minutes to type 2 pages. How long (in minutes) will he take to type 83 pages?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q067",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q004",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Evaluate: (-9) - (-56) ÷ (-14) + (-2) × 7"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q094",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q004",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Evaluate: 16 + 20 ÷ 5 - 3 × 3"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q023",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q100",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What should come in place of '?' in: 325, 200, 136, 109, 101, ?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q051",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q100",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What should come in place of '?' in: 56, 58, 61, 66, 73, ?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q071",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q025",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "12 is related to 66 following a certain logic. Following the same logic, 24 is related to 276. To which of the following is 10 related?"
+    },
+    {
+      "candidateId": "rrb-ntpc:2026:18mar-s2:q098",
+      "matchedId": "rrb-ntpc:2026:18mar-s2:q097",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "210 is related to 148; 185 is related to 123. To which is 125 related?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q051",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q100",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What should come in place of '?' in: 0, −2, −3, 8, 95, ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q057",
+      "matchedId": "ssc-cgl:2024:17sep-s2:q006",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "If '+' and '−' are interchanged and '×' and '÷' are interchanged: 36 × 6 − 2 ÷ 13 + 9 = ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q059",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q100",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What should come in place of '?' in: 264, 239, 216, 195, 176, ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q060",
+      "matchedId": "rrb-ntpc:2026:16mar-s1:q100",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What should come in place of '?' in: 131, 132, 135, 140, 147, ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:14dec-s2:q080",
+      "matchedId": "ssc-cgl:2024:17sep-s2:q006",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "If '+' and '−' are interchanged and '×' and '÷' are interchanged: 172 ÷ 4 + 183 × 3 − 164 = ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q012",
+      "matchedId": "ssc-cgl:2024:24sep-s1:q043",
+      "level": "exact",
+      "reason": "exact_text_match",
+      "candidateText": "Which of the following statements is correct?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q057",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q053",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What replaces '?' in: 115, 85, 60, 40, 25, ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q064",
+      "matchedId": "rrb-group-d:2025:14dec-s2:q064",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Select the set related like (25, 72, 194) and (32, 80, 224)."
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q068",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q053",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What replaces '?' in: 84, 86, 90, 92, 96, ?"
+    },
+    {
+      "candidateId": "rrb-group-d:2025:19dec-s1:q076",
+      "matchedId": "rrb-group-d:2025:14dec-s2:q063",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Refer to (Left) 1 9 9 7 7 5 6 4 3 3 3 1 5 9 7 9 4 9 1 2 5 7 9 5 8 5 2 (Right). How many even digits are immediately preceded by an odd digit AND followed by an "
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q004",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q053",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What replaces '?' in: 451, 460, 470, ?, 493, 506"
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q010",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q053",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What replaces '?' in: 567, 570, 575, 582, 591, ?"
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q017",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q071",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "If '+'↔'×' and '−'↔'÷': 51 ÷ 6 + 9 × 84 − 4 = ?"
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q043",
+      "matchedId": "rrb-ntpc:2026:24mar-s3:q004",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Evaluate: 16 + 12 ÷ 4 - 2 × 3"
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q065",
+      "matchedId": "ssc-cgl:2024:24sep-s1:q083",
+      "level": "exact",
+      "reason": "exact_text_match",
+      "candidateText": "Select the INCORRECTLY spelt word."
+    },
+    {
+      "candidateId": "ssc-gd:2025:21feb-s1:q072",
+      "matchedId": "ssc-cgl:2024:24sep-s1:q083",
+      "level": "exact",
+      "reason": "exact_text_match",
+      "candidateText": "Select the INCORRECTLY spelt word."
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q008",
+      "matchedId": "rrb-group-d:2025:14dec-s2:q058",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "Given: 567, 154, 264, 614, 328. Resultant if 3rd digit of highest number is added to 2nd digit of lowest number?"
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q014",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q071",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "If '+'↔'÷' and '−'↔'×': 243 + 9 × 4 − 19 ÷ 200 = ?"
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q024",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q053",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What replaces '?' in: 214, 201, 190, 181, 174, ?"
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q034",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q071",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "If '+'↔'−' and '×'↔'÷': 22 ÷ 11 × 11 + 50 − 32 = ?"
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q058",
+      "matchedId": "rrb-ntpc:2026:18mar-s2:q097",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "18 is related to 321; 13 is related to 166. To which is 25 related?"
+    },
+    {
+      "candidateId": "rrb-alp:2026:13feb-s1:q072",
+      "matchedId": "rrb-group-d:2025:19dec-s1:q053",
+      "level": "normalized",
+      "reason": "normalized_text_match",
+      "candidateText": "What replaces '?' in: 32, 40, 50, 58, 68, ?"
+    }
+  ],
+  "heldQuestions": {
+    "ssc-cgl:2024:tier-1:2024-09-23:shift-2": [
+      {
+        "id": "ssc-cgl:2024:23sep-s2:q003",
+        "questionNumber": 3,
+        "text": "Six letters V, C, R, E, X and Z are written on different faces of a dice. Two positions of this dice are shown in the figures below. Find the letter on the face opposite to C.",
+        "reason": "Missing dice figure in text source",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "X",
+          "R",
+          "V",
+          "Z"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:23sep-s2:q008",
+        "questionNumber": 8,
+        "text": "How many circles are there in the given figure?",
+        "reason": "Missing geometric figure in text source",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "11",
+          "10",
+          "13",
+          "12"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:23sep-s2:q009",
+        "questionNumber": 9,
+        "text": "Identify the option figure that when put in place of the question mark (?) will logically complete the series.",
+        "reason": "Missing figure-series images in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:23sep-s2:q012",
+        "questionNumber": 12,
+        "text": "Select the option figure that will replace the question mark (?) in the figure given below to complete the pattern.",
+        "reason": "Missing pattern image in text source",
+        "sourceAnswerIndex": 1,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:23sep-s2:q013",
+        "questionNumber": 13,
+        "text": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.",
+        "reason": "Missing mirror-image graphic in text source",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:23sep-s2:q014",
+        "questionNumber": 14,
+        "text": "Identify the figure given in the options which when put in place of ? will logically complete the series.",
+        "reason": "Missing figure-series images in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:23sep-s2:q016",
+        "questionNumber": 16,
+        "text": "A square sheet of paper is folded along the dotted line successively along the directions shown and is then punched in the last as shown. How would the paper look when unfolded?",
+        "reason": "Missing paper-folding diagram in text source",
+        "sourceAnswerIndex": 3,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:23sep-s2:q020",
+        "questionNumber": 20,
+        "text": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series: X _ _ Y _ X X _ _ X _ _",
+        "reason": "Ambiguous blank-count option formatting in source text",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "X X X Y X X",
+          "Y X X Y Y A",
+          "A X Y X X Y",
+          "Y X X Y Y X Y A X X"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:23sep-s2:q052",
+        "questionNumber": 52,
+        "text": "The following bar chart shows the year-wise percentage hike in the fuel price with respect to the previous year. In how many years did the fuel prices NOT rise?",
+        "reason": "Missing bar chart figure in text source",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "0",
+          "1",
+          "2",
+          "5"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:23sep-s2:q061",
+        "questionNumber": 61,
+        "text": "The following pie chart shows the percentage distribution of the expenditure incurred in publishing a book. If the expenditure on royalty be ₹43,500, what is the combined expenditure (in ₹) on transportation, binding and printing?",
+        "reason": "Missing pie chart figure in text source",
+        "sourceAnswerIndex": 3,
+        "sourceOptions": [
+          "1,97,900",
+          "1,79,400",
+          "1,79,900",
+          "1,47,900"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:23sep-s2:q062",
+        "questionNumber": 62,
+        "text": "The given pie-chart shows the percentage distribution of the expenditure incurred in publishing a book. What is the central angle of the sector corresponding to the expenditure incurred on binding?",
+        "reason": "Missing pie chart figure in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "78.8°",
+          "61.8°",
+          "82.8°",
+          "48.8°"
+        ]
+      }
+    ],
+    "ssc-cgl:2024:tier-1:2024-09-24:shift-1": [
+      {
+        "id": "ssc-cgl:2024:24sep-s1:q008",
+        "questionNumber": 8,
+        "text": "Which figure should replace the question mark (?) if the following series were to be continued?",
+        "reason": "Missing figure-series images in text source",
+        "sourceAnswerIndex": 1,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:24sep-s1:q010",
+        "questionNumber": 10,
+        "text": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+        "reason": "Missing figure-series images in text source",
+        "sourceAnswerIndex": 1,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:24sep-s1:q011",
+        "questionNumber": 11,
+        "text": "Six words 'Eat', 'Play', 'Cry', 'Sleep', 'Dance' and 'Run' are written on different faces of a dice. Two positions of this dice are shown. Find the word opposite to 'Eat'.",
+        "reason": "Missing dice figure in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Cry",
+          "Play",
+          "Dance",
+          "Sleep"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:24sep-s1:q014",
+        "questionNumber": 14,
+        "text": "Select the correct mirror image of the given figure when the mirror is placed at MN.",
+        "reason": "Missing mirror-image graphic in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:24sep-s1:q015",
+        "questionNumber": 15,
+        "text": "Select the correct mirror image of the given figure when the mirror is placed at MN.",
+        "reason": "Missing mirror-image graphic in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:24sep-s1:q016",
+        "questionNumber": 16,
+        "text": "Six letters M, N, O, P, Q and R are written on different faces of a dice. Two positions of this dice are shown. Find the letter opposite to O.",
+        "reason": "Missing dice figure in text source",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "R",
+          "M",
+          "Q",
+          "P"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:24sep-s1:q020",
+        "questionNumber": 20,
+        "text": "How many triangles are there in the figure given below?",
+        "reason": "Missing triangle-counting figure in text source",
+        "sourceAnswerIndex": 1,
+        "sourceOptions": [
+          "12",
+          "11",
+          "13",
+          "10"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:24sep-s1:q052",
+        "questionNumber": 52,
+        "text": "The below figure shows the estimated expenses of a family whose total estimated expenditure was ₹2,50,000. Actual electricity was 10% more and actual rent was 20% less. What was the total actual expenditure?",
+        "reason": "Missing pie chart figure in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "₹2,52,500",
+          "₹2,40,750",
+          "₹2,43,750",
+          "₹2,48,750"
+        ]
+      }
+    ],
+    "ssc-cgl:2024:tier-1:2024-09-17:shift-2": [
+      {
+        "id": "ssc-cgl:2024:17sep-s2:q001",
+        "questionNumber": 1,
+        "text": "Identify the figure given in the options which when put in place of '?' will logically complete the series.",
+        "reason": "Missing figure-series images in text source",
+        "sourceAnswerIndex": 3,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:17sep-s2:q007",
+        "questionNumber": 7,
+        "text": "Identify the figure given in the options which when put in place of '?' will logically complete the series.",
+        "reason": "Missing figure-series images in text source",
+        "sourceAnswerIndex": 3,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:17sep-s2:q016",
+        "questionNumber": 16,
+        "text": "How many squares are there in the given figure?",
+        "reason": "Missing square-counting figure in text source",
+        "sourceAnswerIndex": 1,
+        "sourceOptions": [
+          "17",
+          "20",
+          "18",
+          "19"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:17sep-s2:q018",
+        "questionNumber": 18,
+        "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+        "reason": "Missing paper-folding diagram in text source",
+        "sourceAnswerIndex": 3,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:17sep-s2:q021",
+        "questionNumber": 21,
+        "text": "A transparent sheet with a pattern is folded at the middle horizontal line. Identify how the pattern appears.",
+        "reason": "Missing transparent-sheet figure in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:17sep-s2:q022",
+        "questionNumber": 22,
+        "text": "Select the option figure in which the given figure (X) is embedded (rotation is NOT allowed).",
+        "reason": "Missing embedded-figure images in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:17sep-s2:q025",
+        "questionNumber": 25,
+        "text": "Select the option figure in which the given figure (X) is embedded (rotation is NOT allowed).",
+        "reason": "Missing embedded-figure images in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-cgl:2024:17sep-s2:q053",
+        "questionNumber": 53,
+        "text": "The given bar graph shows actual vs targeted production of electric cars from 2019 to 2022. Find the ratio of targeted production in 2021 & 2022 to total actual production from 2019 to 2022.",
+        "reason": "Missing bar graph figure in text source",
+        "sourceAnswerIndex": 3,
+        "sourceOptions": [
+          "32 : 25",
+          "25 : 36",
+          "36 : 25",
+          "25 : 32"
+        ]
+      }
+    ],
+    "rrb-ntpc:2026:cbt-1:2026-03-24:shift-3": [
+      {
+        "id": "rrb-ntpc:2026:24mar-s3:q076",
+        "questionNumber": 76,
+        "text": "Two parallel lines AB ∥ CD are cut by a transversal line PQ, as shown in the figure. If the angle ∠PMB=55° then find the angle ∠CNM.",
+        "reason": "Missing parallel-line transversal figure in text source",
+        "sourceAnswerIndex": 1,
+        "sourceOptions": [
+          "75°",
+          "125°",
+          "60°",
+          "55°"
+        ]
+      }
+    ],
+    "rrb-ntpc:2026:cbt-1:2026-03-16:shift-1": [],
+    "rrb-ntpc:2026:cbt-1:2026-03-18:shift-2": [
+      {
+        "id": "rrb-ntpc:2026:18mar-s2:q055",
+        "questionNumber": 55,
+        "text": "In the given figure, lines l, m, and n are parallel to one another. Find the value of x + y.",
+        "reason": "Missing parallel-line figure in text source",
+        "sourceAnswerIndex": 1,
+        "sourceOptions": [
+          "110°",
+          "100°",
+          "80°",
+          "130°"
+        ]
+      }
+    ],
+    "rrb-group-d:2025:cbt:2025-12-14:shift-2": [],
+    "rrb-group-d:2025:cbt:2025-12-19:shift-1": [],
+    "ssc-gd:2025:cbt:2025-02-21:shift-1": [
+      {
+        "id": "ssc-gd:2025:21feb-s1:q003",
+        "questionNumber": 3,
+        "text": "A dice has faces A, B, C, D, E, F. Two positions are shown. Select the letter opposite to C.",
+        "reason": "Missing dice figure in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "E",
+          "D",
+          "F",
+          "B"
+        ]
+      },
+      {
+        "id": "ssc-gd:2025:21feb-s1:q011",
+        "questionNumber": 11,
+        "text": "Select the option figure in which the given figure (X) is embedded as its part (rotation NOT allowed).",
+        "reason": "Missing embedded-figure image in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-gd:2025:21feb-s1:q014",
+        "questionNumber": 14,
+        "text": "Identify the figure given in the options that logically completes the series.",
+        "reason": "Missing figure-series images in text source",
+        "sourceAnswerIndex": 2,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-gd:2025:21feb-s1:q015",
+        "questionNumber": 15,
+        "text": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+        "reason": "Missing paper-folding diagram in text source",
+        "sourceAnswerIndex": 0,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      },
+      {
+        "id": "ssc-gd:2025:21feb-s1:q018",
+        "questionNumber": 18,
+        "text": "Select the Venn diagram that best illustrates the relationship between: Tiger, Monkey, Animals.",
+        "reason": "Missing Venn diagram option images in text source",
+        "sourceAnswerIndex": 1,
+        "sourceOptions": [
+          "Figure (A)",
+          "Figure (B)",
+          "Figure (C)",
+          "Figure (D)"
+        ]
+      }
+    ],
+    "rrb-alp:2026:cbt-1:2026-02-13:shift-1": []
+  },
+  "summary": {
+    "totalRejectedDuplicates": 42,
+    "totalHeld": 34
+  }
+}

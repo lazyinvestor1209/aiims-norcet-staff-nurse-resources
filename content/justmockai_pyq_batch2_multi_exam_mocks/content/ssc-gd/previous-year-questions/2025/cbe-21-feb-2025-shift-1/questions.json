@@ -1,0 +1,4719 @@
+[
+  {
+    "id": "ssc-gd:2025:21feb-s1:q001",
+    "chapterId": "reasoning",
+    "topicId": "alphabet-series",
+    "objective": "Complete repeating/shifting letter blanks",
+    "difficulty": "medium",
+    "text": "Select the combination of letters that when filled in the blanks makes the series logically complete: _BFKG_HMIF_OKHL_MJN_",
+    "options": [
+      "EFJRS",
+      "CDKQT",
+      "EDJQS",
+      "CFKRT"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Incorrect. Wrong.\n\nC. Correct. Blocks: EBFK | GDHM | IFJO | KHLQ | MJNS (letters +2, +2, +2, +2).\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "Wrong.",
+      "Wrong.",
+      "Blocks: EBFK | GDHM | IFJO | KHLQ | MJNS (letters +2, +2, +2, +2).",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 1,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q002",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Find code for unique letter P",
+    "difficulty": "easy",
+    "text": "In a certain code language, 'RATE' = '7532' and 'PART' = '6735'. How is 'P' coded?",
+    "options": [
+      "2",
+      "6",
+      "5",
+      "7"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. E.\n\nB. Correct. R, A, T share {7,5,3}; remaining 'P' in PART maps to 6.\n\nC. Incorrect. Shared.\n\nD. Incorrect. Shared.",
+    "optionRationales": [
+      "E.",
+      "R, A, T share {7,5,3}; remaining 'P' in PART maps to 6.",
+      "Shared.",
+      "Shared."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 2,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q005",
+    "chapterId": "reasoning",
+    "topicId": "alphabet-series",
+    "objective": "Extend +4/−2/−1 letter series",
+    "difficulty": "easy",
+    "text": "What replaces '?' in: EIK, IGJ, MEI, QCH, ?",
+    "options": [
+      "IUA",
+      "UAI",
+      "AUI",
+      "UAG"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Incorrect. Last letter wrong.\n\nC. Incorrect. Wrong.\n\nD. Correct. 1st +4 (Q+4=U), 2nd −2 (C−2=A), 3rd −1 (H−1=G) → UAG.",
+    "optionRationales": [
+      "Wrong.",
+      "Last letter wrong.",
+      "Wrong.",
+      "1st +4 (Q+4=U), 2nd −2 (C−2=A), 3rd −1 (H−1=G) → UAG."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 5,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q006",
+    "chapterId": "reasoning",
+    "topicId": "seating-arrangement",
+    "objective": "Circular 6-person seating",
+    "difficulty": "medium",
+    "text": "D, E, F, Q, R, S sit around a circular table facing centre. S immediately right of D. E second left of Q. Q immediately left of D. F third right of Q. How many between R and F from left of F?",
+    "options": [
+      "Three",
+      "Four",
+      "Two",
+      "One"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Source key confirms Three people (opposite F) sit between R and F.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Source key confirms Three people (opposite F) sit between R and F.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 6,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q007",
+    "chapterId": "reasoning",
+    "topicId": "analogy",
+    "objective": "Apply letter-number analogy",
+    "difficulty": "easy",
+    "text": "NT 6 is related to QR 1; FN 8 is related to IL 3. To which is JL 16 related?",
+    "options": [
+      "MM 11",
+      "NM 10",
+      "LJ 10",
+      "MJ 11"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Incorrect. Wrong.\n\nC. Incorrect. Wrong.\n\nD. Correct. 1st +3 (J+3=M), 2nd −2 (L−2=J), number −5 (16−5=11) → MJ 11.",
+    "optionRationales": [
+      "Wrong.",
+      "Wrong.",
+      "Wrong.",
+      "1st +3 (J+3=M), 2nd −2 (L−2=J), number −5 (16−5=11) → MJ 11."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 7,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q008",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Evaluate universal syllogism",
+    "difficulty": "easy",
+    "text": "All onions are potatoes. No potato is a tomato. No potato is a corn. Conclusions: (I) No onion is a tomato. (II) Some corns are tomatoes.",
+    "options": [
+      "Both follow",
+      "Only II follows",
+      "Only I follows",
+      "Neither follows"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. II invalid.\n\nB. Incorrect. II invalid.\n\nC. Correct. Onions ⊂ potatoes, disjoint from tomatoes ⇒ No onion is a tomato (I follows).\n\nD. Incorrect. I clearly follows.",
+    "optionRationales": [
+      "II invalid.",
+      "II invalid.",
+      "Onions ⊂ potatoes, disjoint from tomatoes ⇒ No onion is a tomato (I follows).",
+      "I clearly follows."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 8,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q009",
+    "chapterId": "reasoning",
+    "topicId": "alphabet-test",
+    "objective": "Count unchanged letters in reverse alphabetical sort",
+    "difficulty": "easy",
+    "text": "How many letters remain unchanged if ACTIVITY is arranged in reverse English alphabetical order?",
+    "options": [
+      "Three",
+      "Four",
+      "One",
+      "Two"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Overcounts.\n\nB. Incorrect. Overcounts.\n\nC. Incorrect. Undercounts.\n\nD. Correct. ACTIVITY vs YVTII TCA → positions of 'I' (pos 4) and 'T' (pos 3) match → Two.",
+    "optionRationales": [
+      "Overcounts.",
+      "Overcounts.",
+      "Undercounts.",
+      "ACTIVITY vs YVTII TCA → positions of 'I' (pos 4) and 'T' (pos 3) match → Two."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 9,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q012",
+    "chapterId": "reasoning",
+    "topicId": "seating-arrangement",
+    "objective": "Circular 7-person seating",
+    "difficulty": "medium",
+    "text": "A–G sit around a circular table facing centre. B third right of E. E second left of G. G immediately right of F, not neighbour of E. A immediately right of B; C immediately left of E. How many between D and B from left of D?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "One"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Source key confirms One person between D and B from left of D.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Source key confirms One person between D and B from left of D."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 12,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q013",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Find code for common word breakfast",
+    "difficulty": "easy",
+    "text": "'I eat breakfast' = 'hk mr lt' and 'breakfast is healthy' = 'xz hk bd'. Code for 'breakfast'?",
+    "options": [
+      "ft",
+      "hk",
+      "xz",
+      "mr"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Not present.\n\nB. Correct. 'hk' is the only code word shared by both sentences.\n\nC. Incorrect. Unique.\n\nD. Incorrect. Unique.",
+    "optionRationales": [
+      "Not present.",
+      "'hk' is the only code word shared by both sentences.",
+      "Unique.",
+      "Unique."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 13,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q016",
+    "chapterId": "reasoning",
+    "topicId": "analogy",
+    "objective": "Apply +3 constant letter shift",
+    "difficulty": "easy",
+    "text": "UHAR : XKDU :: SDWC : VGZF :: IMOS : ?",
+    "options": [
+      "MOSW",
+      "GQTU",
+      "LPRV",
+      "GORT"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Incorrect. Wrong.\n\nC. Correct. Each letter +3: I+3=L, M+3=P, O+3=R, S+3=V → LPRV.\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "Wrong.",
+      "Wrong.",
+      "Each letter +3: I+3=L, M+3=P, O+3=R, S+3=V → LPRV.",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 16,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q019",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Find odd letter cluster",
+    "difficulty": "easy",
+    "text": "Which one does NOT belong? BZC, NLO, QPR, PNQ",
+    "options": [
+      "BZC",
+      "NLO",
+      "QPR",
+      "PNQ"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. B−2=Z, Z+3=C.\n\nB. Incorrect. N−2=L, L+3=O.\n\nC. Correct. Q−1=P, P+2=R (breaks −2, +3 pattern).\n\nD. Incorrect. P−2=N, N+3=Q.",
+    "optionRationales": [
+      "B−2=Z, Z+3=C.",
+      "N−2=L, L+3=O.",
+      "Q−1=P, P+2=R (breaks −2, +3 pattern).",
+      "P−2=N, N+3=Q."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 19,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q020",
+    "chapterId": "reasoning",
+    "topicId": "blood-relations",
+    "objective": "Decode blood relation expression",
+    "difficulty": "easy",
+    "text": "A+B daughter, A−B brother, A×B wife, A÷B father. How is P related to T if 'P + Q × R − S ÷ T'?",
+    "options": [
+      "Mother's brother's daughter",
+      "Mother's brother's wife",
+      "Father's brother's daughter",
+      "Father's brother's wife"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. S is T's father.\n\nB. Incorrect. Wrong gender/gen.\n\nC. Correct. R is S's (T's father's) brother; P is R's daughter ⇒ Father's brother's daughter.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "S is T's father.",
+      "Wrong gender/gen.",
+      "R is S's (T's father's) brother; P is R's daughter ⇒ Father's brother's daughter.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 20,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q021",
+    "chapterId": "general-awareness",
+    "topicId": "appointments",
+    "objective": "Identify UT where Tamilisai Soundararajan was LG",
+    "difficulty": "easy",
+    "text": "Tamilisai Soundararajan was the Lieutenant Governor of which union territory before resigning to contest the 2024 Lok Sabha elections?",
+    "options": [
+      "Puducherry",
+      "Jammu and Kashmir",
+      "Lakshadweep",
+      "Ladakh"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. She served as LG of Puducherry (2021–2024).\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "She served as LG of Puducherry (2021–2024).",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 21,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q022",
+    "chapterId": "general-awareness",
+    "topicId": "physics",
+    "objective": "Describe energy at peak of vertical throw",
+    "difficulty": "easy",
+    "text": "An object is thrown upwards. At the highest point of its trajectory, its:",
+    "options": [
+      "potential energy is maximum",
+      "both KE and PE are maximum",
+      "kinetic energy is maximum",
+      "both KE and PE are zero"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Velocity (and KE) is zero at peak; PE = mgh is maximum.\n\nB. Incorrect. KE is zero.\n\nC. Incorrect. KE is zero.\n\nD. Incorrect. PE is maximum.",
+    "optionRationales": [
+      "Velocity (and KE) is zero at peak; PE = mgh is maximum.",
+      "KE is zero.",
+      "KE is zero.",
+      "PE is maximum."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 22,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q023",
+    "chapterId": "general-awareness",
+    "topicId": "ancient-india",
+    "objective": "Identify rulers who took Taxila from Parthians",
+    "difficulty": "easy",
+    "text": "Which group of people took over Taxila in north-western India from the Parthians in the 1st century AD?",
+    "options": [
+      "Kushanas",
+      "Indo-Greeks",
+      "Parthians",
+      "Shakas"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The Kushanas (Kujula Kadphises) displaced the Indo-Parthians at Taxila.\n\nB. Incorrect. Earlier.\n\nC. Incorrect. The outgoing rulers.\n\nD. Incorrect. Preceded Parthians.",
+    "optionRationales": [
+      "The Kushanas (Kujula Kadphises) displaced the Indo-Parthians at Taxila.",
+      "Earlier.",
+      "The outgoing rulers.",
+      "Preceded Parthians."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 23,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q024",
+    "chapterId": "general-awareness",
+    "topicId": "indian-economy",
+    "objective": "Identify Five-Year Plan tied to 20-Point Programme",
+    "difficulty": "easy",
+    "text": "Which Five-Year Plan's implementation was shifted to focus on the PM's 20-Point Programme during the Emergency?",
+    "options": [
+      "Fifth Plan",
+      "Fourth Plan",
+      "Sixth Plan",
+      "Third Plan"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Fifth Five-Year Plan (1974–1978/79) coincided with the Emergency and 20-Point Programme.\n\nB. Incorrect. 1969–74.\n\nC. Incorrect. 1980–85.\n\nD. Incorrect. 1961–66.",
+    "optionRationales": [
+      "Fifth Five-Year Plan (1974–1978/79) coincided with the Emergency and 20-Point Programme.",
+      "1969–74.",
+      "1980–85.",
+      "1961–66."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 24,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q025",
+    "chapterId": "general-awareness",
+    "topicId": "chemistry",
+    "objective": "Match chemical substances with properties",
+    "difficulty": "easy",
+    "text": "Match: A. Citric Acid, B. Quicklime, C. Common Salt, D. Bleaching Powder with 1. Basic, 2. NaCl, 3. Found in lemons/limes/oranges, 4. CaOCl₂.",
+    "options": [
+      "A-1, B-3, C-2, D-4",
+      "A-3, B-1, C-2, D-4",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-3, D-1"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Swapped A and B.\n\nB. Correct. Citric=3, Quicklime(CaO)=1, Salt=2, Bleaching powder=4.\n\nC. Incorrect. Swapped C and D.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Swapped A and B.",
+      "Citric=3, Quicklime(CaO)=1, Salt=2, Bleaching powder=4.",
+      "Swapped C and D.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 25,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q026",
+    "chapterId": "general-awareness",
+    "topicId": "appointments",
+    "objective": "Identify ADG ITBP appointed Aug 2024",
+    "difficulty": "easy",
+    "text": "Who was appointed as the Additional Director General (ADG) of ITBP in August 2024?",
+    "options": [
+      "Sanjeev Raina",
+      "Bhupesh Raina",
+      "Dheeraj Sudan",
+      "Dheeraj Pandey"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Sanjeev Raina was appointed ADG, ITBP in August 2024.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Sanjeev Raina was appointed ADG, ITBP in August 2024.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 26,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q027",
+    "chapterId": "general-awareness",
+    "topicId": "modern-india",
+    "objective": "Recall dominions created by 1947 Act",
+    "difficulty": "easy",
+    "text": "The Indian Independence Act of 1947 resulted in the partition of India into how many dominions?",
+    "options": [
+      "Three",
+      "Two",
+      "Four",
+      "One"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Two independent dominions: India and Pakistan.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Two independent dominions: India and Pakistan.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 27,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q028",
+    "chapterId": "general-awareness",
+    "topicId": "indian-polity",
+    "objective": "Identify rules governing Joint Sitting",
+    "difficulty": "easy",
+    "text": "The Joint Sitting of the Parliament is governed by the rules of ________.",
+    "options": [
+      "Lok Sabha",
+      "Special Rules mentioned by the Cabinet",
+      "State Legislative Assemblies",
+      "Rajya Sabha"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Governed by Rules of Procedure of the Lok Sabha (Article 118(3)).\n\nB. Incorrect. False.\n\nC. Incorrect. False.\n\nD. Incorrect. False.",
+    "optionRationales": [
+      "Governed by Rules of Procedure of the Lok Sabha (Article 118(3)).",
+      "False.",
+      "False.",
+      "False."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 28,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q029",
+    "chapterId": "general-awareness",
+    "topicId": "sports",
+    "objective": "Recall Panjab University medals at KIUG 2023",
+    "difficulty": "easy",
+    "text": "How many medals did Panjab University win at the Khelo India University Games 2023?",
+    "options": [
+      "57",
+      "51",
+      "65",
+      "69"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Panjab University topped KIUG 2023 with 69 medals.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Panjab University topped KIUG 2023 with 69 medals."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 29,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q030",
+    "chapterId": "general-awareness",
+    "topicId": "banking-finance",
+    "objective": "Identify cheque status tracking number",
+    "difficulty": "easy",
+    "text": "Which of the following numbers on the cheque should be noted to check its status?",
+    "options": [
+      "Cheque number",
+      "Last number on the cheque",
+      "IFSC",
+      "MICR number"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The 6-digit cheque number uniquely tracks a cheque's clearing status.\n\nB. Incorrect. Not standard.\n\nC. Incorrect. Identifies branch.\n\nD. Incorrect. Identifies bank/branch/city.",
+    "optionRationales": [
+      "The 6-digit cheque number uniquely tracks a cheque's clearing status.",
+      "Not standard.",
+      "Identifies branch.",
+      "Identifies bank/branch/city."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 30,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q031",
+    "chapterId": "general-awareness",
+    "topicId": "art-and-culture",
+    "objective": "Identify gharana of Balakrishnabuwa Ichalkaranjikar",
+    "difficulty": "easy",
+    "text": "Balakrishnabuwa Ichalkaranjikar was associated with which musical gharana?",
+    "options": [
+      "Patiala gharana",
+      "Kirana gharana",
+      "Jaipur-Atrauli gharana",
+      "Gwalior gharana"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Pioneer of Gwalior gharana in Maharashtra.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Pioneer of Gwalior gharana in Maharashtra."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 31,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q032",
+    "chapterId": "general-awareness",
+    "topicId": "art-and-culture",
+    "objective": "Locate Losar Shona Chuksam dance",
+    "difficulty": "easy",
+    "text": "The Kinnauris of ________ perform Losar Shona Chuksam, a Kinnauri dance.",
+    "options": [
+      "Madhya Pradesh",
+      "Himachal Pradesh",
+      "Arunachal Pradesh",
+      "Uttar Pradesh"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Kinnaur district is in Himachal Pradesh.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Kinnaur district is in Himachal Pradesh.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 32,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q033",
+    "chapterId": "general-awareness",
+    "topicId": "laws-and-acts",
+    "objective": "Identify 2005 rural right-to-work law",
+    "difficulty": "easy",
+    "text": "Which Indian labour law passed in 2005 guarantees the 'right to work' in rural areas?",
+    "options": [
+      "EPF & Miscellaneous Provisions Act",
+      "IIM Act",
+      "Citizenship Act",
+      "MGNREGA"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. 1952.\n\nB. Incorrect. 2017.\n\nC. Incorrect. 1955.\n\nD. Correct. MGNREGA guarantees 100 days of rural wage employment.",
+    "optionRationales": [
+      "1952.",
+      "2017.",
+      "1955.",
+      "MGNREGA guarantees 100 days of rural wage employment."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 33,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q034",
+    "chapterId": "general-awareness",
+    "topicId": "population-census",
+    "objective": "Identify youngest neighbour of India (2023)",
+    "difficulty": "easy",
+    "text": "As per 2023 statistics, which neighbouring country of India had the youngest population (lowest median age)?",
+    "options": [
+      "Sri Lanka",
+      "Nepal",
+      "Pakistan",
+      "Bangladesh"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Oldest among these.\n\nB. Incorrect. Older than Pakistan.\n\nC. Correct. Pakistan has the lowest median age among these neighbours (~20.6 years).\n\nD. Incorrect. Older than Pakistan.",
+    "optionRationales": [
+      "Oldest among these.",
+      "Older than Pakistan.",
+      "Pakistan has the lowest median age among these neighbours (~20.6 years).",
+      "Older than Pakistan."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 34,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q035",
+    "chapterId": "general-awareness",
+    "topicId": "indian-constitution",
+    "objective": "Identify right NOT a Fundamental Right",
+    "difficulty": "easy",
+    "text": "Which of the following is NOT considered a Fundamental Right under the Indian Constitution?",
+    "options": [
+      "Right to Privacy",
+      "Right to Equality",
+      "Right to Education",
+      "Right to Property"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Part of Article 21.\n\nB. Incorrect. Articles 14–18.\n\nC. Incorrect. Article 21A.\n\nD. Correct. Moved to Article 300A (legal right) by the 44th Amendment (1978).",
+    "optionRationales": [
+      "Part of Article 21.",
+      "Articles 14–18.",
+      "Article 21A.",
+      "Moved to Article 300A (legal right) by the 44th Amendment (1978)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 35,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q036",
+    "chapterId": "general-awareness",
+    "topicId": "awards-and-honours",
+    "objective": "Locate home state of Padma Shri Domar Singh Kunwar",
+    "difficulty": "easy",
+    "text": "Domar Singh Kunwar, awarded Padma Shri-2023 for theatrical dance (Nacha), is from which state?",
+    "options": [
+      "Jharkhand",
+      "Chhattisgarh",
+      "Assam",
+      "Manipur"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. From Chhattisgarh (Nacha folk theatre).\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "From Chhattisgarh (Nacha folk theatre).",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 36,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q037",
+    "chapterId": "general-awareness",
+    "topicId": "environment-ecology",
+    "objective": "Define ocean acidification",
+    "difficulty": "easy",
+    "text": "What is the process of ocean acidification?",
+    "options": [
+      "Neutralisation of ocean acidity",
+      "Rise in sea levels",
+      "Decrease in pH due to carbon dioxide absorption",
+      "Increase in ocean alkalinity"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Opposite.\n\nB. Incorrect. Thermal expansion/melting.\n\nC. Correct. Dissolved CO₂ forms carbonic acid, lowering ocean pH.\n\nD. Incorrect. Opposite.",
+    "optionRationales": [
+      "Opposite.",
+      "Thermal expansion/melting.",
+      "Dissolved CO₂ forms carbonic acid, lowering ocean pH.",
+      "Opposite."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 37,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q038",
+    "chapterId": "general-awareness",
+    "topicId": "international-affairs",
+    "objective": "Locate 141st IOC Session",
+    "difficulty": "easy",
+    "text": "PM Narendra Modi inaugurated the 141st International Olympic Committee (IOC) Session in which city?",
+    "options": [
+      "Hyderabad",
+      "New Delhi",
+      "Mumbai",
+      "Bengaluru"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Held at Jio World Centre, Mumbai (Oct 2023).\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Held at Jio World Centre, Mumbai (Oct 2023).",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 38,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q039",
+    "chapterId": "general-awareness",
+    "topicId": "art-and-culture",
+    "objective": "Locate Shigmo festival",
+    "difficulty": "easy",
+    "text": "Shigmo festival is celebrated in which of the following states?",
+    "options": [
+      "Goa",
+      "Himachal Pradesh",
+      "Gujarat",
+      "Haryana"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Shigmo is Goa's spring harvest/colour festival.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Shigmo is Goa's spring harvest/colour festival.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 39,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q040",
+    "chapterId": "general-awareness",
+    "topicId": "indian-economy",
+    "objective": "Identify major challenge of Third Five-Year Plan",
+    "difficulty": "easy",
+    "text": "What was a major challenge encountered during the Third Five-Year Plan (1961–1966)?",
+    "options": [
+      "The Indo-Pakistan War of 1965",
+      "Excessive focus on space research",
+      "Privatization of major industries",
+      "Overemphasis on urban development"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 1962 Sino-Indian war, 1965 Indo-Pak war, and severe droughts derailed the Third Plan.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "1962 Sino-Indian war, 1965 Indo-Pak war, and severe droughts derailed the Third Plan.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 40,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q041",
+    "chapterId": "mathematics",
+    "topicId": "time-speed-distance",
+    "objective": "Calculate overall average speed",
+    "difficulty": "easy",
+    "text": "Tirupati travels 120 km at 48 km/hr and another 180 km at 45 km/hr. Average speed (km/hr, 2 dp)?",
+    "options": [
+      "46.15",
+      "46.51",
+      "45.51",
+      "47.15"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Time = 2.5 + 4 = 6.5 hr. Avg = 300/6.5 = 46.15 km/hr.\n\nB. Incorrect. Slightly high.\n\nC. Incorrect. Too low.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Time = 2.5 + 4 = 6.5 hr. Avg = 300/6.5 = 46.15 km/hr.",
+      "Slightly high.",
+      "Too low.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 41,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q042",
+    "chapterId": "mathematics",
+    "topicId": "compound-interest",
+    "objective": "Split sum for equal compound amounts",
+    "difficulty": "medium",
+    "text": "Mahesh divides ₹1617 between Vijay and Ajay at 10% p.a. CI. Vijay's amount after 19 years equals Ajay's after 20 years. How much (₹) did Mahesh give to Vijay?",
+    "options": [
+      "870",
+      "697",
+      "847",
+      "770"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too low.\n\nC. Correct. Vijay/Ajay = 11/10 (sum 21). Vijay = (11/21)×1617 = ₹847.\n\nD. Incorrect. Ajay's share.",
+    "optionRationales": [
+      "Too high.",
+      "Too low.",
+      "Vijay/Ajay = 11/10 (sum 21). Vijay = (11/21)×1617 = ₹847.",
+      "Ajay's share."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 42,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q044",
+    "chapterId": "mathematics",
+    "topicId": "ratio-and-proportion",
+    "objective": "Adjust number to equal third proportional",
+    "difficulty": "easy",
+    "text": "Smallest number added to 40 so result is third proportional to 16 and 28?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "7"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 48.\n\nB. Correct. 28²/16 = 784/16 = 49. Add 49 − 40 = 9.\n\nC. Incorrect. 50.\n\nD. Incorrect. 47.",
+    "optionRationales": [
+      "48.",
+      "28²/16 = 784/16 = 49. Add 49 − 40 = 9.",
+      "50.",
+      "47."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 44,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q045",
+    "chapterId": "mathematics",
+    "topicId": "average",
+    "objective": "Find overlapping weight from pair averages",
+    "difficulty": "easy",
+    "text": "Avg weight of T, S, M is 45 kg. Avg of T, S is 43 kg; avg of S, M is 44 kg. Weight of S (kg)?",
+    "options": [
+      "54",
+      "59",
+      "39",
+      "49"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too high.\n\nC. Correct. S = (86 + 88) − 135 = 39 kg.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Too high.",
+      "Too high.",
+      "S = (86 + 88) − 135 = 39 kg.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 45,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q046",
+    "chapterId": "mathematics",
+    "topicId": "time-and-work",
+    "objective": "Alternating 3-worker cycle with negative work",
+    "difficulty": "medium",
+    "text": "Ajit (5 days) and Bimal (8 days) build; Chandan (12 days) destroys. Working 1 day each in order A, B, C... Days to complete work the first time?",
+    "options": [
+      "9 4/5",
+      "10 3/5",
+      "10 2/5",
+      "9 1/8"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too short.\n\nB. Correct. LCM=120: A=+24, B=+15, C=−10 (net +29 per 3 days). After 9 days: 87. Day 10 (A): 111. Day 11 (B): 9/15 = 3/5 day ⇒ 10 3/5 days.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Too short.",
+      "LCM=120: A=+24, B=+15, C=−10 (net +29 per 3 days). After 9 days: 87. Day 10 (A): 111. Day 11 (B): 9/15 = 3/5 day ⇒ 10 3/5 days.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 46,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q047",
+    "chapterId": "mathematics",
+    "topicId": "simplification",
+    "objective": "Evaluate nested brackets",
+    "difficulty": "easy",
+    "text": "Value of 79 − 2 × [10 + 8 × {16 − 8(6 − 5) × 2} ÷ 37]:",
+    "options": [
+      "49",
+      "59",
+      "69",
+      "63"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Inner brace = 16−16 = 0 ⇒ 79 − 2×10 = 59.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Inner brace = 16−16 = 0 ⇒ 79 − 2×10 = 59.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 47,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q048",
+    "chapterId": "mathematics",
+    "topicId": "simplification",
+    "objective": "Evaluate nested brackets",
+    "difficulty": "easy",
+    "text": "Value of [(16 ÷ 8) × {40/2 + 11/6 × (8 − 2)}]:",
+    "options": [
+      "78",
+      "62",
+      "76",
+      "68"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. 2 × {20 + 11} = 2 × 31 = 62.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "2 × {20 + 11} = 2 × 31 = 62.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 48,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q049",
+    "chapterId": "mathematics",
+    "topicId": "simple-interest",
+    "objective": "Find principal from SI",
+    "difficulty": "easy",
+    "text": "SI is ₹540 for 4 years at 2% p.a. Principal amount (₹)?",
+    "options": [
+      "6745",
+      "6743",
+      "6750",
+      "6755"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. P = (540×100)/(4×2) = ₹6750.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "P = (540×100)/(4×2) = ₹6750.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 49,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q050",
+    "chapterId": "mathematics",
+    "topicId": "ratio-and-proportion",
+    "objective": "Compute ratio of two third proportionals",
+    "difficulty": "easy",
+    "text": "T1 and T2 are third proportionals to (16, 36) and (24, 60). Ratio T1 : T2?",
+    "options": [
+      "20 : 33",
+      "32 : 41",
+      "27 : 50",
+      "14 : 19"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. T1 = 36²/16 = 81; T2 = 60²/24 = 150. 81:150 = 27:50.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "T1 = 36²/16 = 81; T2 = 60²/24 = 150. 81:150 = 27:50.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 50,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q051",
+    "chapterId": "mathematics",
+    "topicId": "compound-interest",
+    "objective": "Split wealth for equal CI amounts at age 24",
+    "difficulty": "medium",
+    "text": "Atul divides ₹24,600 between Baban (11 yrs) and Rakesh (12 yrs) at 5% CI so both get equal amounts at age 24. Rakesh's initial share (₹)?",
+    "options": [
+      "12600",
+      "11750",
+      "12000",
+      "12950"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Rakesh compounds 12 yr, Baban 13 yr ⇒ Rakesh/Baban = 1.05 = 21/20 (sum 41). Rakesh = (21/41)×24600 = ₹12,600.\n\nB. Incorrect. Too low.\n\nC. Incorrect. Baban's share.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Rakesh compounds 12 yr, Baban 13 yr ⇒ Rakesh/Baban = 1.05 = 21/20 (sum 41). Rakesh = (21/41)×24600 = ₹12,600.",
+      "Too low.",
+      "Baban's share.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 51,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q052",
+    "chapterId": "mathematics",
+    "topicId": "hcf-and-lcm",
+    "objective": "Find HCF of three integers",
+    "difficulty": "easy",
+    "text": "The greatest number that divides 210, 1245 and 2160 is:",
+    "options": [
+      "20",
+      "15",
+      "25",
+      "10"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Does not divide 1245.\n\nB. Correct. HCF(210, 1245, 2160) = 15.\n\nC. Incorrect. Does not divide 210.\n\nD. Incorrect. Does not divide 1245.",
+    "optionRationales": [
+      "Does not divide 1245.",
+      "HCF(210, 1245, 2160) = 15.",
+      "Does not divide 210.",
+      "Does not divide 1245."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 52,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q053",
+    "chapterId": "mathematics",
+    "topicId": "profit-and-loss",
+    "objective": "Calculate banana count for target profit",
+    "difficulty": "medium",
+    "text": "50 bananas sold for ₹160 at 20% loss. How many bananas should be sold for ₹1,540 to make 10% profit?",
+    "options": [
+      "320",
+      "300",
+      "360",
+      "350"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Too low.\n\nB. Incorrect. Too low.\n\nC. Incorrect. Too high.\n\nD. Correct. CP each = ₹4. SP each (10% gain) = ₹4.40. Count = 1540/4.40 = 350.",
+    "optionRationales": [
+      "Too low.",
+      "Too low.",
+      "Too high.",
+      "CP each = ₹4. SP each (10% gain) = ₹4.40. Count = 1540/4.40 = 350."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 53,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q054",
+    "chapterId": "mathematics",
+    "topicId": "profit-and-loss",
+    "objective": "Calculate dishonest weight profit%",
+    "difficulty": "easy",
+    "text": "A dishonest shopkeeper sells at CP using a weight 48% less than marked. Profit%?",
+    "options": [
+      "91 4/13%",
+      "94 8/13%",
+      "93 5/13%",
+      "92 4/13%"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. (48/52) × 100 = 1200/13 = 92 4/13%.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "(48/52) × 100 = 1200/13 = 92 4/13%."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 54,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q055",
+    "chapterId": "mathematics",
+    "topicId": "profit-and-loss",
+    "objective": "Calculate markup% for target gain and discount",
+    "difficulty": "easy",
+    "text": "What % above CP should an article be marked to gain 25% after allowing 20% discount?",
+    "options": [
+      "65.25%",
+      "36.25%",
+      "63.25%",
+      "56.25%"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too low.\n\nC. Incorrect. Too high.\n\nD. Correct. MP/CP = 125/80 = 1.5625 ⇒ 56.25% above CP.",
+    "optionRationales": [
+      "Too high.",
+      "Too low.",
+      "Too high.",
+      "MP/CP = 125/80 = 1.5625 ⇒ 56.25% above CP."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 55,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q056",
+    "chapterId": "mathematics",
+    "topicId": "average",
+    "objective": "Find average weight of remaining students",
+    "difficulty": "easy",
+    "text": "50 students; avg weight of 39 is 32 kg; overall avg is 34 kg. Avg weight of remaining 11 students (2 dp)?",
+    "options": [
+      "42.18",
+      "41.09",
+      "40.19",
+      "43.08"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too high.\n\nB. Correct. (1700 − 1248)/11 = 452/11 = 41.09 kg.\n\nC. Incorrect. Too low.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Too high.",
+      "(1700 − 1248)/11 = 452/11 = 41.09 kg.",
+      "Too low.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 56,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q057",
+    "chapterId": "mathematics",
+    "topicId": "time-speed-distance",
+    "objective": "Find normal time from fraction-speed delay",
+    "difficulty": "easy",
+    "text": "At 1/4 normal speed, Bhanu is 51 minutes late. Normal travel time (minutes)?",
+    "options": [
+      "12",
+      "17",
+      "20",
+      "15"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too low.\n\nB. Correct. Time becomes 4t ⇒ extra 3t = 51 ⇒ t = 17 min.\n\nC. Incorrect. Too high.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "Too low.",
+      "Time becomes 4t ⇒ extra 3t = 51 ⇒ t = 17 min.",
+      "Too high.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 57,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q058",
+    "chapterId": "mathematics",
+    "topicId": "percentage",
+    "objective": "Compute consumption reduction for expenditure cap",
+    "difficulty": "easy",
+    "text": "Petrol price rises 50%. By what % must consumption drop so expenditure rises only 32%?",
+    "options": [
+      "8%",
+      "12%",
+      "88%",
+      "95%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too low.\n\nB. Correct. 1.5 × C = 1.32 ⇒ C = 0.88 ⇒ 12% reduction.\n\nC. Incorrect. Remaining %, not drop.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Too low.",
+      "1.5 × C = 1.32 ⇒ C = 0.88 ⇒ 12% reduction.",
+      "Remaining %, not drop.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 58,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q059",
+    "chapterId": "mathematics",
+    "topicId": "mensuration-2d",
+    "objective": "Find triangle base from area and ratio",
+    "difficulty": "easy",
+    "text": "Area of a triangle is 250 cm². Base : height = 5 : 4. Length of base?",
+    "options": [
+      "40 cm",
+      "50 cm",
+      "20 cm",
+      "25 cm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too high.\n\nC. Incorrect. Height.\n\nD. Correct. ½(5k)(4k) = 10k² = 250 ⇒ k=5 ⇒ base = 25 cm.",
+    "optionRationales": [
+      "Too high.",
+      "Too high.",
+      "Height.",
+      "½(5k)(4k) = 10k² = 250 ⇒ k=5 ⇒ base = 25 cm."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 59,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q060",
+    "chapterId": "mathematics",
+    "topicId": "mensuration-2d",
+    "objective": "Compute breadth decrease for constant area",
+    "difficulty": "easy",
+    "text": "Length of rectangle rises 15%. Percentage decrease in breadth to keep area constant (2 dp)?",
+    "options": [
+      "66.67%",
+      "86.96%",
+      "13.04%",
+      "23.33%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Remaining %.\n\nC. Correct. (15/115) × 100 = 13.04%.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Too high.",
+      "Remaining %.",
+      "(15/115) × 100 = 13.04%.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 60,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q061",
+    "chapterId": "english",
+    "topicId": "pronouns",
+    "objective": "Select possessive pronoun matching 'our'",
+    "difficulty": "easy",
+    "text": "Fill in the blank: Fungi are tiny organisms found everywhere—in nature, in our homes and even in and on _______ bodies.",
+    "options": [
+      "your",
+      "their",
+      "my",
+      "our"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Inconsistent with 'our homes'.\n\nB. Incorrect. Inconsistent.\n\nC. Incorrect. Inconsistent.\n\nD. Correct. Parallel with 'our homes': 'our bodies'.",
+    "optionRationales": [
+      "Inconsistent with 'our homes'.",
+      "Inconsistent.",
+      "Inconsistent.",
+      "Parallel with 'our homes': 'our bodies'."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 61,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q062",
+    "chapterId": "english",
+    "topicId": "prepositions",
+    "objective": "Choose correct preposition for comment",
+    "difficulty": "easy",
+    "text": "Substitute 'by my friends' posts': I always make sure to like and comment by my friends' posts.",
+    "options": [
+      "in my friends' posts",
+      "on my friends' posts",
+      "of my friends' posts",
+      "around my friends' posts"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Correct collocation: 'comment on'.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Correct collocation: 'comment on'.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 62,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q063",
+    "chapterId": "english",
+    "topicId": "sentence-improvement",
+    "objective": "Choose best substitute for 'deeper understanding'",
+    "difficulty": "easy",
+    "text": "Substitute 'deeper understanding': Personal growth involves self-reflection and resilience, leading to a deeper understanding of oneself.",
+    "options": [
+      "compoundable knowledge",
+      "thorough analysis",
+      "expanded aware",
+      "shallow idea"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Unnatural.\n\nB. Correct. Closest meaningful substitute among the options.\n\nC. Incorrect. Ungrammatical.\n\nD. Incorrect. Opposite.",
+    "optionRationales": [
+      "Unnatural.",
+      "Closest meaningful substitute among the options.",
+      "Ungrammatical.",
+      "Opposite."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 63,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q064",
+    "chapterId": "english",
+    "topicId": "antonyms",
+    "objective": "Select antonym of Sagacious",
+    "difficulty": "easy",
+    "text": "Select the most appropriate ANTONYM of: Sagacious",
+    "options": [
+      "Discerning",
+      "Sensible",
+      "Obtuse",
+      "Sage"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Synonym.\n\nB. Incorrect. Synonym.\n\nC. Correct. Obtuse means slow to understand/unwise (antonym of sagacious).\n\nD. Incorrect. Synonym.",
+    "optionRationales": [
+      "Synonym.",
+      "Synonym.",
+      "Obtuse means slow to understand/unwise (antonym of sagacious).",
+      "Synonym."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 64,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q066",
+    "chapterId": "english",
+    "topicId": "synonyms",
+    "objective": "Select synonym of Exquisite",
+    "difficulty": "easy",
+    "text": "Select the most appropriate synonym of: Exquisite",
+    "options": [
+      "Rough",
+      "Beautiful",
+      "Ordinary",
+      "Crude"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Antonym.\n\nB. Correct. Exquisite means intensely beautiful or delicate.\n\nC. Incorrect. Antonym.\n\nD. Incorrect. Antonym.",
+    "optionRationales": [
+      "Antonym.",
+      "Exquisite means intensely beautiful or delicate.",
+      "Antonym.",
+      "Antonym."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 66,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q067",
+    "chapterId": "english",
+    "topicId": "antonyms",
+    "objective": "Select antonym of Prudent",
+    "difficulty": "easy",
+    "text": "Select the most appropriate ANTONYM of: Prudent",
+    "options": [
+      "Probable",
+      "Sensible",
+      "Careful",
+      "Unwise"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Unrelated.\n\nB. Incorrect. Synonym.\n\nC. Incorrect. Synonym.\n\nD. Correct. Unwise is the antonym of prudent.",
+    "optionRationales": [
+      "Unrelated.",
+      "Synonym.",
+      "Synonym.",
+      "Unwise is the antonym of prudent."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 67,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q068",
+    "chapterId": "english",
+    "topicId": "idioms-and-phrases",
+    "objective": "Interpret idiom",
+    "difficulty": "easy",
+    "text": "Meaning of the idiom: Never judge a book by its cover",
+    "options": [
+      "Appearances can be deceiving.",
+      "Judge people by possessions.",
+      "Beautiful things are always valuable.",
+      "First impressions are always accurate."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Outward appearance doesn't always reflect true value or character.\n\nB. Incorrect. Opposite.\n\nC. Incorrect. False.\n\nD. Incorrect. Opposite.",
+    "optionRationales": [
+      "Outward appearance doesn't always reflect true value or character.",
+      "Opposite.",
+      "False.",
+      "Opposite."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 68,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q069",
+    "chapterId": "english",
+    "topicId": "antonyms",
+    "objective": "Select antonym of upbraiding",
+    "difficulty": "easy",
+    "text": "Select the ANTONYM of 'upbraiding': I found my neighbour frequently upbraiding his 5-year-old son for being playful all the time.",
+    "options": [
+      "beating",
+      "criticising",
+      "extolling",
+      "blaming"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Negative.\n\nB. Incorrect. Synonym.\n\nC. Correct. Extolling means praising enthusiastically (antonym of scolding/upbraiding).\n\nD. Incorrect. Synonym.",
+    "optionRationales": [
+      "Negative.",
+      "Synonym.",
+      "Extolling means praising enthusiastically (antonym of scolding/upbraiding).",
+      "Synonym."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 69,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q070",
+    "chapterId": "english",
+    "topicId": "spotting-errors",
+    "objective": "Spot comparative error farther/further",
+    "difficulty": "easy",
+    "text": "Identify the segment with an error: (1) The beauty pageant has / (2) been postponed farther due to / (3) limited representation coming / (4) from other states.",
+    "options": [
+      "Segment 4",
+      "Segment 1",
+      "Segment 2",
+      "Segment 3"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Correct.\n\nB. Incorrect. Correct.\n\nC. Correct. Use 'further' (additional time/degree), not 'farther' (physical distance).\n\nD. Incorrect. Correct.",
+    "optionRationales": [
+      "Correct.",
+      "Correct.",
+      "Use 'further' (additional time/degree), not 'farther' (physical distance).",
+      "Correct."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 70,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q071",
+    "chapterId": "english",
+    "topicId": "spotting-errors",
+    "objective": "Spot adverb error good/well",
+    "difficulty": "easy",
+    "text": "Identify the part with an error: I am happy / to know that / her brother speaks German good.",
+    "options": [
+      "her brother speaks German good.",
+      "I am happy",
+      "No error.",
+      "to know that"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Should use adverb 'well', not adjective 'good'.\n\nB. Incorrect. Correct.\n\nC. Incorrect. Has error.\n\nD. Incorrect. Correct.",
+    "optionRationales": [
+      "Should use adverb 'well', not adjective 'good'.",
+      "Correct.",
+      "Has error.",
+      "Correct."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 71,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q073",
+    "chapterId": "english",
+    "topicId": "fill-in-the-blanks",
+    "objective": "Choose context-fit adjective",
+    "difficulty": "easy",
+    "text": "Fill in the blank: Most of the students in the first year were unable to score good marks due to their __________ nature.",
+    "options": [
+      "deliberate",
+      "enthusiastic",
+      "concerned",
+      "nonchalant"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Wrong sense.\n\nB. Incorrect. Opposite.\n\nC. Incorrect. Opposite.\n\nD. Correct. Nonchalant (indifferent/casual) explains poor scores.",
+    "optionRationales": [
+      "Wrong sense.",
+      "Opposite.",
+      "Opposite.",
+      "Nonchalant (indifferent/casual) explains poor scores."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 73,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q074",
+    "chapterId": "english",
+    "topicId": "tenses",
+    "objective": "Choose past tense verb",
+    "difficulty": "easy",
+    "text": "Fill in the blank: They _________ a problem with the internet connection, but it's fixed now.",
+    "options": [
+      "have",
+      "had",
+      "do",
+      "make"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Present tense clashes with 'fixed now'.\n\nB. Correct. Simple past 'had' fits a resolved issue.\n\nC. Incorrect. Wrong verb.\n\nD. Incorrect. Wrong verb.",
+    "optionRationales": [
+      "Present tense clashes with 'fixed now'.",
+      "Simple past 'had' fits a resolved issue.",
+      "Wrong verb.",
+      "Wrong verb."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 74,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q075",
+    "chapterId": "english",
+    "topicId": "antonyms",
+    "objective": "Select antonym of Brazen",
+    "difficulty": "easy",
+    "text": "Select the most appropriate ANTONYM of: Brazen",
+    "options": [
+      "Distinct",
+      "Timid",
+      "Anxious",
+      "Concerned"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Unrelated.\n\nB. Correct. Timid (shy/lack of boldness) is the antonym of brazen.\n\nC. Incorrect. Unrelated.\n\nD. Incorrect. Unrelated.",
+    "optionRationales": [
+      "Unrelated.",
+      "Timid (shy/lack of boldness) is the antonym of brazen.",
+      "Unrelated.",
+      "Unrelated."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 75,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q076",
+    "chapterId": "english",
+    "topicId": "cloze-test",
+    "objective": "Select relative pronoun for blank 1",
+    "difficulty": "medium",
+    "text": "Cloze (plastic waste passage): Plastic products, (1) _______ are often designed for single use, contribute to massive amounts of waste...",
+    "options": [
+      "whose",
+      "which",
+      "where",
+      "when"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Possessive.\n\nB. Correct. 'which' introduces the non-defining relative clause referring to plastic products.\n\nC. Incorrect. Place.\n\nD. Incorrect. Time.",
+    "optionRationales": [
+      "Possessive.",
+      "'which' introduces the non-defining relative clause referring to plastic products.",
+      "Place.",
+      "Time."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 76,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q077",
+    "chapterId": "english",
+    "topicId": "cloze-test",
+    "objective": "Select preposition for duration blank 2",
+    "difficulty": "medium",
+    "text": "Cloze: ...persist in landfills and oceans (2) _______ hundreds of years.",
+    "options": [
+      "across",
+      "since",
+      "among",
+      "for"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Used with starting point.\n\nC. Incorrect. Incorrect.\n\nD. Correct. 'for' expresses duration of time.",
+    "optionRationales": [
+      "Incorrect.",
+      "Used with starting point.",
+      "Incorrect.",
+      "'for' expresses duration of time."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 77,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q078",
+    "chapterId": "english",
+    "topicId": "cloze-test",
+    "objective": "Select correlative conjunction for blank 3",
+    "difficulty": "medium",
+    "text": "Cloze: ...posing risks to (3) _______ wildlife and humans.",
+    "options": [
+      "because",
+      "yet",
+      "both",
+      "but"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Correlative pair 'both ... and'.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Correlative pair 'both ... and'.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 78,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q079",
+    "chapterId": "english",
+    "topicId": "cloze-test",
+    "objective": "Select noun form for blank 4",
+    "difficulty": "medium",
+    "text": "Cloze: The (4) _______ of plastic is overshadowed by its long-term environmental costs...",
+    "options": [
+      "conveniency",
+      "conveniences",
+      "conveniently",
+      "convenience"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Archaic.\n\nB. Incorrect. Plural clashes with 'is'.\n\nC. Incorrect. Adverb.\n\nD. Correct. Uncountable singular noun 'convenience' fits 'The ... of plastic is'.",
+    "optionRationales": [
+      "Archaic.",
+      "Plural clashes with 'is'.",
+      "Adverb.",
+      "Uncountable singular noun 'convenience' fits 'The ... of plastic is'."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 79,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q080",
+    "chapterId": "english",
+    "topicId": "cloze-test",
+    "objective": "Select indefinite article for blank 5",
+    "difficulty": "medium",
+    "text": "Cloze: Addressing plastic usage requires (5) _______ collective effort to adopt more eco-friendly practices...",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "No article required"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Specific; not yet defined.\n\nB. Incorrect. Consonant sound /k/.\n\nC. Correct. 'a collective effort' uses indefinite article 'a'.\n\nD. Incorrect. Countable singular noun needs an article.",
+    "optionRationales": [
+      "Specific; not yet defined.",
+      "Consonant sound /k/.",
+      "'a collective effort' uses indefinite article 'a'.",
+      "Countable singular noun needs an article."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": false,
+      "hindiTranslationStatus": "not_applicable"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 80,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q081",
+    "chapterId": "hindi",
+    "topicId": "shabd-chayan",
+    "objective": "रेखांकित शब्द का उपयुक्त विकल्प चुनें",
+    "difficulty": "easy",
+    "text": "रेखांकित शब्द के स्थान पर सर्वोचित विकल्प चुनिए: आज के नेताओं और स्वतंत्रता प्राप्ति के पहले के नेताओं की कोई बराबरी नहीं हो सकती। (रेखांकित: बराबरी)",
+    "options": [
+      "सरलता",
+      "समीपता",
+      "तुलना",
+      "सहायता"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. अर्थ मेल नहीं खाता।\n\nB. Incorrect. अर्थ मेल नहीं खाता।\n\nC. Correct. दो वर्गों के गुणों की 'तुलना' सर्वाधिक उपयुक्त है।\n\nD. Incorrect. अर्थ मेल नहीं खाता।",
+    "optionRationales": [
+      "अर्थ मेल नहीं खाता।",
+      "अर्थ मेल नहीं खाता।",
+      "दो वर्गों के गुणों की 'तुलना' सर्वाधिक उपयुक्त है।",
+      "अर्थ मेल नहीं खाता।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 81,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q082",
+    "chapterId": "hindi",
+    "topicId": "vilom-shabd",
+    "objective": "सरस शब्द का विलोम पहचानें",
+    "difficulty": "easy",
+    "text": "'सरस' शब्द का विलोम शब्द क्या होगा?",
+    "options": [
+      "नीरस",
+      "रसिक",
+      "कठोर",
+      "सरल"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'सरस' (रसयुक्त) का सही विलोम 'नीरस' (रसहीन) है।\n\nB. Incorrect. समानार्थी भाव।\n\nC. Incorrect. कोमल का विलोम।\n\nD. Incorrect. कठिन का विलोम।",
+    "optionRationales": [
+      "'सरस' (रसयुक्त) का सही विलोम 'नीरस' (रसहीन) है।",
+      "समानार्थी भाव।",
+      "कोमल का विलोम।",
+      "कठिन का विलोम।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 82,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q083",
+    "chapterId": "hindi",
+    "topicId": "vilom-shabd",
+    "objective": "होनी का विलोम चुनें",
+    "difficulty": "easy",
+    "text": "निम्न में से 'होनी' का विलोम है-",
+    "options": [
+      "असत्य",
+      "अनहोनी",
+      "अहोनी",
+      "होनहार"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. सत्य का विलोम।\n\nB. Correct. 'होनी' का मानक विलोम 'अनहोनी' है।\n\nC. Incorrect. अमानक रूप।\n\nD. Incorrect. असंगत।",
+    "optionRationales": [
+      "सत्य का विलोम।",
+      "'होनी' का मानक विलोम 'अनहोनी' है।",
+      "अमानक रूप।",
+      "असंगत।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 83,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q084",
+    "chapterId": "hindi",
+    "topicId": "tatsam-tadbhav",
+    "objective": "देशज शब्द पहचानें",
+    "difficulty": "easy",
+    "text": "'मेज पर एक डिब्बा रखा है, जिसमें मिठाई रखी है।' वाक्य में प्रयुक्त कौन सा शब्द देशज है?",
+    "options": [
+      "मिठाई",
+      "डिब्बा",
+      "रखी",
+      "मेज"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. तद्भव।\n\nB. Correct. 'डिब्बा' देशज शब्द है।\n\nC. Incorrect. क्रिया।\n\nD. Incorrect. विदेशी (पुर्तगाली)।",
+    "optionRationales": [
+      "तद्भव।",
+      "'डिब्बा' देशज शब्द है।",
+      "क्रिया।",
+      "विदेशी (पुर्तगाली)।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 84,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q085",
+    "chapterId": "hindi",
+    "topicId": "vilom-shabd",
+    "objective": "अनुचित विलोम प्रयोग पहचानें",
+    "difficulty": "easy",
+    "text": "निम्नलिखित में से किस वाक्य में एक दूसरे के उचित विलोम शब्द का प्रयोग नहीं किया गया है?",
+    "options": [
+      "शृंगार के दो भेद हैं - संयोग और वियोग",
+      "विशिष्ट - शिष्ट मेहमान के लिए विशेष प्रबंध है।",
+      "यश - अपयश कर्म पर निर्भर करता है।",
+      "स्थावर और जंगम एक दूसरे के विलोम शब्द हैं।"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. उचित विलोम।\n\nB. Correct. 'विशिष्ट' का विलोम 'साधारण/सामान्य' है, 'शिष्ट' नहीं।\n\nC. Incorrect. उचित विलोम।\n\nD. Incorrect. उचित विलोम।",
+    "optionRationales": [
+      "उचित विलोम।",
+      "'विशिष्ट' का विलोम 'साधारण/सामान्य' है, 'शिष्ट' नहीं।",
+      "उचित विलोम।",
+      "उचित विलोम।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 85,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q086",
+    "chapterId": "hindi",
+    "topicId": "paryayvachi",
+    "objective": "सुआ शब्द का पर्यायवाची पहचानें",
+    "difficulty": "easy",
+    "text": "'सुआ' पर्याय है-",
+    "options": [
+      "तोते का",
+      "मुर्गे का",
+      "कोयल का",
+      "मोर का"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'सुआ' (शुक, कीर) तोते का पर्यायवाची है।\n\nB. Incorrect. असंगत।\n\nC. Incorrect. असंगत।\n\nD. Incorrect. असंगत।",
+    "optionRationales": [
+      "'सुआ' (शुक, कीर) तोते का पर्यायवाची है।",
+      "असंगत।",
+      "असंगत।",
+      "असंगत।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 86,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q087",
+    "chapterId": "hindi",
+    "topicId": "vartani-shuddhi",
+    "objective": "वर्तनी अशुद्धि वाला भाग चुनें",
+    "difficulty": "easy",
+    "text": "'मैंने अपने पूज्य पिताजी को एक पत्र लिखकर यहाँ की स्थिती से अवगत करा दिया है।' किस भाग में वर्तनी सम्बन्धी अशुद्धि है?",
+    "options": [
+      "अवगत करा दिया है",
+      "यहाँ की स्थिती से",
+      "एक पत्र लिखकर",
+      "मैंने अपने पूज्य पिताजी को"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. शुद्ध।\n\nB. Correct. 'स्थिती' अशुद्ध है; शुद्ध रूप 'स्थिति' है।\n\nC. Incorrect. शुद्ध।\n\nD. Incorrect. शुद्ध।",
+    "optionRationales": [
+      "शुद्ध।",
+      "'स्थिती' अशुद्ध है; शुद्ध रूप 'स्थिति' है।",
+      "शुद्ध।",
+      "शुद्ध।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 87,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q088",
+    "chapterId": "hindi",
+    "topicId": "karak",
+    "objective": "संबोधन कारक चुनें",
+    "difficulty": "easy",
+    "text": "'अरे भगवान! मेरी रक्षा करो।' वाक्य शुद्धि हेतु रेखांकित स्थान पर उचित कारक होगा - (रेखांकित: अरे)",
+    "options": [
+      "से",
+      "पर",
+      "हे",
+      "के लिए"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. अपादान/करण।\n\nB. Incorrect. अधिकरण।\n\nC. Correct. ईश्वर को संबोधित करने के लिए 'हे' उपयुक्त है।\n\nD. Incorrect. संप्रदान।",
+    "optionRationales": [
+      "अपादान/करण।",
+      "अधिकरण।",
+      "ईश्वर को संबोधित करने के लिए 'हे' उपयुक्त है।",
+      "संप्रदान।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 88,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q089",
+    "chapterId": "hindi",
+    "topicId": "muhavare",
+    "objective": "गाल फुलाना मुहावरे का अर्थ चुनें",
+    "difficulty": "easy",
+    "text": "'गाल फुलाना' मुहावरे का सही अर्थ इनमें से क्या होगा?",
+    "options": [
+      "डींग मारना",
+      "अधिक खा लेना",
+      "भूख लगना",
+      "रूठ जाना"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. असंगत।\n\nB. Incorrect. असंगत।\n\nC. Incorrect. असंगत।\n\nD. Correct. 'गाल फुलाना' का अर्थ 'रूठ जाना' है।",
+    "optionRationales": [
+      "असंगत।",
+      "असंगत।",
+      "असंगत।",
+      "'गाल फुलाना' का अर्थ 'रूठ जाना' है।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 89,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q090",
+    "chapterId": "hindi",
+    "topicId": "anek-shabdon-ke-liye-ek-shabd",
+    "objective": "वाक्यांश के लिए एक शब्द चुनें",
+    "difficulty": "easy",
+    "text": "निम्नलिखित वाक्यांश के लिए सार्थक शब्द चुनिए- जो चिरकाल तक रहे",
+    "options": [
+      "अस्थाई",
+      "चिरस्थायी",
+      "लगातार",
+      "निरंतर"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. विपरीत।\n\nB. Correct. चिरकाल तक रहने वाला = चिरस्थायी।\n\nC. Incorrect. बिना रुके।\n\nD. Incorrect. लगातार।",
+    "optionRationales": [
+      "विपरीत।",
+      "चिरकाल तक रहने वाला = चिरस्थायी।",
+      "बिना रुके।",
+      "लगातार।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 90,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q091",
+    "chapterId": "hindi",
+    "topicId": "tatsam-tadbhav",
+    "objective": "तत्सम शब्द से रिक्त स्थान भरें",
+    "difficulty": "easy",
+    "text": "रिक्त स्थान की पूर्ति तत्सम शब्द से करें- प्राचीन काल से पानी के घड़ों का निर्माण ________ से होता है।",
+    "options": [
+      "सोना",
+      "मिट्टी",
+      "मृत्तिका",
+      "लोहा"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. तद्भव।\n\nB. Incorrect. तद्भव रूप।\n\nC. Correct. 'मृत्तिका' मिट्टी का तत्सम रूप है।\n\nD. Incorrect. तद्भव।",
+    "optionRationales": [
+      "तद्भव।",
+      "तद्भव रूप।",
+      "'मृत्तिका' मिट्टी का तत्सम रूप है।",
+      "तद्भव।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 91,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q092",
+    "chapterId": "hindi",
+    "topicId": "anek-shabdon-ke-liye-ek-shabd",
+    "objective": "वाक्यांश के लिए एक शब्द चुनें",
+    "difficulty": "easy",
+    "text": "'आधे से अधिक लोगों की मिलकर एकराय' उपरोक्त वाक्यांश के लिए एक शब्द होगा-",
+    "options": [
+      "लोकतंत्र",
+      "बहुमत",
+      "अल्पमत",
+      "बहुमल"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. शासन प्रणाली।\n\nB. Correct. आधे से अधिक लोगों की राय = बहुमत।\n\nC. Incorrect. कम मत।\n\nD. Incorrect. अशुद्ध शब्द।",
+    "optionRationales": [
+      "शासन प्रणाली।",
+      "आधे से अधिक लोगों की राय = बहुमत।",
+      "कम मत।",
+      "अशुद्ध शब्द।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 92,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q093",
+    "chapterId": "hindi",
+    "topicId": "ling",
+    "objective": "उभयलिंगी शब्द वाला वाक्य चुनें",
+    "difficulty": "easy",
+    "text": "निम्नलिखित में से किस विकल्प में उभयलिंगी शब्द उपस्थित है?",
+    "options": [
+      "मंद-मंद पवन का चलना अच्छा लगता है।",
+      "हमारी आकाशगंगा में पुच्छल तारा भी है।",
+      "प्रत्येक वस्तु का एक निश्चित मूल्य होता है।",
+      "सभी अक्षर ठीक से लिखे गए हैं।"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'पवन' उभयलिंगी प्रयोग में आता है।\n\nB. Incorrect. पुल्लिंग।\n\nC. Incorrect. स्त्रीलिंग/पुल्लिंग।\n\nD. Incorrect. पुल्लिंग।",
+    "optionRationales": [
+      "'पवन' उभयलिंगी प्रयोग में आता है।",
+      "पुल्लिंग।",
+      "स्त्रीलिंग/पुल्लिंग।",
+      "पुल्लिंग।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 93,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q094",
+    "chapterId": "hindi",
+    "topicId": "vakya-shuddhi",
+    "objective": "वाक्य अशुद्धि वाला शब्द चुनें",
+    "difficulty": "easy",
+    "text": "निम्नलिखित वाक्य के किस खंड में अशुद्धि है? शत्रु उस पर टूट गए।",
+    "options": [
+      "उस",
+      "टूट",
+      "शत्रु",
+      "गए"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. शुद्ध।\n\nB. Incorrect. शुद्ध।\n\nC. Incorrect. शुद्ध।\n\nD. Correct. सही मुहावरा 'टूट पड़े' है, अतः 'गए' अशुद्ध है।",
+    "optionRationales": [
+      "शुद्ध।",
+      "शुद्ध।",
+      "शुद्ध।",
+      "सही मुहावरा 'टूट पड़े' है, अतः 'गए' अशुद्ध है।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 94,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q095",
+    "chapterId": "hindi",
+    "topicId": "anek-shabdon-ke-liye-ek-shabd",
+    "objective": "वाक्यांश के लिए एक शब्द चुनें",
+    "difficulty": "easy",
+    "text": "दिए गए वाक्यांश के लिए एक शब्द होगा— आगे बढ़कर स्वागत करना-",
+    "options": [
+      "अगुआना",
+      "अगुआ",
+      "अग्रगामी",
+      "अगवानी"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. अशुद्ध।\n\nB. Incorrect. नेता।\n\nC. Incorrect. आगे चलने वाला।\n\nD. Correct. आगे बढ़कर स्वागत करना = अगवानी।",
+    "optionRationales": [
+      "अशुद्ध।",
+      "नेता।",
+      "आगे चलने वाला।",
+      "आगे बढ़कर स्वागत करना = अगवानी।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 95,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q096",
+    "chapterId": "hindi",
+    "topicId": "gadyansh",
+    "objective": "गद्यांश रिक्त स्थान 1",
+    "difficulty": "medium",
+    "text": "गद्यांश: उत्सवों का एकमात्र (1) _______ आनंद-प्राप्ति है।",
+    "options": [
+      "उपाय",
+      "कार्य",
+      "अर्थ",
+      "उद्देश्य"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. असंगत।\n\nB. Incorrect. असंगत।\n\nC. Incorrect. असंगत।\n\nD. Correct. संदर्भानुसार 'उद्देश्य' सर्वाधिक उपयुक्त है।",
+    "optionRationales": [
+      "असंगत।",
+      "असंगत।",
+      "असंगत।",
+      "संदर्भानुसार 'उद्देश्य' सर्वाधिक उपयुक्त है।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 96,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q097",
+    "chapterId": "hindi",
+    "topicId": "gadyansh",
+    "objective": "गद्यांश रिक्त स्थान 2",
+    "difficulty": "medium",
+    "text": "गद्यांश: आवश्यकता की (2) _______ होने पर सभी को सुख होता है।",
+    "options": [
+      "प्राप्ति",
+      "पूर्ण",
+      "पूर्त्ति",
+      "पूरा"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. असंगत।\n\nB. Incorrect. विशेषण।\n\nC. Correct. आवश्यकता की 'पूर्त्ति' (पूर्ति) सही संज्ञा पद है।\n\nD. Incorrect. विशेषण।",
+    "optionRationales": [
+      "असंगत।",
+      "विशेषण।",
+      "आवश्यकता की 'पूर्त्ति' (पूर्ति) सही संज्ञा पद है।",
+      "विशेषण।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 97,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q098",
+    "chapterId": "hindi",
+    "topicId": "gadyansh",
+    "objective": "गद्यांश रिक्त स्थान 3",
+    "difficulty": "medium",
+    "text": "गद्यांश: मनुष्य किसी भी अवस्था में यह अनुभव नहीं कर सकता कि अब उसके लिए कोई (3) _______ नहीं रह गई है।",
+    "options": [
+      "आवश्यकता",
+      "रास्ता",
+      "महत्ता",
+      "चीज"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. गद्यांश का मूल भाव 'आवश्यकता' है।\n\nB. Incorrect. असंगत।\n\nC. Incorrect. असंगत।\n\nD. Incorrect. असंगत।",
+    "optionRationales": [
+      "गद्यांश का मूल भाव 'आवश्यकता' है।",
+      "असंगत।",
+      "असंगत।",
+      "असंगत।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 98,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q099",
+    "chapterId": "hindi",
+    "topicId": "gadyansh",
+    "objective": "गद्यांश रिक्त स्थान 4",
+    "difficulty": "medium",
+    "text": "गद्यांश: इसलिए किसी एक आवश्यकता की पूर्त्ति से उसे जो सुख होता है, वह अत्यंत (4) _______ होता है; क्योंकि तुरंत ही दूसरी आवश्यकता उपस्थित हो जाती है।",
+    "options": [
+      "स्थायी",
+      "संतोषप्रद",
+      "पूर्ण",
+      "क्षणिक"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. विपरीत।\n\nB. Incorrect. असंगत।\n\nC. Incorrect. असंगत।\n\nD. Correct. तुरंत दूसरी आवश्यकता आने से सुख 'क्षणिक' होता है।",
+    "optionRationales": [
+      "विपरीत।",
+      "असंगत।",
+      "असंगत।",
+      "तुरंत दूसरी आवश्यकता आने से सुख 'क्षणिक' होता है।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 99,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "ssc-gd:2025:21feb-s1:q100",
+    "chapterId": "hindi",
+    "topicId": "gadyansh",
+    "objective": "गद्यांश रिक्त स्थान 5",
+    "difficulty": "medium",
+    "text": "गद्यांश: यही नहीं उस दिन हम अपने काम-काज छोड़कर विशुद्ध (5) _______ की प्राप्ति करते हैं।",
+    "options": [
+      "संतोष",
+      "सुख",
+      "आनंद",
+      "दुःख"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. असंगत।\n\nB. Incorrect. गद्यांश में उत्सव को सुख से भिन्न कहा गया है।\n\nC. Correct. उत्सव से विशुद्ध 'आनंद' की प्राप्ति होती है।\n\nD. Incorrect. विपरीत।",
+    "optionRationales": [
+      "असंगत।",
+      "गद्यांश में उत्सव को सुख से भिन्न कहा गया है।",
+      "उत्सव से विशुद्ध 'आनंद' की प्राप्ति होती है।",
+      "विपरीत।"
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "ssc-gd"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "hi",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "native_hindi_section"
+    },
+    "provenance": {
+      "exam": "SSC GD Constable",
+      "authority": "Staff Selection Commission (SSC)",
+      "year": 2025,
+      "date": "2025-02-21",
+      "shift": "Shift 1",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 100,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/ssc/gd/pyq/2025-21-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  }
+]

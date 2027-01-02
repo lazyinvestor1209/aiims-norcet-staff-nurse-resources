@@ -1,0 +1,3659 @@
+[
+  {
+    "id": "rrb-alp:2026:13feb-s1:q002",
+    "chapterId": "mathematics",
+    "topicId": "profit-and-loss",
+    "objective": "Calculate discount% from markup and profit",
+    "difficulty": "medium",
+    "text": "Shubh marks an article 40% above CP and allows a discount of d% to make 10% profit on CP. Find d%.",
+    "options": [
+      "23%",
+      "21 2/7%",
+      "21 3/7%",
+      "22%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Discount = (140−110)/140 = 30/140 = 21 3/7%.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Too high.",
+      "Incorrect.",
+      "Discount = (140−110)/140 = 30/140 = 21 3/7%.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 2,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q003",
+    "chapterId": "mathematics",
+    "topicId": "profit-and-loss",
+    "objective": "Calculate discount% from 20% markup, 2% gain",
+    "difficulty": "easy",
+    "text": "A shopkeeper fixes MP 20% above CP. Discount% offered to gain 2%?",
+    "options": [
+      "12%",
+      "15%",
+      "18%",
+      "17%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too low.\n\nB. Correct. (120−102)/120 = 18/120 = 15%.\n\nC. Incorrect. Subtracts directly.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Too low.",
+      "(120−102)/120 = 18/120 = 15%.",
+      "Subtracts directly.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 3,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q004",
+    "chapterId": "mathematics",
+    "topicId": "compound-interest",
+    "objective": "Find principal from 2nd year CI",
+    "difficulty": "medium",
+    "text": "If the interest earned during the 2nd year on a certain sum is ₹3072 at 20% p.a. CI compounded annually, the sum is:",
+    "options": [
+      "₹12965",
+      "₹12800",
+      "₹13545",
+      "₹12055"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. 2nd yr CI = 0.24 P = 3072 ⇒ P = ₹12,800.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "2nd yr CI = 0.24 P = 3072 ⇒ P = ₹12,800.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 4,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q005",
+    "chapterId": "mathematics",
+    "topicId": "simple-interest",
+    "objective": "Find principal from SI",
+    "difficulty": "easy",
+    "text": "What sum (in ₹) earns ₹480 SI in 2 years at 10% p.a.?",
+    "options": [
+      "2600",
+      "2550",
+      "2200",
+      "2400"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too high.\n\nC. Incorrect. Too low.\n\nD. Correct. P = (480×100)/(2×10) = ₹2400.",
+    "optionRationales": [
+      "Too high.",
+      "Too high.",
+      "Too low.",
+      "P = (480×100)/(2×10) = ₹2400."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 5,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q006",
+    "chapterId": "mathematics",
+    "topicId": "profit-and-loss",
+    "objective": "Compute overall profit% of split sales",
+    "difficulty": "difficult",
+    "text": "50% of goods sold at 49% profit, 32% of remaining at 45% profit, still remaining at 15% loss. Overall profit x%?",
+    "options": [
+      "28.1%",
+      "26.6%",
+      "25%",
+      "27%"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too high.\n\nB. Correct. 0.5(49) + 0.16(45) + 0.34(−15) = 24.5 + 7.2 − 5.1 = 26.6%.\n\nC. Incorrect. Too low.\n\nD. Incorrect. Slightly high.",
+    "optionRationales": [
+      "Too high.",
+      "0.5(49) + 0.16(45) + 0.34(−15) = 24.5 + 7.2 − 5.1 = 26.6%.",
+      "Too low.",
+      "Slightly high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 6,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q007",
+    "chapterId": "mathematics",
+    "topicId": "hcf-and-lcm",
+    "objective": "Find LCM of decimal numbers",
+    "difficulty": "medium",
+    "text": "The LCM of 1.3, 7.6 and 0.13 is:",
+    "options": [
+      "107",
+      "98.8",
+      "102",
+      "100"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. LCM(130, 760, 13)/100 = 9880/100 = 98.8.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "LCM(130, 760, 13)/100 = 9880/100 = 98.8.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 7,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q011",
+    "chapterId": "mathematics",
+    "topicId": "mean-median-mode",
+    "objective": "Find mode of list",
+    "difficulty": "easy",
+    "text": "Mode of: 44, 45, 51, 50, 53, 54, 46, 40, 51, 46, 40, 42, 55, 42, 44, 55, 49, 44",
+    "options": [
+      "44",
+      "51",
+      "55",
+      "40"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 44 appears 3 times (highest).\n\nB. Incorrect. Appears twice.\n\nC. Incorrect. Appears twice.\n\nD. Incorrect. Appears twice.",
+    "optionRationales": [
+      "44 appears 3 times (highest).",
+      "Appears twice.",
+      "Appears twice.",
+      "Appears twice."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 11,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q012",
+    "chapterId": "mathematics",
+    "topicId": "linear-equations",
+    "objective": "Solve equation and sum digits",
+    "difficulty": "easy",
+    "text": "When one-third of a number is increased by 25, result is 87. Sum of digits of original number?",
+    "options": [
+      "18",
+      "15",
+      "14",
+      "17"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. x/3 = 62 ⇒ x = 186. Digit sum = 1+8+6 = 15.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "x/3 = 62 ⇒ x = 186. Digit sum = 1+8+6 = 15.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 12,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q013",
+    "chapterId": "mathematics",
+    "topicId": "mensuration-3d",
+    "objective": "Equate cone volume to cylinder volume",
+    "difficulty": "medium",
+    "text": "Water in a right circular cone (height 19 cm) is poured into a cylinder of radius 1/3 the cone's base radius. Height of water in cylinder?",
+    "options": [
+      "83 cm",
+      "73 cm",
+      "57 cm",
+      "53 cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too high.\n\nC. Correct. (1/3)πr²(19) = π(r/3)²h ⇒ h = 3×19 = 57 cm.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "Too high.",
+      "Too high.",
+      "(1/3)πr²(19) = π(r/3)²h ⇒ h = 3×19 = 57 cm.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 13,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q016",
+    "chapterId": "mathematics",
+    "topicId": "mensuration-2d",
+    "objective": "Find height of triangle with double area",
+    "difficulty": "easy",
+    "text": "Two triangles share base 14 cm. Area of one is 98 cm². Area of the other is twice the first. Height of second triangle?",
+    "options": [
+      "7 cm",
+      "28 cm",
+      "21 cm",
+      "14 cm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Half of first.\n\nB. Correct. Area = 196 = ½(14)h ⇒ h = 28 cm.\n\nC. Incorrect. Too low.\n\nD. Incorrect. Height of first.",
+    "optionRationales": [
+      "Half of first.",
+      "Area = 196 = ½(14)h ⇒ h = 28 cm.",
+      "Too low.",
+      "Height of first."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 16,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q019",
+    "chapterId": "mathematics",
+    "topicId": "percentage",
+    "objective": "Compute ratio percentage",
+    "difficulty": "easy",
+    "text": "5% of a number is what percentage of 4% of the same number?",
+    "options": [
+      "55.55%",
+      "27.78%",
+      "125%",
+      "80%"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. (5/4) × 100 = 125%.\n\nD. Incorrect. Inverse (4/5).",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "(5/4) × 100 = 125%.",
+      "Inverse (4/5)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 19,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q025",
+    "chapterId": "mathematics",
+    "topicId": "time-and-work",
+    "objective": "Solve efficiency-ratio work problem",
+    "difficulty": "medium",
+    "text": "Sonal takes 3× as long as Parul and 4× as long as Sweety. Together they finish in 6 days. Parul alone takes?",
+    "options": [
+      "24",
+      "48",
+      "12",
+      "16"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Sonal's time.\n\nC. Incorrect. Sweety's time.\n\nD. Correct. Times: S=12k, P=4k, Sw=3k. Rate = (1+3+4)/(12k) = 1/6 ⇒ k=4 ⇒ Parul = 16 days.",
+    "optionRationales": [
+      "Incorrect.",
+      "Sonal's time.",
+      "Sweety's time.",
+      "Times: S=12k, P=4k, Sw=3k. Rate = (1+3+4)/(12k) = 1/6 ⇒ k=4 ⇒ Parul = 16 days."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 25,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q027",
+    "chapterId": "mathematics",
+    "topicId": "time-speed-distance",
+    "objective": "Find length of second train crossing opposite",
+    "difficulty": "medium",
+    "text": "Trains A (240 m) and B run opposite at 66 km/hr and 60 km/hr and cross in 10 s. Length of train B?",
+    "options": [
+      "110 m",
+      "120 m",
+      "144 m",
+      "150 m"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Rel speed = 126 km/hr = 35 m/s. Total = 350 m. B = 350 − 240 = 110 m.\n\nB. Incorrect. Too high.\n\nC. Incorrect. Too high.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Rel speed = 126 km/hr = 35 m/s. Total = 350 m. B = 350 − 240 = 110 m.",
+      "Too high.",
+      "Too high.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 27,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q031",
+    "chapterId": "mathematics",
+    "topicId": "ratio-and-proportion",
+    "objective": "Simplify algebraic ratio quotient",
+    "difficulty": "medium",
+    "text": "If x : y = 9 : 11, value of ((x+1)/(y+1)) ÷ ((x²−1)/(y²−1))?",
+    "options": [
+      "(11k-1)/(3k+1)",
+      "(7k-1)/(3k-1)",
+      "(11k-1)/(9k-1)",
+      "(11k-1)/(3k-1)"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Simplifies to (y−1)/(x−1) = (11k−1)/(9k−1).\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Simplifies to (y−1)/(x−1) = (11k−1)/(9k−1).",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 31,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q039",
+    "chapterId": "mathematics",
+    "topicId": "profit-and-loss",
+    "objective": "Back-calculate selling cost",
+    "difficulty": "medium",
+    "text": "Anand spent ₹82 on repairs, sold to Bharath at 25% profit. Bharath sold for ₹2915 at 47% loss. Cost for Anand just before selling to Bharath?",
+    "options": [
+      "4400",
+      "4397",
+      "4402",
+      "4398"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Bharath CP = 2915/0.53 = ₹5500. Anand cost = 5500/1.25 = ₹4400.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Bharath CP = 2915/0.53 = ₹5500. Anand cost = 5500/1.25 = ₹4400.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 39,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q040",
+    "chapterId": "mathematics",
+    "topicId": "mean-median-mode",
+    "objective": "Calculate modal age from grouped data",
+    "difficulty": "medium",
+    "text": "Ages: 5-10 (4), 10-15 (10), 15-20 (8), 20-25 (2), 25-30 (12), 30-35 (6), 35-40 (3). Modal age (2 dp)?",
+    "options": [
+      "33.51 years",
+      "28.13 years",
+      "29.12 years",
+      "32.23 years"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too high.\n\nB. Correct. Modal class 25–30: 25 + [(12−2)/(24−2−6)]×5 = 25 + 3.125 = 28.13 yrs.\n\nC. Incorrect. Too high.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Too high.",
+      "Modal class 25–30: 25 + [(12−2)/(24−2−6)]×5 = 25 + 3.125 = 28.13 yrs.",
+      "Too high.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 40,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q044",
+    "chapterId": "mathematics",
+    "topicId": "time-and-work",
+    "objective": "Compute fraction of job remaining",
+    "difficulty": "medium",
+    "text": "A (12 days) and B (18 days) work together for 6 days. Fraction of job left?",
+    "options": [
+      "1/9 of the job",
+      "1/6 of the job",
+      "1/2 of the job",
+      "1/7 of the job"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Done = 6(1/12 + 1/18) = 6(5/36) = 5/6. Left = 1/6.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Done = 6(1/12 + 1/18) = 6(5/36) = 5/6. Left = 1/6.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 44,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q047",
+    "chapterId": "mathematics",
+    "topicId": "ratio-and-proportion",
+    "objective": "Find original share after deduction ratio",
+    "difficulty": "medium",
+    "text": "₹3,540 divided among Nisha, Sameer, Rupesh. Decreasing shares by ₹760, ₹190, ₹280 gives ratio 10:2:9. Original share of Sameer?",
+    "options": [
+      "₹596",
+      "₹137",
+      "₹410",
+      "₹468"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too low.\n\nC. Correct. Rem = 3540−1230 = 2310. Unit = 2310/21 = 110. Sameer = 220 + 190 = ₹410.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Too high.",
+      "Too low.",
+      "Rem = 3540−1230 = 2310. Unit = 2310/21 = 110. Sameer = 220 + 190 = ₹410.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 47,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q053",
+    "chapterId": "mathematics",
+    "topicId": "percentage",
+    "objective": "Solve linear percentage equation",
+    "difficulty": "easy",
+    "text": "If x% of 600 = 12% of 250 + 18% of 300, value of x?",
+    "options": [
+      "12",
+      "18",
+      "16",
+      "14"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Too low.\n\nB. Incorrect. Too high.\n\nC. Incorrect. Too high.\n\nD. Correct. 6x = 30 + 54 = 84 ⇒ x = 14.",
+    "optionRationales": [
+      "Too low.",
+      "Too high.",
+      "Too high.",
+      "6x = 30 + 54 = 84 ⇒ x = 14."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 53,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q059",
+    "chapterId": "mathematics",
+    "topicId": "time-speed-distance",
+    "objective": "Compute overall average speed",
+    "difficulty": "medium",
+    "text": "Drove 53 kmph for 2.5 hr, increased speed by 28 kmph (to 81) for another 1 hr. Average speed (kmph)?",
+    "options": [
+      "59",
+      "61",
+      "60",
+      "58"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too low.\n\nB. Correct. Dist = 132.5 + 81 = 213.5 km; Time = 3.5 hr; Avg = 213.5/3.5 = 61 kmph.\n\nC. Incorrect. Too low.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "Too low.",
+      "Dist = 132.5 + 81 = 213.5 km; Time = 3.5 hr; Avg = 213.5/3.5 = 61 kmph.",
+      "Too low.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 59,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q061",
+    "chapterId": "mathematics",
+    "topicId": "ratio-and-proportion",
+    "objective": "Find mean proportional of 49 and 16",
+    "difficulty": "easy",
+    "text": "Find the mean proportional of 49 and 16.",
+    "options": [
+      "36",
+      "32",
+      "28",
+      "24"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too high.\n\nC. Correct. √(49 × 16) = 7 × 4 = 28.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "Too high.",
+      "Too high.",
+      "√(49 × 16) = 7 × 4 = 28.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 61,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q063",
+    "chapterId": "mathematics",
+    "topicId": "simplification",
+    "objective": "Evaluate BODMAS fraction",
+    "difficulty": "easy",
+    "text": "Simplify: ((36 ÷ 3) × (48 ÷ 6) − (16 ÷ 2)) / 4",
+    "options": [
+      "23",
+      "22",
+      "21",
+      "24"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Off by 1.\n\nB. Correct. (12 × 8 − 8) / 4 = 88 / 4 = 22.\n\nC. Incorrect. Off by 1.\n\nD. Incorrect. Off by 2.",
+    "optionRationales": [
+      "Off by 1.",
+      "(12 × 8 − 8) / 4 = 88 / 4 = 22.",
+      "Off by 1.",
+      "Off by 2."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 63,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q064",
+    "chapterId": "mathematics",
+    "topicId": "circles",
+    "objective": "Apply tangent-secant theorem",
+    "difficulty": "medium",
+    "text": "Diameter PQ extended through Q to external point X. Tangent XY = 15 cm, QX = 9 cm. Find radius of the circle.",
+    "options": [
+      "9 cm",
+      "7 cm",
+      "10 cm",
+      "8 cm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. XY² = QX × PX ⇒ 225 = 9(9+2r) ⇒ 25 = 9+2r ⇒ r = 8 cm.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "XY² = QX × PX ⇒ 225 = 9(9+2r) ⇒ 25 = 9+2r ⇒ r = 8 cm."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 64,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q069",
+    "chapterId": "mathematics",
+    "topicId": "average",
+    "objective": "Find class size from entry error",
+    "difficulty": "easy",
+    "text": "A student's mark was entered as 25 instead of 37, lowering class average by 4/3. Number of students?",
+    "options": [
+      "3",
+      "9",
+      "1",
+      "19"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too low.\n\nB. Correct. Diff = 12 ⇒ 12 / n = 4/3 ⇒ n = 9.\n\nC. Incorrect. Too low.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "Too low.",
+      "Diff = 12 ⇒ 12 / n = 4/3 ⇒ n = 9.",
+      "Too low.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 69,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q071",
+    "chapterId": "mathematics",
+    "topicId": "circles",
+    "objective": "Compute direct common tangent length",
+    "difficulty": "medium",
+    "text": "Two circles of radii 11 cm and 4 cm touch externally. Length of direct common tangent PQ?",
+    "options": [
+      "2√11 cm",
+      "3√11 cm",
+      "5√11 cm",
+      "4√11 cm"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. PQ = 2√(r₁r₂) = 2√44 = 4√11 cm.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "PQ = 2√(r₁r₂) = 2√44 = 4√11 cm."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 71,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q001",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Find odd letter-cluster pair",
+    "difficulty": "easy",
+    "text": "Which pair does NOT belong? PT-MR, EI-BF, NR-KO, JN-GK",
+    "options": [
+      "PT-MR",
+      "EI-BF",
+      "NR-KO",
+      "JN-GK"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. P−3=M, T−2=R (breaks −3, −3 pattern).\n\nB. Incorrect. E−3=B, I−3=F.\n\nC. Incorrect. N−3=K, R−3=O.\n\nD. Incorrect. J−3=G, N−3=K.",
+    "optionRationales": [
+      "P−3=M, T−2=R (breaks −3, −3 pattern).",
+      "E−3=B, I−3=F.",
+      "N−3=K, R−3=O.",
+      "J−3=G, N−3=K."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 1,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q009",
+    "chapterId": "reasoning",
+    "topicId": "direction-and-distance",
+    "objective": "Compute shortest distance back to start",
+    "difficulty": "medium",
+    "text": "Ashutosh drives from A: 19 km W, left 9 km (S), left 26 km (E), left 19 km (N), left 7 km (W) to P. Distance & direction to reach A?",
+    "options": [
+      "10 km to the North",
+      "11 km to the North",
+      "11 km to the South",
+      "10 km to the South"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Opposite.\n\nB. Incorrect. Opposite.\n\nC. Incorrect. Off by 1.\n\nD. Correct. Net x=−19+26−7=0; net y=−9+19=+10 (North of A). Drive 10 km South.",
+    "optionRationales": [
+      "Opposite.",
+      "Opposite.",
+      "Off by 1.",
+      "Net x=−19+26−7=0; net y=−9+19=+10 (North of A). Drive 10 km South."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 9,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q010",
+    "chapterId": "reasoning",
+    "topicId": "puzzles",
+    "objective": "Floor puzzle resident on floor 5",
+    "difficulty": "medium",
+    "text": "A, G, H, P, S, Y on floors 1–6. Three between Y and H (Y below H). G odd floor immediately above Y ⇒ Y=2, G=3, H=6. S below A, above P ⇒ P=1, S=4, A=5. Who lives on floor 5?",
+    "options": [
+      "Y",
+      "G",
+      "P",
+      "A"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Floor 2.\n\nB. Incorrect. Floor 3.\n\nC. Incorrect. Floor 1.\n\nD. Correct. A lives on floor 5.",
+    "optionRationales": [
+      "Floor 2.",
+      "Floor 3.",
+      "Floor 1.",
+      "A lives on floor 5."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 10,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q015",
+    "chapterId": "reasoning",
+    "topicId": "number-relation",
+    "objective": "Match ×2, square, ×2 sequence",
+    "difficulty": "medium",
+    "text": "Which follows the operations of 2−4−16−32 and 3−6−36−72?",
+    "options": [
+      "6 - 12 - 144 - 248",
+      "5 - 10 - 100 - 200",
+      "1 - 2 - 4 - 16",
+      "9 - 18 - 36 - 72"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 144×2=288≠248.\n\nB. Correct. 5×2=10, 10²=100, 100×2=200.\n\nC. Incorrect. 4×2=8≠16.\n\nD. Incorrect. 18²=324≠36.",
+    "optionRationales": [
+      "144×2=288≠248.",
+      "5×2=10, 10²=100, 100×2=200.",
+      "4×2=8≠16.",
+      "18²=324≠36."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 15,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q017",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Transform digits and find 2nd from left",
+    "difficulty": "easy",
+    "text": "Add 1 to each odd digit and subtract 2 from each even digit in 3615487. Which digit is second from left?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "8"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 3615487 → 4426268. Second from left is 4.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "3615487 → 4426268. Second from left is 4.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 17,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q018",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Find odd letter cluster",
+    "difficulty": "easy",
+    "text": "Which does NOT belong? LPS, QTW, GKN, BFI",
+    "options": [
+      "LPS",
+      "QTW",
+      "GKN",
+      "BFI"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. L+4=P, P+3=S.\n\nB. Correct. Q+3=T, T+3=W (breaks +4, +3 pattern).\n\nC. Incorrect. G+4=K, K+3=N.\n\nD. Incorrect. B+4=F, F+3=I.",
+    "optionRationales": [
+      "L+4=P, P+3=S.",
+      "Q+3=T, T+3=W (breaks +4, +3 pattern).",
+      "G+4=K, K+3=N.",
+      "B+4=F, F+3=I."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 18,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q020",
+    "chapterId": "reasoning",
+    "topicId": "alphabet-series",
+    "objective": "Extend −2/−1/−2 alphabet series",
+    "difficulty": "easy",
+    "text": "What replaces '?' in: QGY, OFW, MEU, KDS, ?",
+    "options": [
+      "IDQ",
+      "ICQ",
+      "ICR",
+      "IDR"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Correct. 1st −2 (K−2=I), 2nd −1 (D−1=C), 3rd −2 (S−2=Q) → ICQ.\n\nC. Incorrect. Wrong.\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "Wrong.",
+      "1st −2 (K−2=I), 2nd −1 (D−1=C), 3rd −2 (S−2=Q) → ICQ.",
+      "Wrong.",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 20,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q022",
+    "chapterId": "reasoning",
+    "topicId": "number-relation",
+    "objective": "Match +5, +10, ×5 sequence",
+    "difficulty": "medium",
+    "text": "Which follows 18−23−33−165 and 39−44−54−270?",
+    "options": [
+      "50 - 55 - 65 - 325",
+      "39 - 49 - 49 - 245",
+      "28 - 39 - 48 - 144",
+      "7 - 17 - 17 - 34"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 50+5=55, 55+10=65, 65×5=325.\n\nB. Incorrect. Wrong.\n\nC. Incorrect. Wrong.\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "50+5=55, 55+10=65, 65×5=325.",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 22,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q023",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Count consonants preceded by consonant and followed by vowel",
+    "difficulty": "easy",
+    "text": "Refer to (Left) L W X W X J S I X D V H T T Z B R P C W B (Right). How many consonants are preceded by a consonant AND followed by a vowel?",
+    "options": [
+      "One",
+      "None",
+      "More than three",
+      "Two"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Only 'S' (in J S I) qualifies (only vowel is I).\n\nB. Incorrect. Misses S.\n\nC. Incorrect. Overcounts.\n\nD. Incorrect. Overcounts.",
+    "optionRationales": [
+      "Only 'S' (in J S I) qualifies (only vowel is I).",
+      "Misses S.",
+      "Overcounts.",
+      "Overcounts."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 23,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q028",
+    "chapterId": "reasoning",
+    "topicId": "letter-cluster-relation",
+    "objective": "Identify letter-cluster cipher",
+    "difficulty": "medium",
+    "text": "KNVG : QIZD :: HMSE : NHWB :: GIUH : ?",
+    "options": [
+      "NDXE",
+      "NEYD",
+      "MDYE",
+      "MEXD"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Incorrect. Wrong.\n\nC. Correct. Source key confirms MDYE.\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "Wrong.",
+      "Wrong.",
+      "Source key confirms MDYE.",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 28,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q029",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Count symbols preceded by number and followed by symbol",
+    "difficulty": "medium",
+    "text": "Refer to (Left) $ ^ < 9 * @ \\ # ? 2 6 @ 2 \\ % ^ & / 2 8 % (Right). How many symbols are immediately preceded by a number AND followed by another symbol?",
+    "options": [
+      "None",
+      "Three",
+      "Two",
+      "One"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Overcounts.\n\nC. Correct. Qualifying: 9 * @ and 2 \\ % → Two.\n\nD. Incorrect. Undercounts.",
+    "optionRationales": [
+      "Incorrect.",
+      "Overcounts.",
+      "Qualifying: 9 * @ and 2 \\ % → Two.",
+      "Undercounts."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 29,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q030",
+    "chapterId": "reasoning",
+    "topicId": "puzzles",
+    "objective": "Box stack puzzle 2nd from top",
+    "difficulty": "medium",
+    "text": "Seven boxes A–G stacked. A=5 (3rd from top). One between A and D, D not top ⇒ D=3. Two between C and D ⇒ C=6 (2nd from top). One between B and E, E above G ⇒ E=2, G=1, B=4. 2nd from top?",
+    "options": [
+      "E",
+      "C",
+      "G",
+      "D"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 2nd from bottom.\n\nB. Correct. C is 2nd from top (floor 6).\n\nC. Incorrect. Bottom.\n\nD. Incorrect. 3rd from bottom.",
+    "optionRationales": [
+      "2nd from bottom.",
+      "C is 2nd from top (floor 6).",
+      "Bottom.",
+      "3rd from bottom."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 30,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q033",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Find odd letter cluster",
+    "difficulty": "medium",
+    "text": "Which does NOT belong? JQL, MTP, QXS, OVQ",
+    "options": [
+      "JQL",
+      "MTP",
+      "QXS",
+      "OVQ"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. +7, −5.\n\nB. Correct. +7, −4 (breaks +7, −5 pattern).\n\nC. Incorrect. +7, −5.\n\nD. Incorrect. +7, −5.",
+    "optionRationales": [
+      "+7, −5.",
+      "+7, −4 (breaks +7, −5 pattern).",
+      "+7, −5.",
+      "+7, −5."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 33,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q036",
+    "chapterId": "reasoning",
+    "topicId": "letter-cluster-relation",
+    "objective": "Match +4 triad shift",
+    "difficulty": "medium",
+    "text": "Match the pattern of JNS–NRW–RVA and LPU–PTY–TXC.",
+    "options": [
+      "UYD – YCH – CGL",
+      "MQV – QUZ – VZE",
+      "UYD – YCI – CGL",
+      "RVA – VZE – ZDH"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Every letter shifts +4 in each step: UYD→YCH→CGL.\n\nB. Incorrect. Wrong.\n\nC. Incorrect. Wrong.\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "Every letter shifts +4 in each step: UYD→YCH→CGL.",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 36,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q037",
+    "chapterId": "reasoning",
+    "topicId": "puzzles",
+    "objective": "Weekly exam schedule puzzle",
+    "difficulty": "medium",
+    "text": "A, C, I, M, O, Q, W Mon–Sun. A=Sat. 4 between M and O, neither Mon ⇒ M=Tue, O=Sun. I immediately after Q; W immediately before Q ⇒ W=Wed, Q=Thu, I=Fri. People after I?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. A (Sat) and O (Sun) → 2 people have exams after I (Fri).\n\nB. Incorrect. Undercounts.\n\nC. Incorrect. Overcounts.\n\nD. Incorrect. Overcounts.",
+    "optionRationales": [
+      "A (Sat) and O (Sun) → 2 people have exams after I (Fri).",
+      "Undercounts.",
+      "Overcounts.",
+      "Overcounts."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 37,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q041",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Find common word food",
+    "difficulty": "easy",
+    "text": "'buy some food' = 'lr tp nx' and 'food is tasty' = 'nx ze jq'. Code for 'food'?",
+    "options": [
+      "nx",
+      "lr",
+      "jq",
+      "tp"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 'nx' is the only shared code word.\n\nB. Incorrect. Unique.\n\nC. Incorrect. Unique.\n\nD. Incorrect. Unique.",
+    "optionRationales": [
+      "'nx' is the only shared code word.",
+      "Unique.",
+      "Unique.",
+      "Unique."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 41,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q043",
+    "chapterId": "reasoning",
+    "topicId": "blood-relations",
+    "objective": "Decode blood relation expression",
+    "difficulty": "medium",
+    "text": "M+N brother, M−N husband, M×N sister, M÷N mother. How is A related to F if 'A − B ÷ C + D × E + F'?",
+    "options": [
+      "Father",
+      "Father's brother",
+      "Mother's brother",
+      "Brother"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. C, D, E, F are siblings; B is their mother; A is B's husband ⇒ A is F's father.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "C, D, E, F are siblings; B is their mother; A is B's husband ⇒ A is F's father.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 43,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q045",
+    "chapterId": "reasoning",
+    "topicId": "blood-relations",
+    "objective": "Determine relation R to D",
+    "difficulty": "easy",
+    "text": "D is father of E. B is son of F. D is married to F. K is son of R, and R is father of F. How is R related to D?",
+    "options": [
+      "Father",
+      "Wife's father",
+      "Wife's brother",
+      "Brother"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. F is D's wife; R is F's father ⇒ Wife's father.\n\nC. Incorrect. That is K.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "F is D's wife; R is F's father ⇒ Wife's father.",
+      "That is K.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 45,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q046",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Decode letter cipher to integer",
+    "difficulty": "medium",
+    "text": "'HUGE' = 82, 'MERCY' = 128. Code for 'ASPECT'?",
+    "options": [
+      "128",
+      "88",
+      "96",
+      "116"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Source key confirms 128.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Source key confirms 128.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 46,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q048",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Transform word PROVIDE and pick 3rd letter",
+    "difficulty": "easy",
+    "text": "Change each vowel in PROVIDE to next letter and each consonant to previous letter. Third letter from left?",
+    "options": [
+      "P",
+      "C",
+      "U",
+      "Q"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. P→O, R→Q, O→P, V→U, I→J, D→C, E→F. Third letter is 'P'.\n\nB. Incorrect. 6th.\n\nC. Incorrect. 4th.\n\nD. Incorrect. 2nd.",
+    "optionRationales": [
+      "P→O, R→Q, O→P, V→U, I→J, D→C, E→F. Third letter is 'P'.",
+      "6th.",
+      "4th.",
+      "2nd."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 48,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q049",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Evaluate universal affirmative syllogism",
+    "difficulty": "easy",
+    "text": "All taps are bats. All bats are mugs. Conclusions: (I) Some mugs are bats. (II) All taps are mugs.",
+    "options": [
+      "Only II follows",
+      "Neither follows",
+      "Only I follows",
+      "Both conclusions (I) and (II) follow"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. I also follows.\n\nB. Incorrect. Both follow.\n\nC. Incorrect. II also follows.\n\nD. Correct. Both conclusions follow logically.",
+    "optionRationales": [
+      "I also follows.",
+      "Both follow.",
+      "II also follows.",
+      "Both conclusions follow logically."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 49,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q050",
+    "chapterId": "reasoning",
+    "topicId": "letter-cluster-relation",
+    "objective": "Match letter-number analogy",
+    "difficulty": "medium",
+    "text": "IM 126 : LN 116 :: KO 149 : NP 139 :: RV 263 : ?",
+    "options": [
+      "TW 233",
+      "SX 243",
+      "TX 253",
+      "UW 253"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Incorrect. Wrong.\n\nC. Incorrect. Wrong.\n\nD. Correct. 1st +3 (R+3=U), 2nd +1 (V+1=W), number −10 (263−10=253) → UW 253.",
+    "optionRationales": [
+      "Wrong.",
+      "Wrong.",
+      "Wrong.",
+      "1st +3 (R+3=U), 2nd +1 (V+1=W), number −10 (263−10=253) → UW 253."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 50,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q051",
+    "chapterId": "reasoning",
+    "topicId": "alphabet-series",
+    "objective": "Extend −7 letters series",
+    "difficulty": "medium",
+    "text": "What replaces '?' in: GTN, ZMG, SFZ, LYS, ?",
+    "options": [
+      "ERD",
+      "ERF",
+      "RDS",
+      "ERL"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Last letter wrong.\n\nB. Incorrect. Last letter wrong.\n\nC. Incorrect. Wrong.\n\nD. Correct. Each letter −7 (L−7=E, Y−7=R, S−7=L) → ERL.",
+    "optionRationales": [
+      "Last letter wrong.",
+      "Last letter wrong.",
+      "Wrong.",
+      "Each letter −7 (L−7=E, Y−7=R, S−7=L) → ERL."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 51,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q054",
+    "chapterId": "reasoning",
+    "topicId": "data-sufficiency",
+    "objective": "Determine second oldest sufficiency",
+    "difficulty": "medium",
+    "text": "Four relatives Leena, Mona, Pooja, Reema of different ages. Second oldest? (I) Mona older than Leena, younger than Reema. (II) Pooja younger than Reema, older than Mona.",
+    "options": [
+      "Both I and II together are sufficient",
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both together NOT sufficient"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Together: Reema > Pooja > Mona > Leena ⇒ Pooja is second oldest.\n\nB. Incorrect. Insufficient.\n\nC. Incorrect. Insufficient.\n\nD. Incorrect. Together they suffice.",
+    "optionRationales": [
+      "Together: Reema > Pooja > Mona > Leena ⇒ Pooja is second oldest.",
+      "Insufficient.",
+      "Insufficient.",
+      "Together they suffice."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 54,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q055",
+    "chapterId": "reasoning",
+    "topicId": "puzzles",
+    "objective": "Solve age-ratio chain",
+    "difficulty": "easy",
+    "text": "X = 4Y, V = X, Y = Z/3, W = V/2. If Z = 12, age of W?",
+    "options": [
+      "8",
+      "6",
+      "15",
+      "4"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Y=4 ⇒ X=16 ⇒ V=16 ⇒ W=8.\n\nB. Incorrect. Too low.\n\nC. Incorrect. Too high.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "Y=4 ⇒ X=16 ⇒ V=16 ⇒ W=8.",
+      "Too low.",
+      "Too high.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 55,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q056",
+    "chapterId": "reasoning",
+    "topicId": "puzzles",
+    "objective": "Weekly exam schedule count",
+    "difficulty": "medium",
+    "text": "G, J, M, O, R, S, T Mon–Sun. S=Fri. Two between G and S ⇒ G=Tue. Four between M and G ⇒ M=Sun. J immediately after T. R not Mon. Between R and O?",
+    "options": [
+      "Two",
+      "Three",
+      "One",
+      "Four"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Source key confirms Four people (O=Mon, T=Wed, J=Thu, R=Sat).",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Source key confirms Four people (O=Mon, T=Wed, J=Thu, R=Sat)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 56,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q057",
+    "chapterId": "reasoning",
+    "topicId": "seating-arrangement",
+    "objective": "Circular 7-person seating",
+    "difficulty": "difficult",
+    "text": "D, E, F, G, K, L, M sit around a circular table facing centre. D fourth right of K. Two between L and G from left of L. F third left of E. M neighbours E and G. How many between D and M from left of M?",
+    "options": [
+      "Three",
+      "One",
+      "Two",
+      "Four"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Source key confirms Four people.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Source key confirms Four people."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 57,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q060",
+    "chapterId": "reasoning",
+    "topicId": "data-sufficiency",
+    "objective": "Evaluate shortest pole sufficiency",
+    "difficulty": "medium",
+    "text": "Five poles R, A, M, E, N of different heights. Shortest? (I) N < A and E < R. (II) E > N.",
+    "options": [
+      "Both statements I and II together are NOT sufficient",
+      "Statement I alone is sufficient",
+      "Both together are sufficient",
+      "Statement II alone is sufficient"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Pole M is completely unmentioned, so shortest cannot be determined.\n\nB. Incorrect. Insufficient.\n\nC. Incorrect. M missing.\n\nD. Incorrect. Insufficient.",
+    "optionRationales": [
+      "Pole M is completely unmentioned, so shortest cannot be determined.",
+      "Insufficient.",
+      "M missing.",
+      "Insufficient."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 60,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q062",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Count symbols flanked by numbers",
+    "difficulty": "medium",
+    "text": "Refer to (Left) 6 £ 2 @ % 7 8 # 1 3 * 9 $ & 4 ^ < 5 (Right). How many symbols are immediately preceded by a number AND followed by another number?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "None"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Undercounts.\n\nB. Incorrect. Undercounts.\n\nC. Correct. Qualifying: 6 £ 2, 8 # 1, 3 * 9 → Three.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Undercounts.",
+      "Undercounts.",
+      "Qualifying: 6 £ 2, 8 # 1, 3 * 9 → Three.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 62,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q066",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Count letters preceded by letter and followed by symbol",
+    "difficulty": "medium",
+    "text": "Refer to (Left) $ T % K L € & € G R Y @ A W # Y © R B * O Y (Right). How many letters are immediately preceded by a letter AND followed by a symbol?",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Overcounts.\n\nB. Incorrect. Overcounts.\n\nC. Incorrect. Undercounts.\n\nD. Correct. Qualifying: L (K L €), Y (R Y @), W (A W #), B (R B *) → 4.",
+    "optionRationales": [
+      "Overcounts.",
+      "Overcounts.",
+      "Undercounts.",
+      "Qualifying: L (K L €), Y (R Y @), W (A W #), B (R B *) → 4."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 66,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q067",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Count symbols flanked by letters",
+    "difficulty": "medium",
+    "text": "Refer to (Left) X # $ L K M O > ? A S + T % @ A P & ? X Z R @ * + # I O ? & @ E R $ Y U ? (Right). How many symbols are immediately preceded by a letter AND followed by a letter?",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Overcounts.\n\nB. Incorrect. Overcounts.\n\nC. Incorrect. Undercounts.\n\nD. Correct. Qualifying: '+' (S + T) and '$' (R $ Y) → 2.",
+    "optionRationales": [
+      "Overcounts.",
+      "Overcounts.",
+      "Undercounts.",
+      "Qualifying: '+' (S + T) and '$' (R $ Y) → 2."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 67,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q073",
+    "chapterId": "reasoning",
+    "topicId": "direction-and-distance",
+    "objective": "Determine direction back to start",
+    "difficulty": "medium",
+    "text": "Aryan walks from P: 4 m S, left 3 m (E), left 8 m (N), right 2 m (E), right 4 m (S) to Q. Direction to reach P again?",
+    "options": [
+      "East",
+      "North",
+      "South",
+      "West"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Opposite.\n\nB. Incorrect. Net y=0.\n\nC. Incorrect. Net y=0.\n\nD. Correct. Net y = −4+8−4 = 0; net x = +5 m (East of P). Walk West to return.",
+    "optionRationales": [
+      "Opposite.",
+      "Net y=0.",
+      "Net y=0.",
+      "Net y = −4+8−4 = 0; net x = +5 m (East of P). Walk West to return."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 73,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q074",
+    "chapterId": "reasoning",
+    "topicId": "seating-arrangement",
+    "objective": "Circular 7-person seating",
+    "difficulty": "difficult",
+    "text": "A–G sit around a circular table facing centre. Two between C and B from right of C. Two between B and D. Three between C and F. G immediately left of E. How many between A and B from left of A?",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Source key confirms 1 person sits between A and B counted from left of A.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Source key confirms 1 person sits between A and B counted from left of A.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 74,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q075",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Evaluate universal affirmative syllogism",
+    "difficulty": "easy",
+    "text": "All cows are buttons. All fingers are buttons. Conclusions: (I) No cows are fingers. (II) Some fingers are cows.",
+    "options": [
+      "Both follow",
+      "Only I follows",
+      "Neither conclusion (I) nor (II) follows",
+      "Only II follows"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Invalid.\n\nB. Incorrect. Invalid.\n\nC. Correct. Overlap is possible but not certain; neither I nor II follows (either-or, not individually).\n\nD. Incorrect. Invalid.",
+    "optionRationales": [
+      "Invalid.",
+      "Invalid.",
+      "Overlap is possible but not certain; neither I nor II follows (either-or, not individually).",
+      "Invalid."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 75,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q021",
+    "chapterId": "general-science",
+    "topicId": "tissues",
+    "objective": "Identify tissue NOT connective",
+    "difficulty": "easy",
+    "text": "Which of the following is NOT an example of connective tissue?",
+    "options": [
+      "Cartilage",
+      "Blood",
+      "Skin",
+      "Bone"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Connective tissue.\n\nB. Incorrect. Fluid connective tissue.\n\nC. Correct. Skin's outer layer is epithelial tissue (an organ overall).\n\nD. Incorrect. Connective tissue.",
+    "optionRationales": [
+      "Connective tissue.",
+      "Fluid connective tissue.",
+      "Skin's outer layer is epithelial tissue (an organ overall).",
+      "Connective tissue."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 21,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q026",
+    "chapterId": "general-science",
+    "topicId": "chemical-reactions",
+    "objective": "Identify non-displacement reaction",
+    "difficulty": "easy",
+    "text": "Which reaction is NOT a displacement reaction?",
+    "options": [
+      "Na + H₂O → NaOH + H₂",
+      "HCl + NaOH → NaCl + H₂O",
+      "Fe + CuSO₄ → FeSO₄ + Cu",
+      "Zn + H₂SO₄ → ZnSO₄ + H₂"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Single displacement.\n\nB. Correct. Neutralisation (double displacement), not single displacement.\n\nC. Incorrect. Single displacement.\n\nD. Incorrect. Single displacement.",
+    "optionRationales": [
+      "Single displacement.",
+      "Neutralisation (double displacement), not single displacement.",
+      "Single displacement.",
+      "Single displacement."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 26,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q032",
+    "chapterId": "general-science",
+    "topicId": "sound",
+    "objective": "Identify property changed by striking harder",
+    "difficulty": "easy",
+    "text": "A tuning fork is struck harder. Which increases as a result?",
+    "options": [
+      "Frequency and amplitude",
+      "Frequency only",
+      "Neither",
+      "Amplitude only"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Frequency depends on fork geometry.\n\nB. Incorrect. Unchanged.\n\nC. Incorrect. Amplitude increases.\n\nD. Correct. Harder strike increases vibration amplitude (loudness) only.",
+    "optionRationales": [
+      "Frequency depends on fork geometry.",
+      "Unchanged.",
+      "Amplitude increases.",
+      "Harder strike increases vibration amplitude (loudness) only."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 32,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q038",
+    "chapterId": "general-science",
+    "topicId": "matter",
+    "objective": "Define heterogeneous mixture",
+    "difficulty": "easy",
+    "text": "Which of the following best describes a heterogeneous mixture?",
+    "options": [
+      "It has a single composition.",
+      "Its components are visibly distinct.",
+      "It is a pure substance.",
+      "It cannot be separated physically."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Homogeneous.\n\nB. Correct. Non-uniform composition with visibly distinct phases/components.\n\nC. Incorrect. False.\n\nD. Incorrect. Can be separated physically.",
+    "optionRationales": [
+      "Homogeneous.",
+      "Non-uniform composition with visibly distinct phases/components.",
+      "False.",
+      "Can be separated physically."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 38,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q042",
+    "chapterId": "general-science",
+    "topicId": "light",
+    "objective": "Predict image change in concave mirror",
+    "difficulty": "easy",
+    "text": "If an object is moved from beyond C towards F in front of a concave mirror, the image _______.",
+    "options": [
+      "becomes virtual and moves towards mirror",
+      "remains same size",
+      "becomes larger and moves away from the mirror",
+      "becomes smaller and moves closer"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Occurs inside F.\n\nB. Incorrect. False.\n\nC. Correct. Moves from between F & C out toward infinity while growing larger.\n\nD. Incorrect. Opposite.",
+    "optionRationales": [
+      "Occurs inside F.",
+      "False.",
+      "Moves from between F & C out toward infinity while growing larger.",
+      "Opposite."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 42,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q052",
+    "chapterId": "general-science",
+    "topicId": "sound",
+    "objective": "Define rarefaction in sound waves",
+    "difficulty": "easy",
+    "text": "During sound propagation in air, rarefaction is the region where:",
+    "options": [
+      "particles are very close",
+      "density is minimum",
+      "wavelength becomes zero",
+      "pressure is high"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Compression.\n\nB. Correct. Rarefaction is a low-pressure, minimum-density region.\n\nC. Incorrect. False.\n\nD. Incorrect. Compression.",
+    "optionRationales": [
+      "Compression.",
+      "Rarefaction is a low-pressure, minimum-density region.",
+      "False.",
+      "Compression."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 52,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q065",
+    "chapterId": "general-science",
+    "topicId": "tissues",
+    "objective": "Identify incorrect muscular tissue statement",
+    "difficulty": "easy",
+    "text": "Which is NOT a characteristic of muscular tissue?",
+    "options": [
+      "Voluntary muscles are skeletal muscles.",
+      "Limb muscles are voluntary.",
+      "Composed of muscle fibres.",
+      "Cardiac muscles are voluntary muscles."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. True.\n\nB. Incorrect. True.\n\nC. Incorrect. True.\n\nD. Correct. Cardiac muscles are involuntary, not voluntary.",
+    "optionRationales": [
+      "True.",
+      "True.",
+      "True.",
+      "Cardiac muscles are involuntary, not voluntary."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 65,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q070",
+    "chapterId": "general-science",
+    "topicId": "tissues",
+    "objective": "Identify item NOT lined by epithelial tissue",
+    "difficulty": "easy",
+    "text": "Which of the following is NOT lined by epithelial tissue?",
+    "options": [
+      "Skin",
+      "Kidney tubules",
+      "Blood",
+      "Lung alveoli"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Stratified squamous epithelium.\n\nB. Incorrect. Cuboidal epithelium.\n\nC. Correct. Blood is a fluid connective tissue, not lined by epithelium.\n\nD. Incorrect. Simple squamous epithelium.",
+    "optionRationales": [
+      "Stratified squamous epithelium.",
+      "Cuboidal epithelium.",
+      "Blood is a fluid connective tissue, not lined by epithelium.",
+      "Simple squamous epithelium."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 70,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q035",
+    "chapterId": "general-awareness",
+    "topicId": "indian-polity",
+    "objective": "Define good governance",
+    "difficulty": "easy",
+    "text": "Good governance means:",
+    "options": [
+      "Government control over media",
+      "Transparent, accountable, and citizen-friendly administration",
+      "Powerful political leaders",
+      "Only strict laws"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Core hallmarks: transparency, accountability, responsiveness, and citizen-centricity.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Core hallmarks: transparency, accountability, responsiveness, and citizen-centricity.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 35,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-alp:2026:13feb-s1:q068",
+    "chapterId": "general-awareness",
+    "topicId": "government-schemes",
+    "objective": "Identify 3rd state with full functional literacy ULLAS",
+    "difficulty": "easy",
+    "text": "Which Indian state became the third to achieve full functional literacy under ULLAS - Nav Bharat Saaksharta Karyakram in June 2025?",
+    "options": [
+      "Gujarat",
+      "Tripura",
+      "Assam",
+      "Kerala"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Tripura became the 3rd state (after Mizoram and Goa) in June 2025.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Achieved earlier outside ULLAS.",
+    "optionRationales": [
+      "Incorrect.",
+      "Tripura became the 3rd state (after Mizoram and Goa) in June 2025.",
+      "Incorrect.",
+      "Achieved earlier outside ULLAS."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper"
+    },
+    "examProfiles": [
+      "rrb-alp"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB ALP",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2026,
+      "date": "2026-02-13",
+      "shift": "Shift 1",
+      "stage": "CBT 1",
+      "paperCode": null,
+      "questionNumber": 68,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/alp/pyq/2026-13-feb-shift-1-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  }
+]

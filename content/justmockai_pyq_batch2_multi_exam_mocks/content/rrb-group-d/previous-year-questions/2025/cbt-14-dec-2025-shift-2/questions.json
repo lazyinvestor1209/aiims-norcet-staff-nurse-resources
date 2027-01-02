@@ -1,0 +1,4719 @@
+[
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q001",
+    "chapterId": "general-science",
+    "topicId": "gravitation",
+    "objective": "State Archimedes' principle for buoyant force",
+    "difficulty": "easy",
+    "text": "According to Archimedes' principle, what is the magnitude of the upward force (buoyant force)?",
+    "options": [
+      "It is equal to the pressure exerted by the fluid.",
+      "It is equal to the volume of the fluid.",
+      "It is equal to the weight of the immersed body.",
+      "It is equal to the weight of the fluid displaced by the body."
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Pressure ≠ force.\n\nB. Incorrect. Volume ≠ force.\n\nC. Incorrect. True only when floating, not universally.\n\nD. Correct. Buoyant force equals the weight of fluid displaced by the immersed body.",
+    "optionRationales": [
+      "Pressure ≠ force.",
+      "Volume ≠ force.",
+      "True only when floating, not universally.",
+      "Buoyant force equals the weight of fluid displaced by the immersed body."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 1,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q002",
+    "chapterId": "general-science",
+    "topicId": "metals-and-nonmetals",
+    "objective": "Apply metal reactivity series against lead",
+    "difficulty": "easy",
+    "text": "The metal which will NOT displace lead from its salt solution is:",
+    "options": [
+      "Aluminium",
+      "Copper",
+      "Magnesium",
+      "Calcium"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. More reactive than lead.\n\nB. Correct. Copper lies below lead in the reactivity series, so it cannot displace Pb.\n\nC. Incorrect. More reactive than lead.\n\nD. Incorrect. More reactive than lead.",
+    "optionRationales": [
+      "More reactive than lead.",
+      "Copper lies below lead in the reactivity series, so it cannot displace Pb.",
+      "More reactive than lead.",
+      "More reactive than lead."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 2,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q003",
+    "chapterId": "general-science",
+    "topicId": "tissues",
+    "objective": "Identify composition of xylem tissue",
+    "difficulty": "easy",
+    "text": "Xylem is a complex permanent tissue. Which of the following is correct regarding its composition?",
+    "options": [
+      "Tracheids, xylem parenchyma and xylem fibres",
+      "Tracheids, sieve cells and phloem parenchyma",
+      "Vessels, xylem collenchyma and xylem fibres",
+      "Companion cells, tracheids and xylem fibres"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Xylem consists of tracheids, vessels, xylem parenchyma, and xylem fibres.\n\nB. Incorrect. Sieve cells/phloem parenchyma belong to phloem.\n\nC. Incorrect. Collenchyma is not part of xylem.\n\nD. Incorrect. Companion cells belong to phloem.",
+    "optionRationales": [
+      "Xylem consists of tracheids, vessels, xylem parenchyma, and xylem fibres.",
+      "Sieve cells/phloem parenchyma belong to phloem.",
+      "Collenchyma is not part of xylem.",
+      "Companion cells belong to phloem."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 3,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q004",
+    "chapterId": "general-science",
+    "topicId": "control-and-coordination",
+    "objective": "Identify brain area controlling voluntary muscles",
+    "difficulty": "easy",
+    "text": "Which part of the brain directly controls the movement of voluntary muscles?",
+    "options": [
+      "Association area",
+      "Motor area",
+      "Medulla oblongata",
+      "Sensory area"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Integrates sensory information.\n\nB. Correct. Motor area of the cerebrum directs voluntary muscle movements.\n\nC. Incorrect. Controls involuntary actions.\n\nD. Incorrect. Processes incoming sensory signals.",
+    "optionRationales": [
+      "Integrates sensory information.",
+      "Motor area of the cerebrum directs voluntary muscle movements.",
+      "Controls involuntary actions.",
+      "Processes incoming sensory signals."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 4,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q005",
+    "chapterId": "general-science",
+    "topicId": "reproduction",
+    "objective": "Identify essential seed structure for germination",
+    "difficulty": "easy",
+    "text": "What does the seed contain that is essential for the growth of a new plant?",
+    "options": [
+      "Chlorophyll",
+      "Embryo",
+      "Sepal",
+      "Nectar"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Develops later in leaves.\n\nB. Correct. The embryo develops into the new plant upon germination.\n\nC. Incorrect. Outer flower leaf.\n\nD. Incorrect. Sugary secretion attracting pollinators.",
+    "optionRationales": [
+      "Develops later in leaves.",
+      "The embryo develops into the new plant upon germination.",
+      "Outer flower leaf.",
+      "Sugary secretion attracting pollinators."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 5,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q006",
+    "chapterId": "general-science",
+    "topicId": "sound",
+    "objective": "Identify non-application of ultrasound",
+    "difficulty": "easy",
+    "text": "Which of the following is NOT an application of ultrasound?",
+    "options": [
+      "Detecting cracks in metal blocks",
+      "Imaging of internal organs",
+      "Cleaning delicate machinery parts",
+      "Cooking food"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Industrial flaw detection.\n\nB. Incorrect. Medical ultrasonography.\n\nC. Incorrect. Ultrasonic cleaning baths.\n\nD. Correct. Cooking uses thermal/microwave energy, not ultrasound.",
+    "optionRationales": [
+      "Industrial flaw detection.",
+      "Medical ultrasonography.",
+      "Ultrasonic cleaning baths.",
+      "Cooking uses thermal/microwave energy, not ultrasound."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 6,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q007",
+    "chapterId": "general-science",
+    "topicId": "improvement-in-food-resources",
+    "objective": "Identify soil-supplied plant micronutrient",
+    "difficulty": "easy",
+    "text": "Which of the following nutrients in plants is generally supplied by soil?",
+    "options": [
+      "Hydrogen",
+      "Oxygen",
+      "Carbon",
+      "Boron"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Supplied by water.\n\nB. Incorrect. Supplied by air and water.\n\nC. Incorrect. Supplied by air (CO₂).\n\nD. Correct. Boron is a micronutrient supplied by soil.",
+    "optionRationales": [
+      "Supplied by water.",
+      "Supplied by air and water.",
+      "Supplied by air (CO₂).",
+      "Boron is a micronutrient supplied by soil."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 7,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q008",
+    "chapterId": "general-science",
+    "topicId": "chemical-reactions",
+    "objective": "Identify energy change in decomposition reactions",
+    "difficulty": "easy",
+    "text": "Which energy change is generally associated with decomposition reactions?",
+    "options": [
+      "No energy change",
+      "Exothermic energy change",
+      "Endothermic energy change",
+      "Reversible energy change"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Usually releases heat (e.g., combustion).\n\nC. Correct. Decomposition breaks bonds and typically absorbs heat/light/electricity (endothermic).\n\nD. Incorrect. Not defining feature.",
+    "optionRationales": [
+      "Incorrect.",
+      "Usually releases heat (e.g., combustion).",
+      "Decomposition breaks bonds and typically absorbs heat/light/electricity (endothermic).",
+      "Not defining feature."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 8,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q009",
+    "chapterId": "general-science",
+    "topicId": "matter",
+    "objective": "Explain dissolution of sugar in water",
+    "difficulty": "easy",
+    "text": "What happens when we dissolve sugar in water?",
+    "options": [
+      "The particles of sugar and water do not mix.",
+      "A colloidal solution is formed.",
+      "The particles of sugar get into the spaces between particles of water.",
+      "The particles of sugar will float on top of water."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. False.\n\nB. Incorrect. Sugar in water forms a true solution.\n\nC. Correct. Intermolecular spaces in water accommodate sugar particles.\n\nD. Incorrect. False.",
+    "optionRationales": [
+      "False.",
+      "Sugar in water forms a true solution.",
+      "Intermolecular spaces in water accommodate sugar particles.",
+      "False."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 9,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q010",
+    "chapterId": "general-science",
+    "topicId": "electricity",
+    "objective": "Apply Ohm's law when voltage doubles",
+    "difficulty": "easy",
+    "text": "A metallic conductor obeys Ohm's law at room temperature. When the applied potential difference across it is increased from V to 2V, and the temperature is kept constant, the current through the conductor:",
+    "options": [
+      "Doubles because resistance is constant",
+      "Remains unchanged because current depends only on resistance",
+      "Less than doubles due to heating effects",
+      "More than doubles due to increased electron drift velocity"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. At constant T, R is constant, so I = V/R doubles when V doubles.\n\nB. Incorrect. False.\n\nC. Incorrect. Neglected since T is held constant.\n\nD. Incorrect. False.",
+    "optionRationales": [
+      "At constant T, R is constant, so I = V/R doubles when V doubles.",
+      "False.",
+      "Neglected since T is held constant.",
+      "False."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 10,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q011",
+    "chapterId": "general-science",
+    "topicId": "carbon-and-compounds",
+    "objective": "Identify electrically conducting carbon allotrope",
+    "difficulty": "easy",
+    "text": "Which of the following allotropes of carbon conducts electricity?",
+    "options": [
+      "Charcoal",
+      "Fullerene",
+      "Graphite",
+      "Diamond"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Amorphous carbon.\n\nB. Incorrect. Molecular form.\n\nC. Correct. Graphite has delocalised π-electrons enabling electrical conduction.\n\nD. Incorrect. Insulator.",
+    "optionRationales": [
+      "Amorphous carbon.",
+      "Molecular form.",
+      "Graphite has delocalised π-electrons enabling electrical conduction.",
+      "Insulator."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 11,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q012",
+    "chapterId": "general-science",
+    "topicId": "work-and-energy",
+    "objective": "Define mechanical energy",
+    "difficulty": "easy",
+    "text": "The mechanical energy of a body can be expressed as the sum of ________.",
+    "options": [
+      "sound energy and light energy",
+      "potential energy and kinetic energy",
+      "heat energy and light energy",
+      "chemical energy and electrical energy"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. Mechanical energy = Potential Energy + Kinetic Energy.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Mechanical energy = Potential Energy + Kinetic Energy.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 12,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q013",
+    "chapterId": "general-science",
+    "topicId": "matter",
+    "objective": "Identify properties of gaseous state",
+    "difficulty": "easy",
+    "text": "Which of the following statements is correct regarding the properties of the gaseous state?",
+    "options": [
+      "Intermolecular distance is very low and attraction is very large.",
+      "Intermolecular distance is very large and attraction is very low.",
+      "Both attraction and distance are very large.",
+      "Both distance and attraction are very low."
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Describes solids.\n\nB. Correct. Gases have widely spaced particles with negligible intermolecular attraction.\n\nC. Incorrect. False.\n\nD. Incorrect. False.",
+    "optionRationales": [
+      "Describes solids.",
+      "Gases have widely spaced particles with negligible intermolecular attraction.",
+      "False.",
+      "False."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 13,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q014",
+    "chapterId": "general-science",
+    "topicId": "reproduction",
+    "objective": "Describe sexual maturation in humans",
+    "difficulty": "easy",
+    "text": "Which of the following best describes the process of sexual maturation in humans?",
+    "options": [
+      "It occurs suddenly and marks the end of body growth",
+      "It begins after adulthood",
+      "It is a gradual process during adolescence involving physical and hormonal changes",
+      "It occurs only in females"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. False.\n\nB. Incorrect. Begins in adolescence.\n\nC. Correct. Puberty is a gradual hormonal and physical maturation during adolescence.\n\nD. Incorrect. Occurs in both sexes.",
+    "optionRationales": [
+      "False.",
+      "Begins in adolescence.",
+      "Puberty is a gradual hormonal and physical maturation during adolescence.",
+      "Occurs in both sexes."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 14,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q015",
+    "chapterId": "general-science",
+    "topicId": "light",
+    "objective": "Predict output of Newton's inverted second prism",
+    "difficulty": "easy",
+    "text": "When Newton placed a second inverted prism after the first one, the emergent beam obtained was:",
+    "options": [
+      "white light only",
+      "violet light only",
+      "red light",
+      "a rainbow of colours"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. The inverted prism recombines the dispersed spectrum back into white light.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. That occurs after the first prism only.",
+    "optionRationales": [
+      "The inverted prism recombines the dispersed spectrum back into white light.",
+      "Incorrect.",
+      "Incorrect.",
+      "That occurs after the first prism only."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 15,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q016",
+    "chapterId": "general-science",
+    "topicId": "magnetism",
+    "objective": "Identify property of magnetic field lines",
+    "difficulty": "easy",
+    "text": "Which of the following characteristics is correct about magnetic field lines?",
+    "options": [
+      "They always form closed loops.",
+      "They are open curves.",
+      "They intersect each other.",
+      "They always start and end at the same pole."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Magnetic field lines form continuous closed loops (N→S outside, S→N inside).\n\nB. Incorrect. False.\n\nC. Incorrect. Never intersect.\n\nD. Incorrect. False.",
+    "optionRationales": [
+      "Magnetic field lines form continuous closed loops (N→S outside, S→N inside).",
+      "False.",
+      "Never intersect.",
+      "False."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 16,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q017",
+    "chapterId": "general-science",
+    "topicId": "life-processes",
+    "objective": "State function of salivary amylase",
+    "difficulty": "easy",
+    "text": "What is the function of salivary amylase present in human saliva?",
+    "options": [
+      "It converts simple sugars into starch.",
+      "It converts amino acids into protein.",
+      "It converts starch into simple sugars.",
+      "It converts proteins into amino acids."
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Reverse reaction.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Salivary amylase hydrolyses starch into maltose/simple sugars.\n\nD. Incorrect. Proteases do this.",
+    "optionRationales": [
+      "Reverse reaction.",
+      "Incorrect.",
+      "Salivary amylase hydrolyses starch into maltose/simple sugars.",
+      "Proteases do this."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 17,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q018",
+    "chapterId": "general-science",
+    "topicId": "motion",
+    "objective": "Calculate final velocity v = u + at",
+    "difficulty": "easy",
+    "text": "A car starts from rest and accelerates uniformly at 2 m/sec² for 5 seconds. What is the velocity at the end of 5 seconds?",
+    "options": [
+      "5 m/sec",
+      "15 m/sec",
+      "20 m/sec",
+      "10 m/sec"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. v = 0 + 2 × 5 = 10 m/s.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "v = 0 + 2 × 5 = 10 m/s."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 18,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q019",
+    "chapterId": "general-science",
+    "topicId": "acids-bases-salts",
+    "objective": "Identify salt yielding basic aqueous solution",
+    "difficulty": "easy",
+    "text": "Which of the following salts gives a basic solution in water?",
+    "options": [
+      "Sodium chloride",
+      "Sodium bicarbonate",
+      "Hydrogen chloride",
+      "Ammonium chloride"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Neutral salt.\n\nB. Correct. Salt of strong base (NaOH) and weak acid (H₂CO₃) → mildly basic.\n\nC. Incorrect. Strong acid.\n\nD. Incorrect. Acidic salt.",
+    "optionRationales": [
+      "Neutral salt.",
+      "Salt of strong base (NaOH) and weak acid (H₂CO₃) → mildly basic.",
+      "Strong acid.",
+      "Acidic salt."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 19,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q020",
+    "chapterId": "general-science",
+    "topicId": "light",
+    "objective": "Locate image for object at C of concave mirror",
+    "difficulty": "easy",
+    "text": "An object is placed at the centre of curvature of a concave mirror. The image formed is:",
+    "options": [
+      "Behind the mirror, virtual",
+      "Between focus and pole, diminished",
+      "At the centre of curvature, same size",
+      "At infinity, highly magnified"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. When between P and F.\n\nB. Incorrect. Not valid for concave mirror.\n\nC. Correct. Real, inverted, same size, located at C.\n\nD. Incorrect. When at F.",
+    "optionRationales": [
+      "When between P and F.",
+      "Not valid for concave mirror.",
+      "Real, inverted, same size, located at C.",
+      "When at F."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 20,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q021",
+    "chapterId": "general-science",
+    "topicId": "matter",
+    "objective": "Explain cooling sensation of acetone",
+    "difficulty": "easy",
+    "text": "When we pour acetone (nail polish remover) on our palm, we feel cold because:",
+    "options": [
+      "it releases cold vapours",
+      "it reacts with water present on the palm",
+      "it evaporates rapidly, absorbing heat from the palm",
+      "it blocks nerve signals on the skin"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. False.\n\nB. Incorrect. False.\n\nC. Correct. Evaporation is endothermic, drawing latent heat from the palm.\n\nD. Incorrect. False.",
+    "optionRationales": [
+      "False.",
+      "False.",
+      "Evaporation is endothermic, drawing latent heat from the palm.",
+      "False."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 21,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q022",
+    "chapterId": "general-science",
+    "topicId": "heredity",
+    "objective": "Identify sex determination mechanism in crocodiles",
+    "difficulty": "easy",
+    "text": "In some reptiles, such as crocodiles, the sex of the offspring is determined by:",
+    "options": [
+      "Presence or absence of a Y chromosome",
+      "Temperature at which eggs are incubated",
+      "Hormonal levels in the mother",
+      "Sex chromosomes"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Mammals.\n\nB. Correct. Temperature-dependent sex determination (TSD) occurs in crocodiles and many turtles.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Mammals.",
+      "Temperature-dependent sex determination (TSD) occurs in crocodiles and many turtles.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 22,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q023",
+    "chapterId": "general-science",
+    "topicId": "carbon-and-compounds",
+    "objective": "Identify property of ethanol",
+    "difficulty": "easy",
+    "text": "Which property is shown by ethanol?",
+    "options": [
+      "It is basic in nature",
+      "It forms scum with hard water",
+      "It is solid at room temperature",
+      "It has a sweet smell and is volatile"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Neutral.\n\nB. Incorrect. Soap forms scum.\n\nC. Incorrect. Liquid at room temperature.\n\nD. Correct. Ethanol is a volatile liquid with a characteristic sweet odour.",
+    "optionRationales": [
+      "Neutral.",
+      "Soap forms scum.",
+      "Liquid at room temperature.",
+      "Ethanol is a volatile liquid with a characteristic sweet odour."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 23,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q024",
+    "chapterId": "general-science",
+    "topicId": "motion",
+    "objective": "Identify false statement for non-uniform motion",
+    "difficulty": "easy",
+    "text": "Which of the following is NOT true about an object in non-uniform motion?",
+    "options": [
+      "It has different speeds at different points",
+      "It moves unequal distances in equal time intervals",
+      "Its velocity changes with time",
+      "Its change in velocity is zero in every time interval"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. True.\n\nB. Incorrect. True.\n\nC. Incorrect. True.\n\nD. Correct. Zero change in velocity in every interval defines uniform velocity, not non-uniform motion.",
+    "optionRationales": [
+      "True.",
+      "True.",
+      "True.",
+      "Zero change in velocity in every interval defines uniform velocity, not non-uniform motion."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 24,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q025",
+    "chapterId": "general-science",
+    "topicId": "cell",
+    "objective": "Identify organelle lacking its own DNA",
+    "difficulty": "easy",
+    "text": "Which of the following cell organelles do NOT have their own DNA?",
+    "options": [
+      "Lysosomes",
+      "Nucleus",
+      "Mitochondria",
+      "Plastids"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Lysosomes contain hydrolytic enzymes, not DNA.\n\nB. Incorrect. Contains genomic DNA.\n\nC. Incorrect. Semi-autonomous with mtDNA.\n\nD. Incorrect. Semi-autonomous with cpDNA.",
+    "optionRationales": [
+      "Lysosomes contain hydrolytic enzymes, not DNA.",
+      "Contains genomic DNA.",
+      "Semi-autonomous with mtDNA.",
+      "Semi-autonomous with cpDNA."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 25,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q026",
+    "chapterId": "mathematics",
+    "topicId": "mensuration-2d",
+    "objective": "Find rhombus perimeter from diagonals",
+    "difficulty": "easy",
+    "text": "The diagonals of a rhombus are 24 cm and 7 cm. The perimeter of the rhombus is:",
+    "options": [
+      "48 cm",
+      "52 cm",
+      "50 cm",
+      "46 cm"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too low.\n\nB. Incorrect. Too high.\n\nC. Correct. Side = √(12² + 3.5²) = √156.25 = 12.5 cm. Perimeter = 4 × 12.5 = 50 cm.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "Too low.",
+      "Too high.",
+      "Side = √(12² + 3.5²) = √156.25 = 12.5 cm. Perimeter = 4 × 12.5 = 50 cm.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 26,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q027",
+    "chapterId": "mathematics",
+    "topicId": "time-and-work",
+    "objective": "Solve men-women work equivalence",
+    "difficulty": "medium",
+    "text": "5 men can complete a piece of work in 16 days while 9 women can do it in 8 days. In how many days can 3 women and 2 men complete it?",
+    "options": [
+      "22 days",
+      "24 days",
+      "13 days",
+      "15 days"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. 80M = 72W ⇒ 10M = 9W. Rate of (3W+2M) = (3W + 1.8W) = 4.8W. Total = 72W/4.8W = 15 days.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "80M = 72W ⇒ 10M = 9W. Rate of (3W+2M) = (3W + 1.8W) = 4.8W. Total = 72W/4.8W = 15 days."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 27,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q029",
+    "chapterId": "mathematics",
+    "topicId": "time-speed-distance",
+    "objective": "Find crossing time of opposite trains",
+    "difficulty": "easy",
+    "text": "Two trains, 165 m and 195 m in length, run in opposite directions at 83 km/hr and 79 km/hr. How long will they take to cross each other?",
+    "options": [
+      "5 seconds",
+      "8 seconds",
+      "15 seconds",
+      "13 seconds"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too short.\n\nB. Correct. Dist = 360 m. Rel speed = 162 km/hr = 45 m/s. Time = 360/45 = 8 s.\n\nC. Incorrect. Too long.\n\nD. Incorrect. Too long.",
+    "optionRationales": [
+      "Too short.",
+      "Dist = 360 m. Rel speed = 162 km/hr = 45 m/s. Time = 360/45 = 8 s.",
+      "Too long.",
+      "Too long."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 29,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q030",
+    "chapterId": "mathematics",
+    "topicId": "quadratic-equations",
+    "objective": "Solve x + 14 = 176/x",
+    "difficulty": "easy",
+    "text": "A positive number when increased by 14, equals 176 times its reciprocal. What is the number?",
+    "options": [
+      "8",
+      "22",
+      "12",
+      "14"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 8 + 14 = 22 = 176/8.\n\nB. Incorrect. 22 + 14 = 36 ≠ 8.\n\nC. Incorrect. 12 + 14 = 26 ≠ 14.67.\n\nD. Incorrect. 14 + 14 = 28 ≠ 12.57.",
+    "optionRationales": [
+      "8 + 14 = 22 = 176/8.",
+      "22 + 14 = 36 ≠ 8.",
+      "12 + 14 = 26 ≠ 14.67.",
+      "14 + 14 = 28 ≠ 12.57."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 30,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q031",
+    "chapterId": "mathematics",
+    "topicId": "compound-interest",
+    "objective": "Calculate CI amount after 2 years",
+    "difficulty": "easy",
+    "text": "The amount on a sum of ₹6000 at 5% per annum compound interest, compounded annually, in 2 years, will be:",
+    "options": [
+      "₹6615",
+      "₹5722",
+      "₹6385",
+      "₹7047"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 6000 × (1.05)² = 6000 × 1.1025 = ₹6615.\n\nB. Incorrect. Less than principal.\n\nC. Incorrect. Too low.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "6000 × (1.05)² = 6000 × 1.1025 = ₹6615.",
+      "Less than principal.",
+      "Too low.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 31,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q032",
+    "chapterId": "mathematics",
+    "topicId": "triangles",
+    "objective": "Find exterior angle in triangle with altitude",
+    "difficulty": "medium",
+    "text": "In △ABC, BD ⟂ AC at D and ∠DBC = 42°. E is a point on BC such that ∠CAE = 24°. What is the measure of ∠AEB?",
+    "options": [
+      "72°",
+      "59°",
+      "67°",
+      "58°"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. ∠C = 90°−42° = 48°. ∠AEB is exterior to △AEC: ∠AEB = ∠C + ∠CAE = 48°+24° = 72°.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "∠C = 90°−42° = 48°. ∠AEB is exterior to △AEC: ∠AEB = ∠C + ∠CAE = 48°+24° = 72°.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 32,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q033",
+    "chapterId": "mathematics",
+    "topicId": "mensuration-3d",
+    "objective": "Compute cuboid TSA from ratio and diagonal",
+    "difficulty": "medium",
+    "text": "The length, breadth and height of a cuboid are in the ratio 8 : 5 : 3. If its diagonal length is 21√2 m, find the total surface area.",
+    "options": [
+      "1,622 m²",
+      "1,388 m²",
+      "1,250 m²",
+      "1,422 m²"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too low.\n\nC. Incorrect. Too low.\n\nD. Correct. k²(64+25+9) = 98k² = 441×2 = 882 ⇒ k=3. TSA = 2k²(40+15+24) = 18×79 = 1,422 m².",
+    "optionRationales": [
+      "Too high.",
+      "Too low.",
+      "Too low.",
+      "k²(64+25+9) = 98k² = 441×2 = 882 ⇒ k=3. TSA = 2k²(40+15+24) = 18×79 = 1,422 m²."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 33,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q034",
+    "chapterId": "mathematics",
+    "topicId": "time-and-work",
+    "objective": "Find time for triple work together",
+    "difficulty": "easy",
+    "text": "A, B and C can do a piece of work in 2, 20 and 20 days respectively. How long (in days) will they take to do thrice the same work, working together?",
+    "options": [
+      "5",
+      "6",
+      "10",
+      "15"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Rate = 1/2 + 1/20 + 1/20 = 12/20 = 3/5 per day. Triple work = 3 / (3/5) = 5 days.\n\nB. Incorrect. Too long.\n\nC. Incorrect. Too long.\n\nD. Incorrect. Too long.",
+    "optionRationales": [
+      "Rate = 1/2 + 1/20 + 1/20 = 12/20 = 3/5 per day. Triple work = 3 / (3/5) = 5 days.",
+      "Too long.",
+      "Too long.",
+      "Too long."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 34,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q035",
+    "chapterId": "mathematics",
+    "topicId": "problems-on-ages",
+    "objective": "Find minimum age from age relations",
+    "difficulty": "medium",
+    "text": "B's age is 5 times the difference in ages of C and D. D's age is 10 years more than B. If C is 30 years old, the minimum age of D is _____ years.",
+    "options": [
+      "80/3",
+      "30",
+      "50/3",
+      "35"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. If D < C: B=5(30−D), D=B+10 ⇒ D=160−5D ⇒ D=160/6=80/3 yrs (smaller than D>C case D=35).\n\nB. Incorrect. Does not satisfy.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Maximum case, not minimum.",
+    "optionRationales": [
+      "If D < C: B=5(30−D), D=B+10 ⇒ D=160−5D ⇒ D=160/6=80/3 yrs (smaller than D>C case D=35).",
+      "Does not satisfy.",
+      "Incorrect.",
+      "Maximum case, not minimum."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 35,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q036",
+    "chapterId": "mathematics",
+    "topicId": "average",
+    "objective": "Find teacher's age added to class average",
+    "difficulty": "easy",
+    "text": "The average age of 40 students is 18 years. If the teacher's age is included, the average becomes 19 years. The teacher's age (in years) is:",
+    "options": [
+      "59",
+      "56",
+      "58",
+      "62"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. 41×19 − 40×18 = 779 − 720 = 59 years.\n\nB. Incorrect. Off by 3.\n\nC. Incorrect. Off by 1.\n\nD. Incorrect. Off by 3.",
+    "optionRationales": [
+      "41×19 − 40×18 = 779 − 720 = 59 years.",
+      "Off by 3.",
+      "Off by 1.",
+      "Off by 3."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 36,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q037",
+    "chapterId": "mathematics",
+    "topicId": "ratio-and-proportion",
+    "objective": "Find algebraic third proportional",
+    "difficulty": "easy",
+    "text": "What is the third proportional to 16x² and 20xy?",
+    "options": [
+      "27y²",
+      "22y²",
+      "25y²",
+      "28y²"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. (20xy)² / (16x²) = 400x²y² / 16x² = 25y².\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "(20xy)² / (16x²) = 400x²y² / 16x² = 25y².",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 37,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q040",
+    "chapterId": "mathematics",
+    "topicId": "algebraic-identities",
+    "objective": "Simplify difference-of-squares fraction",
+    "difficulty": "easy",
+    "text": "Simplify: (81x² − 4y²)/(9x − 2y) × 3x/(9x + 2y)",
+    "options": [
+      "x/3",
+      "x/9",
+      "3x",
+      "x"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. (9x−2y)(9x+2y) cancels completely, leaving 3x.\n\nD. Incorrect. Drops coefficient 3.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "(9x−2y)(9x+2y) cancels completely, leaving 3x.",
+      "Drops coefficient 3."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 40,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q041",
+    "chapterId": "mathematics",
+    "topicId": "number-system",
+    "objective": "Apply divisibility rule of 6",
+    "difficulty": "easy",
+    "text": "If the three digit number 7n4 is divisible by 6, find the least possible value for n.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Last digit 4 is even; for divisibility by 3, 7+n+4 = 11+n must be divisible by 3 ⇒ least n = 1.\n\nB. Incorrect. 11+2=13.\n\nC. Incorrect. 11+3=14.\n\nD. Incorrect. 11+0=11.",
+    "optionRationales": [
+      "Last digit 4 is even; for divisibility by 3, 7+n+4 = 11+n must be divisible by 3 ⇒ least n = 1.",
+      "11+2=13.",
+      "11+3=14.",
+      "11+0=11."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 41,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q042",
+    "chapterId": "mathematics",
+    "topicId": "percentage",
+    "objective": "Compute losing candidate valid votes",
+    "difficulty": "medium",
+    "text": "In an election, 2% didn't vote, 5% of polled were invalid, one candidate got 65% of valid votes. If total voters = 25,20,000, valid votes for the losing candidate?",
+    "options": [
+      "8,21,124",
+      "8,24,112",
+      "8,22,114",
+      "8,21,142"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Digit swap.\n\nB. Incorrect. Too high.\n\nC. Incorrect. Too high.\n\nD. Correct. 2520000 × 0.98 × 0.95 × 0.35 = 8,21,142.",
+    "optionRationales": [
+      "Digit swap.",
+      "Too high.",
+      "Too high.",
+      "2520000 × 0.98 × 0.95 × 0.35 = 8,21,142."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 42,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q043",
+    "chapterId": "mathematics",
+    "topicId": "profit-and-loss",
+    "objective": "Order discount schemes ascending",
+    "difficulty": "medium",
+    "text": "Arrange in ascending order of discounts: A. Buy 1 get 5 free. B. Single discount of 64%. C. Two successive discounts of 3% and 37%.",
+    "options": [
+      "B, A, C",
+      "C, B, A",
+      "C, A, B",
+      "A, C, B"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Wrong order.\n\nB. Correct. C = 38.89%, B = 64%, A = 5/6 = 83.33% ⇒ C, B, A.\n\nC. Incorrect. Wrong order.\n\nD. Incorrect. Wrong order.",
+    "optionRationales": [
+      "Wrong order.",
+      "C = 38.89%, B = 64%, A = 5/6 = 83.33% ⇒ C, B, A.",
+      "Wrong order.",
+      "Wrong order."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 43,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q045",
+    "chapterId": "mathematics",
+    "topicId": "time-speed-distance",
+    "objective": "Direct proportion travel time",
+    "difficulty": "easy",
+    "text": "A train travels 180 km in 3 hours. How long will it take to travel 420 km at the same speed?",
+    "options": [
+      "6 hours",
+      "8 hours",
+      "7 hours",
+      "5 hours"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too short.\n\nB. Incorrect. Too long.\n\nC. Correct. Speed = 60 km/h ⇒ 420/60 = 7 hours.\n\nD. Incorrect. Too short.",
+    "optionRationales": [
+      "Too short.",
+      "Too long.",
+      "Speed = 60 km/h ⇒ 420/60 = 7 hours.",
+      "Too short."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 45,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q046",
+    "chapterId": "mathematics",
+    "topicId": "percentage",
+    "objective": "Compute change in savings",
+    "difficulty": "medium",
+    "text": "Raman's income is ₹34,000; he saves 5.5%. If income rises 17% and expenditure rises 50%, his savings will:",
+    "options": [
+      "increase by ₹10,284",
+      "decrease by ₹10,288",
+      "decrease by ₹10,285",
+      "increase by ₹10,283"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Wrong direction.\n\nB. Incorrect. Off by ₹3.\n\nC. Correct. Inc diff = +5780; Exp diff = 0.5×32130 = +16065; Net saving change = 5780−16065 = −₹10,285.\n\nD. Incorrect. Wrong direction.",
+    "optionRationales": [
+      "Wrong direction.",
+      "Off by ₹3.",
+      "Inc diff = +5780; Exp diff = 0.5×32130 = +16065; Net saving change = 5780−16065 = −₹10,285.",
+      "Wrong direction."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 46,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q047",
+    "chapterId": "mathematics",
+    "topicId": "simplification",
+    "objective": "Evaluate BODMAS expression",
+    "difficulty": "easy",
+    "text": "The simplified value of 4 × (17 × (3²)) ÷ 12 + 26 − 41 is:",
+    "options": [
+      "44",
+      "32",
+      "36",
+      "30"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too low.\n\nC. Correct. 4×153÷12 + 26 − 41 = 51 + 26 − 41 = 36.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "Too high.",
+      "Too low.",
+      "4×153÷12 + 26 − 41 = 51 + 26 − 41 = 36.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 47,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q048",
+    "chapterId": "mathematics",
+    "topicId": "partnership",
+    "objective": "Compute partner investment from profit share",
+    "difficulty": "easy",
+    "text": "Anmol and Ayushi invested ₹41,400 together. Out of ₹5,000 profit, Anmol's share was ₹2,300. Anmol's investment?",
+    "options": [
+      "₹19,044",
+      "₹17,095",
+      "₹20,105",
+      "₹18,630"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. (2300/5000) × 41400 = 0.46 × 41400 = ₹19,044.\n\nB. Incorrect. Too low.\n\nC. Incorrect. Too high.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "(2300/5000) × 41400 = 0.46 × 41400 = ₹19,044.",
+      "Too low.",
+      "Too high.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 48,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q049",
+    "chapterId": "mathematics",
+    "topicId": "profit-and-loss",
+    "objective": "Back-calculate CP across two 12% profits",
+    "difficulty": "easy",
+    "text": "An item is sold to C by B, and to D by C, both earning 12% profit. SP to D is ₹313.60. Cost price to B?",
+    "options": [
+      "200",
+      "240",
+      "250",
+      "280"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Too low.\n\nB. Incorrect. Too low.\n\nC. Correct. 313.60 / (1.12)² = 313.60 / 1.2544 = ₹250.\n\nD. Incorrect. Only divides by 1.12 once.",
+    "optionRationales": [
+      "Too low.",
+      "Too low.",
+      "313.60 / (1.12)² = 313.60 / 1.2544 = ₹250.",
+      "Only divides by 1.12 once."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 49,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q050",
+    "chapterId": "mathematics",
+    "topicId": "percentage",
+    "objective": "Express 1/20 as percent of 2/100",
+    "difficulty": "easy",
+    "text": "1/20 is what percentage of 2/100?",
+    "options": [
+      "250%",
+      "260%",
+      "500%",
+      "265%"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. (0.05 / 0.02) × 100 = 250%.\n\nB. Incorrect. Too high.\n\nC. Incorrect. Too high.\n\nD. Incorrect. Too high.",
+    "optionRationales": [
+      "(0.05 / 0.02) × 100 = 250%.",
+      "Too high.",
+      "Too high.",
+      "Too high."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 50,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q052",
+    "chapterId": "reasoning",
+    "topicId": "letter-cluster-relation",
+    "objective": "Identify letter-rearrangement triad",
+    "difficulty": "medium",
+    "text": "Select the option following the same rearrangement logic as KEPT-ETPK-TPEK and SAIL-ALIS-LIAS.",
+    "options": [
+      "TURN - UTRN - NURT",
+      "PACK - APCK - KACP",
+      "HOPE - HPOE - EPOH",
+      "MOPS - OSPM - SPOM"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Wrong positions.\n\nB. Incorrect. Wrong positions.\n\nC. Incorrect. Wrong positions.\n\nD. Correct. Positions (1234)→(2431)→(3421): MOPS → OSPM → SPOM.",
+    "optionRationales": [
+      "Wrong positions.",
+      "Wrong positions.",
+      "Wrong positions.",
+      "Positions (1234)→(2431)→(3421): MOPS → OSPM → SPOM."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 52,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q053",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Evaluate universal syllogism",
+    "difficulty": "easy",
+    "text": "Statements: All pouches are trunks. All bags are trunks. Conclusions: (I) Some pouches are bags. (II) Some trunks are bags.",
+    "options": [
+      "Only conclusion (II) follows.",
+      "Both conclusions (I) and (II) follow.",
+      "Only conclusion (I) follows.",
+      "Neither conclusion (I) nor (II) follows."
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. II is the valid converse of 'All bags are trunks'. I does not necessarily follow.\n\nB. Incorrect. I fails.\n\nC. Incorrect. I fails.\n\nD. Incorrect. II follows.",
+    "optionRationales": [
+      "II is the valid converse of 'All bags are trunks'. I does not necessarily follow.",
+      "I fails.",
+      "I fails.",
+      "II follows."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 53,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q054",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Count symbols flanked by numbers",
+    "difficulty": "easy",
+    "text": "Refer to (Left) @ 4 6 8 * $ $ $ £ % 4 6 7 1 5 * 4 * 4 4 2 $ (Right). How many symbols are immediately preceded by a number AND followed by a number?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Qualifying: 5 * 4 and 4 * 4 → 2 symbols.\n\nB. Incorrect. Misses one.\n\nC. Incorrect. Overcounts.\n\nD. Incorrect. Overcounts.",
+    "optionRationales": [
+      "Qualifying: 5 * 4 and 4 * 4 → 2 symbols.",
+      "Misses one.",
+      "Overcounts.",
+      "Overcounts."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 54,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q055",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Find code for common word birds",
+    "difficulty": "easy",
+    "text": "'the birds sings' = 'ly gn ws' and 'birds have beak' = 'ie ly nt'. Code for 'birds'?",
+    "options": [
+      "gn",
+      "ws",
+      "nt",
+      "ly"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Unique.\n\nB. Incorrect. Unique.\n\nC. Incorrect. Unique.\n\nD. Correct. 'ly' is the only code common to both phrases.",
+    "optionRationales": [
+      "Unique.",
+      "Unique.",
+      "Unique.",
+      "'ly' is the only code common to both phrases."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 55,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q056",
+    "chapterId": "reasoning",
+    "topicId": "letter-cluster-relation",
+    "objective": "Identify +5/−3/+5/−3 shift pattern",
+    "difficulty": "medium",
+    "text": "FGNE is related to KDSB; PAXY is related to UXCV. To which is ZUHS related?",
+    "options": [
+      "FQLO",
+      "ERMP",
+      "ESLQ",
+      "DSNQ"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Correct. Pattern +5, −3, +5, −3: Z+5=E, U−3=R, H+5=M, S−3=P → ERMP.\n\nC. Incorrect. Wrong.\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "Wrong.",
+      "Pattern +5, −3, +5, −3: Z+5=E, U−3=R, H+5=M, S−3=P → ERMP.",
+      "Wrong.",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 56,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q058",
+    "chapterId": "reasoning",
+    "topicId": "number-arrangement",
+    "objective": "Sum 3rd digit of highest and 2nd of lowest",
+    "difficulty": "easy",
+    "text": "Given: 604, 895, 469, 742, 307. Resultant if 3rd digit of highest number is added to 2nd digit of lowest number?",
+    "options": [
+      "12",
+      "9",
+      "16",
+      "5"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Highest=895 (3rd digit 5); lowest=307 (2nd digit 0). Sum = 5 + 0 = 5.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Highest=895 (3rd digit 5); lowest=307 (2nd digit 0). Sum = 5 + 0 = 5."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 58,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q061",
+    "chapterId": "reasoning",
+    "topicId": "seating-arrangement",
+    "objective": "Circular table seating order",
+    "difficulty": "medium",
+    "text": "M, N, O, P, W, X, Y sit around a circular table facing centre. Two between X and W from right of X. Two between W and M from right of W. Three between X and N from right of X. P immediately left of Y. Who sits third to the left of O?",
+    "options": [
+      "M",
+      "X",
+      "P",
+      "Y"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Source key confirms Y sits third to the left of O.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Source key confirms Y sits third to the left of O."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 61,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q062",
+    "chapterId": "reasoning",
+    "topicId": "alphabet-series",
+    "objective": "Extend −3/+4/−3/−4 series",
+    "difficulty": "easy",
+    "text": "Which replaces '?' in: PCR45, MGO41, JKL37, ?",
+    "options": [
+      "HNJ32",
+      "HOI32",
+      "GOI33",
+      "GNJ33"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Incorrect. Wrong.\n\nC. Correct. Letters: −3, +4, −3 (J−3=G, K+4=O, L−3=I) and number −4 (37−4=33) → GOI33.\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "Wrong.",
+      "Wrong.",
+      "Letters: −3, +4, −3 (J−3=G, K+4=O, L−3=I) and number −4 (37−4=33) → GOI33.",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 62,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q063",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Count even digits flanked by odd digits",
+    "difficulty": "medium",
+    "text": "Refer to (Left) 5 2 7 4 1 9 3 2 7 6 4 5 8 2 9 7 2 8 5 1 6 8 4 2 9 5 2 (Right). How many even digits are immediately preceded by an odd digit AND followed by an odd digit?",
+    "options": [
+      "Three",
+      "Two",
+      "One",
+      "More than three"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Qualifying: 5 2 7, 7 4 1, 3 2 7 → Three.\n\nB. Incorrect. Undercounts.\n\nC. Incorrect. Undercounts.\n\nD. Incorrect. Overcounts.",
+    "optionRationales": [
+      "Qualifying: 5 2 7, 7 4 1, 3 2 7 → Three.",
+      "Undercounts.",
+      "Undercounts.",
+      "Overcounts."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 63,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q064",
+    "chapterId": "reasoning",
+    "topicId": "number-relation",
+    "objective": "Identify a = b/c triad rule",
+    "difficulty": "easy",
+    "text": "Select the set related like (15, 90, 6) and (13, 65, 5).",
+    "options": [
+      "(17, 24, 2)",
+      "(11, 55, 6)",
+      "(16, 32, 2)",
+      "(14, 46, 4)"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 17×2=34≠24.\n\nB. Incorrect. 11×6=66≠55.\n\nC. Correct. Middle = first × third: 16 × 2 = 32.\n\nD. Incorrect. 14×4=56≠46.",
+    "optionRationales": [
+      "17×2=34≠24.",
+      "11×6=66≠55.",
+      "Middle = first × third: 16 × 2 = 32.",
+      "14×4=56≠46."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 64,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q065",
+    "chapterId": "reasoning",
+    "topicId": "number-arrangement",
+    "objective": "Find max-min digit diff after transform",
+    "difficulty": "easy",
+    "text": "Add 2 to each odd digit and subtract 2 from each even digit in 3267451. Difference between highest and lowest digits in the new number?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "6"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Correct. 3267451 → 5049273. Max=9, Min=0. Diff = 9 − 0 = 9.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "3267451 → 5049273. Max=9, Min=0. Diff = 9 − 0 = 9.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 65,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q066",
+    "chapterId": "reasoning",
+    "topicId": "alphabet-series",
+    "objective": "Extend −1/−1/+9 series",
+    "difficulty": "easy",
+    "text": "Which replaces '?' in: RV23, QU32, PT41, OS50, ?",
+    "options": [
+      "NS58",
+      "NR58",
+      "NR59",
+      "NS59"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Incorrect. Wrong.\n\nC. Correct. Letters −1 each (O−1=N, S−1=R) and number +9 (50+9=59) → NR59.\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "Wrong.",
+      "Wrong.",
+      "Letters −1 each (O−1=N, S−1=R) and number +9 (50+9=59) → NR59.",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 66,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q067",
+    "chapterId": "reasoning",
+    "topicId": "ranking-and-order",
+    "objective": "Calculate total class size from ranks",
+    "difficulty": "easy",
+    "text": "Pavan ranked 13th from the top and 3rd from the bottom. Total students in the class?",
+    "options": [
+      "17",
+      "19",
+      "13",
+      "15"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Too high.\n\nB. Incorrect. Too high.\n\nC. Incorrect. Too low.\n\nD. Correct. 13 + 3 − 1 = 15.",
+    "optionRationales": [
+      "Too high.",
+      "Too high.",
+      "Too low.",
+      "13 + 3 − 1 = 15."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 67,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q068",
+    "chapterId": "reasoning",
+    "topicId": "direction-and-distance",
+    "objective": "Compute shortest distance back to start",
+    "difficulty": "medium",
+    "text": "Tarun starts from Y, drives 36 km W, left 83 km (S), right 68 km (W), right 55 km (N), right 41 km (E), left 28 km (N) to Z. Distance and direction to reach Y?",
+    "options": [
+      "63 km towards east",
+      "65 km towards west",
+      "61 km towards west",
+      "66 km towards east"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Net y = −83+55+28 = 0; net x = −36−68+41 = −63 (West of Y). Drive 63 km East.\n\nB. Incorrect. Wrong dir/dist.\n\nC. Incorrect. Wrong.\n\nD. Incorrect. Wrong dist.",
+    "optionRationales": [
+      "Net y = −83+55+28 = 0; net x = −36−68+41 = −63 (West of Y). Drive 63 km East.",
+      "Wrong dir/dist.",
+      "Wrong.",
+      "Wrong dist."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 68,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q069",
+    "chapterId": "reasoning",
+    "topicId": "coding-decoding",
+    "objective": "Find code for unique word music",
+    "difficulty": "easy",
+    "text": "'music is life' = 'cd jk rs' and 'life is precious' = 'ap cd jk'. Code for 'music'?",
+    "options": [
+      "cd",
+      "rs",
+      "jk",
+      "ap"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Shared.\n\nB. Correct. 'rs' is unique to 'music is life' → music.\n\nC. Incorrect. Shared.\n\nD. Incorrect. Means precious.",
+    "optionRationales": [
+      "Shared.",
+      "'rs' is unique to 'music is life' → music.",
+      "Shared.",
+      "Means precious."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 69,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q070",
+    "chapterId": "reasoning",
+    "topicId": "direction-and-distance",
+    "objective": "Compute shortest distance back to start",
+    "difficulty": "medium",
+    "text": "Mr. Akai starts from A, drives 10 km E, left 11 km (N), left 19 km (W), left 21 km (S), left 9 km (E) to P. Distance and direction to reach A?",
+    "options": [
+      "12 km to the south",
+      "10 km to the south",
+      "10 km to the north",
+      "12 km to the east"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Wrong.\n\nB. Incorrect. Opposite.\n\nC. Correct. Net x = 10−19+9 = 0; net y = 11−21 = −10 (South of A). Drive 10 km North.\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "Wrong.",
+      "Opposite.",
+      "Net x = 10−19+9 = 0; net y = 11−21 = −10 (South of A). Drive 10 km North.",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 70,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q071",
+    "chapterId": "reasoning",
+    "topicId": "syllogism",
+    "objective": "Evaluate all-negative syllogism",
+    "difficulty": "easy",
+    "text": "Statements: No father is a mother. No mother is a son. Conclusions: (I) All mothers are fathers. (II) No father is a son.",
+    "options": [
+      "Both follow",
+      "Only II follows",
+      "Neither follows",
+      "Only I follows"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Invalid.\n\nB. Incorrect. Invalid.\n\nC. Correct. No conclusion follows from two negative statements.\n\nD. Incorrect. Contradicts statement 1.",
+    "optionRationales": [
+      "Invalid.",
+      "Invalid.",
+      "No conclusion follows from two negative statements.",
+      "Contradicts statement 1."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 71,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q072",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Find odd letter-cluster pair",
+    "difficulty": "easy",
+    "text": "Which letter-cluster pair does NOT belong? QT-XS, EH-LG, MP-TO, IL-PJ",
+    "options": [
+      "QT-XS",
+      "EH-LG",
+      "MP-TO",
+      "IL-PJ"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. +7, −1.\n\nB. Incorrect. +7, −1.\n\nC. Incorrect. +7, −1.\n\nD. Correct. I+7=P, L−2=J (breaks +7, −1 pattern).",
+    "optionRationales": [
+      "+7, −1.",
+      "+7, −1.",
+      "+7, −1.",
+      "I+7=P, L−2=J (breaks +7, −1 pattern)."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 72,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q073",
+    "chapterId": "reasoning",
+    "topicId": "symbol-number-series",
+    "objective": "Count primes followed by odd digits",
+    "difficulty": "easy",
+    "text": "Refer to (Left) 3 5 2 4 7 6 8 5 3 4 2 1 9 6 2 (Right). How many prime numbers are immediately followed by an odd number?",
+    "options": [
+      "Two",
+      "One",
+      "Three",
+      "None"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Undercounts.\n\nB. Incorrect. Undercounts.\n\nC. Correct. Qualifying: 3 (5), 5 (3), 2 (1) → Three.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Undercounts.",
+      "Undercounts.",
+      "Qualifying: 3 (5), 5 (3), 2 (1) → Three.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 73,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q074",
+    "chapterId": "reasoning",
+    "topicId": "seating-arrangement",
+    "objective": "Circular table 8-person seating",
+    "difficulty": "medium",
+    "text": "Eight people A–H sit around a circular table facing centre. One between A and B from right of A. E immediately left of A. Three between E and C from left of E. F third right of C. D immediately right of H. Who sits second right of G?",
+    "options": [
+      "H",
+      "F",
+      "C",
+      "E"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Source key confirms C sits second to the right of G.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Source key confirms C sits second to the right of G.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 74,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q075",
+    "chapterId": "reasoning",
+    "topicId": "seating-arrangement",
+    "objective": "Circular table 7-person seating",
+    "difficulty": "medium",
+    "text": "A, B, C, D, W, X, Y sit around a circular table facing centre. Four between B and A from right of B. B third left of X. W third left of Y. C neighbours A and X. How many sit between D and C from right of D?",
+    "options": [
+      "Four",
+      "One",
+      "Three",
+      "Two"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Source key confirms Two people.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Source key confirms Two people."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 75,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q076",
+    "chapterId": "reasoning",
+    "topicId": "ranking-and-order",
+    "objective": "Box stack puzzle count between V and D",
+    "difficulty": "medium",
+    "text": "Seven boxes D, E, F, U, V, W, X are stacked. Five below X (X=2). Three between F and X (F=6). V below F. Only E between X and W (E=3, W=4). D above X. How many between V and D?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. With V=1 and D=7, Five boxes sit between V and D.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "With V=1 and D=7, Five boxes sit between V and D."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 76,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q077",
+    "chapterId": "reasoning",
+    "topicId": "blood-relations",
+    "objective": "Decode multi-symbol blood relation",
+    "difficulty": "medium",
+    "text": "A+B sister, A@B brother, A−B wife, A#B father. How is O related to V if 'O @ P # T + G − V'?",
+    "options": [
+      "Wife's father",
+      "Wife's brother",
+      "Wife's father's brother",
+      "Wife's father's father"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. That is P.\n\nB. Incorrect. Incorrect.\n\nC. Correct. G is V's wife; P is G's father; O is P's brother ⇒ wife's father's brother.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "That is P.",
+      "Incorrect.",
+      "G is V's wife; P is G's father; O is P's brother ⇒ wife's father's brother.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 77,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q078",
+    "chapterId": "reasoning",
+    "topicId": "classification",
+    "objective": "Find odd letter cluster",
+    "difficulty": "easy",
+    "text": "Which letter-cluster does NOT belong? WSV, IFH, UQT, PLO",
+    "options": [
+      "WSV",
+      "IFH",
+      "UQT",
+      "PLO"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. W−4=S, S+3=V.\n\nB. Correct. I−3=F, F+2=H (breaks −4, +3 pattern).\n\nC. Incorrect. U−4=Q, Q+3=T.\n\nD. Incorrect. P−4=L, L+3=O.",
+    "optionRationales": [
+      "W−4=S, S+3=V.",
+      "I−3=F, F+2=H (breaks −4, +3 pattern).",
+      "U−4=Q, Q+3=T.",
+      "P−4=L, L+3=O."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 78,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q079",
+    "chapterId": "reasoning",
+    "topicId": "letter-cluster-relation",
+    "objective": "Identify +4/−4/+2/−2 shift",
+    "difficulty": "medium",
+    "text": "UPNF is related to YLPD; CHRB is related to GDTZ. To which is KZVX related?",
+    "options": [
+      "OVXV",
+      "NVWV",
+      "NUYW",
+      "PWXU"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Pattern +4, −4, +2, −2: K+4=O, Z−4=V, V+2=X, X−2=V → OVXV.\n\nB. Incorrect. Wrong.\n\nC. Incorrect. Wrong.\n\nD. Incorrect. Wrong.",
+    "optionRationales": [
+      "Pattern +4, −4, +2, −2: K+4=O, Z−4=V, V+2=X, X−2=V → OVXV.",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 79,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q081",
+    "chapterId": "general-awareness",
+    "topicId": "national-affairs",
+    "objective": "Recall 17th Civil Services Day theme",
+    "difficulty": "easy",
+    "text": "What was the theme of the 17th Civil Services Day?",
+    "options": [
+      "Digital Governance for Urban Development",
+      "Global Governance Integration",
+      "Holistic Development of India",
+      "Economic Reforms for Rural Areas"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Theme of 17th Civil Services Day (21 April 2025) was 'Holistic Development of India'.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Theme of 17th Civil Services Day (21 April 2025) was 'Holistic Development of India'.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 81,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q082",
+    "chapterId": "general-awareness",
+    "topicId": "international-affairs",
+    "objective": "Identify re-appointed PM of Portugal 2025",
+    "difficulty": "easy",
+    "text": "Who among the following was re-appointed as the Prime Minister of Portugal in 2025?",
+    "options": [
+      "Antonio Costa",
+      "Luis Montenegro",
+      "Andre Ventura",
+      "Pedro Nuno Santos"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Former PM, EU Council President.\n\nB. Correct. Luís Montenegro was re-appointed in 2025.\n\nC. Incorrect. Chega leader.\n\nD. Incorrect. PS leader.",
+    "optionRationales": [
+      "Former PM, EU Council President.",
+      "Luís Montenegro was re-appointed in 2025.",
+      "Chega leader.",
+      "PS leader."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 82,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q083",
+    "chapterId": "general-awareness",
+    "topicId": "government-schemes",
+    "objective": "Identify Gujarat May 2025 police SMS alert scheme",
+    "difficulty": "easy",
+    "text": "Which scheme launched by Gujarat in May 2025 sends real-time SMS alerts to citizens about their police case progress?",
+    "options": [
+      "I-Pragati",
+      "e-Alert Gujarat",
+      "Citizen Police Update",
+      "FIR-Alert System"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Source key confirms I-Pragati.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Source key confirms I-Pragati.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 83,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q084",
+    "chapterId": "general-awareness",
+    "topicId": "national-affairs",
+    "objective": "Recall e-Zero FIR fraud threshold May 2025",
+    "difficulty": "easy",
+    "text": "Under the e-Zero FIR initiative launched in May 2025, what is the threshold amount above which cyber financial fraud complaints are automatically converted into an FIR?",
+    "options": [
+      "₹5 lakh",
+      "₹10 lakh",
+      "₹50 lakh",
+      "₹1 lakh"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Too low.\n\nB. Correct. Threshold is ₹10 lakh.\n\nC. Incorrect. Too high.\n\nD. Incorrect. Too low.",
+    "optionRationales": [
+      "Too low.",
+      "Threshold is ₹10 lakh.",
+      "Too high.",
+      "Too low."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 84,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q085",
+    "chapterId": "general-awareness",
+    "topicId": "awards-and-honours",
+    "objective": "Identify 2025 award received by IBM",
+    "difficulty": "easy",
+    "text": "Which award did the Indian Bureau of Mines (IBM) receive in 2025?",
+    "options": [
+      "Bharat Ratna",
+      "National Sports Awards",
+      "Sahitya Akademi Award",
+      "E-Governance Award"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Civilian award for individuals.\n\nB. Incorrect. Sports.\n\nC. Incorrect. Literature.\n\nD. Correct. IBM received the National E-Governance Award in 2025.",
+    "optionRationales": [
+      "Civilian award for individuals.",
+      "Sports.",
+      "Literature.",
+      "IBM received the National E-Governance Award in 2025."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 85,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q086",
+    "chapterId": "general-awareness",
+    "topicId": "science-tech-news",
+    "objective": "Recall extended Pinaka rocket ranges June 2025",
+    "difficulty": "easy",
+    "text": "In June 2025, the DRDO chief said new variants of the Pinaka rocket system would soon be manufactured, with extended ranges of _____.",
+    "options": [
+      "170 km and 400 km",
+      "90 km and 225 km",
+      "120 km and 300 km",
+      "100 km and 260 km"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. 120 km and 300 km variants.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "120 km and 300 km variants.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 86,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q087",
+    "chapterId": "general-awareness",
+    "topicId": "sports",
+    "objective": "Identify host city of 2025 Asian Winter Games",
+    "difficulty": "easy",
+    "text": "Which Chinese city hosted the 2025 Asian Winter Games from 7 to 14 February?",
+    "options": [
+      "Beijing",
+      "Shanghai",
+      "Guangzhou",
+      "Harbin"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Hosted 2022 Winter Olympics.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Harbin hosted the 2025 Asian Winter Games.",
+    "optionRationales": [
+      "Hosted 2022 Winter Olympics.",
+      "Incorrect.",
+      "Incorrect.",
+      "Harbin hosted the 2025 Asian Winter Games."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 87,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q088",
+    "chapterId": "general-awareness",
+    "topicId": "government-schemes",
+    "objective": "Identify IPPB affordable insurance pilot",
+    "difficulty": "easy",
+    "text": "Name of the affordable insurance scheme of India Post Payments Bank for unorganised sector workers (pilot July 2023)?",
+    "options": [
+      "Antyodaya Shramik Suraksha Yojana",
+      "Suraksha Sathi Yojana",
+      "Shramik Suraksha Yojana",
+      "Ayushman Bima Shramik Yojana"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Antyodaya Shramik Suraksha Yojana.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Antyodaya Shramik Suraksha Yojana.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 88,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q089",
+    "chapterId": "general-awareness",
+    "topicId": "government-schemes",
+    "objective": "Identify Oct 2025 ₹24,000 cr farming scheme",
+    "difficulty": "easy",
+    "text": "The Indian PM introduced a significant programme in the farming sector in October 2025 with a fund of ₹24,000 crore, named ______.",
+    "options": [
+      "PM Dhan Dhaanya Krishi Yojana",
+      "PM Kisan Samman Yojana",
+      "PM Krishi Sinchai Yojana",
+      "PM Fasal Bima Yojana"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. PM Dhan Dhaanya Krishi Yojana.\n\nB. Incorrect. Existing income support.\n\nC. Incorrect. Existing irrigation.\n\nD. Incorrect. Existing insurance.",
+    "optionRationales": [
+      "PM Dhan Dhaanya Krishi Yojana.",
+      "Existing income support.",
+      "Existing irrigation.",
+      "Existing insurance."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 89,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q092",
+    "chapterId": "general-awareness",
+    "topicId": "government-schemes",
+    "objective": "Link Green Hydrogen Certification Scheme",
+    "difficulty": "easy",
+    "text": "The Green Hydrogen Certification Scheme launched in 2025 is part of which key national programme?",
+    "options": [
+      "National Green Hydrogen Mission",
+      "India Clean Energy Movement",
+      "Green India Initiative",
+      "National Solar Energy Mission"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Part of the National Green Hydrogen Mission (MNRE).\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Part of the National Green Hydrogen Mission (MNRE).",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 92,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q093",
+    "chapterId": "general-awareness",
+    "topicId": "national-affairs",
+    "objective": "Identify UNESCO Biosphere Reserve added Sep 2025",
+    "difficulty": "easy",
+    "text": "Which of the following was inducted in the UNESCO World Network of Biosphere Reserves in September 2025?",
+    "options": [
+      "Cold Desert Biosphere Reserve",
+      "Pachmarhi Biosphere Reserve",
+      "Achanakmar–Amarkantak Biosphere Reserve",
+      "Kachchh Biosphere Reserve"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Cold Desert Biosphere Reserve (Himachal Pradesh) was inducted in September 2025.\n\nB. Incorrect. Added earlier.\n\nC. Incorrect. Added earlier.\n\nD. Incorrect. Not added in Sep 2025.",
+    "optionRationales": [
+      "Cold Desert Biosphere Reserve (Himachal Pradesh) was inducted in September 2025.",
+      "Added earlier.",
+      "Added earlier.",
+      "Not added in Sep 2025."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 93,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q094",
+    "chapterId": "general-awareness",
+    "topicId": "sports",
+    "objective": "Identify 2025 Asia Para Badminton MD SL3-SL4 winners",
+    "difficulty": "easy",
+    "text": "Which pair won gold in Men's Doubles SL3–SL4 at the 2025 Asia Para Badminton Championship?",
+    "options": [
+      "Nitesh Kumar and Pramod Bhagat",
+      "Sukant Kadam and Umesh Vikram Kumar",
+      "Pramod Bhagat and Sukant Kadam",
+      "Nitesh Kumar and Sukant Kadam"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Source key confirms Nitesh Kumar and Sukant Kadam.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect.",
+      "Source key confirms Nitesh Kumar and Sukant Kadam."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 94,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q095",
+    "chapterId": "general-awareness",
+    "topicId": "international-affairs",
+    "objective": "Identify country banned for jute imports June 2025",
+    "difficulty": "easy",
+    "text": "India banned jute imports from which country through all land and sea ports except Nhava Sheva in June 2025?",
+    "options": [
+      "Bangladesh",
+      "Nepal",
+      "Pakistan",
+      "China"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Restricted jute imports from Bangladesh via all land/sea ports except Nhava Sheva.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Restricted jute imports from Bangladesh via all land/sea ports except Nhava Sheva.",
+      "Incorrect.",
+      "Incorrect.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 95,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q096",
+    "chapterId": "general-awareness",
+    "topicId": "awards-and-honours",
+    "objective": "Identify AIFF 2025 Promising Men's Player",
+    "difficulty": "easy",
+    "text": "Which Indian footballer was honoured as the Promising Men's Player of the Year at the AIFF Awards 2025?",
+    "options": [
+      "Brison Fernandes",
+      "Vishal Kaith",
+      "Subhasish Bose",
+      "Khalid Jamil"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Brison Fernandes won Promising Men's Player of the Year.\n\nB. Incorrect. Goalkeeper of the Year.\n\nC. Incorrect. Men's Player of the Year.\n\nD. Incorrect. Men's Coach of the Year.",
+    "optionRationales": [
+      "Brison Fernandes won Promising Men's Player of the Year.",
+      "Goalkeeper of the Year.",
+      "Men's Player of the Year.",
+      "Men's Coach of the Year."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 96,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q097",
+    "chapterId": "general-awareness",
+    "topicId": "science-tech-news",
+    "objective": "Identify company behind Dragon Copilot AI",
+    "difficulty": "easy",
+    "text": "Which company unveiled Dragon Copilot, AI voice assistant for healthcare in March 2025?",
+    "options": [
+      "Infosys",
+      "Apple",
+      "Microsoft",
+      "SpaceX"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Microsoft unveiled Dragon Copilot in March 2025.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Microsoft unveiled Dragon Copilot in March 2025.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 97,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q098",
+    "chapterId": "general-awareness",
+    "topicId": "economy-news",
+    "objective": "Recall India's rank in Hurun Global Unicorn Index 2025",
+    "difficulty": "easy",
+    "text": "What is the rank of India in the Hurun Global Unicorn Index 2025?",
+    "options": [
+      "3rd",
+      "8th",
+      "2nd",
+      "10th"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. India ranked 3rd behind the US and China.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. China is 2nd.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "India ranked 3rd behind the US and China.",
+      "Incorrect.",
+      "China is 2nd.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 98,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q099",
+    "chapterId": "general-awareness",
+    "topicId": "awards-and-honours",
+    "objective": "Identify sport of Aman Sehrawat",
+    "difficulty": "easy",
+    "text": "In 2025, Aman Sehrawat was honoured with the Arjuna Award; what sport does he compete in?",
+    "options": [
+      "Weightlifting",
+      "Boxing",
+      "Wrestling",
+      "Shooting"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Incorrect.\n\nB. Incorrect. Incorrect.\n\nC. Correct. Paris 2024 Olympic bronze medallist in freestyle wrestling.\n\nD. Incorrect. Incorrect.",
+    "optionRationales": [
+      "Incorrect.",
+      "Incorrect.",
+      "Paris 2024 Olympic bronze medallist in freestyle wrestling.",
+      "Incorrect."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 99,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  },
+  {
+    "id": "rrb-group-d:2025:14dec-s2:q100",
+    "chapterId": "general-awareness",
+    "topicId": "environment-ecology",
+    "objective": "Identify most polluted Indian city IQAir 2024",
+    "difficulty": "easy",
+    "text": "Which of the following is the most polluted city in India as per the IQAir World Air Quality Report 2024?",
+    "options": [
+      "Delhi",
+      "Faridabad",
+      "Gurugram",
+      "Byrnihat"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Most polluted capital city.\n\nB. Incorrect. Incorrect.\n\nC. Incorrect. Incorrect.\n\nD. Correct. Byrnihat (Meghalaya/Assam border) topped the 2024 IQAir report.",
+    "optionRationales": [
+      "Most polluted capital city.",
+      "Incorrect.",
+      "Incorrect.",
+      "Byrnihat (Meghalaya/Assam border) topped the 2024 IQAir report."
+    ],
+    "reviewed": false,
+    "source": {
+      "kind": "memory-based-pyq",
+      "reference": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper"
+    },
+    "examProfiles": [
+      "rrb-group-d"
+    ],
+    "purpose": "pyq",
+    "languageMeta": {
+      "primaryLanguage": "en",
+      "hindiOfficiallyPermitted": true,
+      "hindiTranslationStatus": "pending_translation"
+    },
+    "provenance": {
+      "exam": "RRB Group D",
+      "authority": "Railway Recruitment Board (RRB)",
+      "year": 2025,
+      "date": "2025-12-14",
+      "shift": "Shift 2",
+      "stage": "CBT",
+      "paperCode": null,
+      "questionNumber": 100,
+      "provenanceCategory": "Reported or Memory-Based PYQ",
+      "verificationStatus": "secondary_verified_requires_official_key_check",
+      "officialQuestionPaperUrl": null,
+      "officialAnswerKeyUrl": null,
+      "secondaryReferenceUrl": "https://cetking.com/railways/group-d/pyq/2025-14-dec-shift-2-question-paper",
+      "permissionStatus": "REQUIRES_REUSE_REVIEW",
+      "editorialFlag": null
+    }
+  }
+]
