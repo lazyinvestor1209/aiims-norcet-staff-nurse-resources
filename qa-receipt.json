@@ -1,0 +1,169 @@
+{
+  "account": "exams",
+  "provider_receipt_sha256": "c90eba8a8ec6f286c6016fbca13d39d93a0f3845271f5e3b5052cbfd74f9a206",
+  "provider_run": "53230984128",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice_pin": "Kore",
+  "calls": 1,
+  "source_id": "exams.geo.narmada-rift-westflow-concept-20270102-v1",
+  "transcript_sha256": "e7bd4b6434131b0b26df97d508b730428d055fa649d244f3e9f3f04fa73835ac",
+  "raw_narration_sha256": "7132a32d94345d14f276e87b95538de4b856107cd5937da1f698692fcf3af535",
+  "aligned_narration_sha256": "f0d3a17f5a32942b3097d5dbbefc02ac1fe4a283398e75fd2698c56270525ab8",
+  "aligned_samples_seconds": 40.766666666666666,
+  "aligned_peak_dbfs": 0.0,
+  "quiet_waveform_windows": [
+    [
+      2.16,
+      2.54
+    ],
+    [
+      5.66,
+      6.26
+    ],
+    [
+      9.06,
+      9.36
+    ],
+    [
+      16.740000000000002,
+      17.28
+    ],
+    [
+      23.5,
+      23.94
+    ],
+    [
+      23.96,
+      24.240000000000002
+    ],
+    [
+      32.62,
+      33.26
+    ],
+    [
+      37.32,
+      37.86
+    ],
+    [
+      39.52,
+      39.800000000000004
+    ]
+  ],
+  "visual_boundaries_seconds": [
+    5.833333333333333,
+    15.933333333333334,
+    22.933333333333334,
+    32.63333333333333
+  ],
+  "actual_voice_seconds": 40.75,
+  "alignment": "approximate reviewed-word weights, manual actual voice/scene checking required",
+  "original": {
+    "sha256": "1365b516fe6c5749c18a560e35c94887563948b166c257d8e17f7db03cc621b0",
+    "bytes": 1429144,
+    "seconds": 40.766667,
+    "frames": 1223,
+    "video": [
+      1080,
+      1920,
+      "h264",
+      "30/1",
+      "yuv420p"
+    ],
+    "audio": [
+      "aac",
+      "48000",
+      1,
+      "40.766000"
+    ],
+    "audio_metrics": [
+      "silence_start: 2.162583",
+      "silence_end: 2.52075 | silence_duration: 0.358167",
+      "silence_start: 5.645896",
+      "silence_end: 6.271187 | silence_duration: 0.625292",
+      "silence_start: 9.056104",
+      "silence_end: 9.348729 | silence_duration: 0.292625",
+      "silence_start: 16.730771",
+      "silence_end: 17.278437 | silence_duration: 0.547667",
+      "silence_start: 23.525583",
+      "silence_end: 23.841938 | silence_duration: 0.316354",
+      "silence_start: 32.634",
+      "silence_end: 33.262396 | silence_duration: 0.628396",
+      "silence_start: 37.359167",
+      "silence_end: 37.869083 | silence_duration: 0.509917",
+      "mean_volume: -14.9 dB",
+      "max_volume: -0.0 dB"
+    ],
+    "black_segments": [],
+    "decode": "PASS"
+  },
+  "speech_recognition": "not performed; no listening claim",
+  "music": false,
+  "mix": {
+    "rights": "Original procedurally generated nonmusical pop cues from main #1128",
+    "narration_gain_db": -3,
+    "effects_gain": 1,
+    "cues": [
+      {
+        "time": 5.833,
+        "duration": 0.1,
+        "db": -25
+      },
+      {
+        "time": 32.71,
+        "duration": 0.1,
+        "db": -25
+      }
+    ],
+    "wav_sha256": "633fb36cd0e514c77dc5b2f0b742a9cbd590b5085f5a976d6b8e9fcef55fd093",
+    "video_stream_sha256": "SHA256=dce2621a67c3e07636bfac9a7fd0a4b25f1fd3e1618329df94302a5a75c1d356",
+    "metrics": {
+      "sample_peak_dbfs": -3.0,
+      "sample_rms_dbfs": -17.82,
+      "stereo_different": false
+    },
+    "voice_length_pitch_unchanged": true
+  },
+  "final": {
+    "sha256": "475d5a3a4bb88a7ecf3494f2e65529c4819c05f6b78f6bbd687e3ff0d05b1845",
+    "bytes": 1560024,
+    "seconds": 40.766667,
+    "frames": 1223,
+    "video": [
+      1080,
+      1920,
+      "h264",
+      "30/1",
+      "yuv420p"
+    ],
+    "audio": [
+      "aac",
+      "48000",
+      2,
+      "40.766000"
+    ],
+    "audio_metrics": [
+      "silence_start: 2.159",
+      "silence_end: 2.523458 | silence_duration: 0.364458",
+      "silence_start: 5.867104",
+      "silence_end: 6.271333 | silence_duration: 0.404229",
+      "silence_start: 9.051854",
+      "silence_end: 9.353521 | silence_duration: 0.301667",
+      "silence_start: 16.73",
+      "silence_end: 17.278771 | silence_duration: 0.548771",
+      "silence_start: 23.525521",
+      "silence_end: 23.860104 | silence_duration: 0.334583",
+      "silence_start: 32.749521",
+      "silence_end: 33.262708 | silence_duration: 0.513188",
+      "silence_start: 37.345021",
+      "silence_end: 37.86925 | silence_duration: 0.524229",
+      "mean_volume: -17.9 dB",
+      "max_volume: -2.5 dB"
+    ],
+    "black_segments": [],
+    "decode": "PASS"
+  },
+  "actual_visual_reviewed": true,
+  "actual_audio_listened": false,
+  "source_accuracy_verified": "Source-pinned; visually verified projected terrain schematic, not map",
+  "status": "REVIEW ONLY; speech alignment approximate, no audio listening claim."
+}

@@ -1,0 +1,7 @@
+JustMockAI Exams original educational 3D terrain schematic — Narmada rift valley and west flow.
+Not a map, not to scale, not geospatial data. Original project geometry and procedurally generated nonmusical transition effects, no reused third-party media or music. Synthetic Hindi/Hinglish Kore narration (Gemini 3.8 Flash Lite TTS), one request. The actual audio was not independently listened to by this offline QA agent; scene alignment remains approximate. Verified 40.77s exact media. Source IDs and original factual references:
+exams.geo.narmada-rift-westflow-concept-20270102-v1
+https://cwc.gov.in/sites/default/files/volume-3.pdf#page=118
+https://cdn.s3waas.gov.in/s31068c6e4c8051cfd4e9ea8072e3189e2/uploads/2023/05/2023051265.pdf#page=78
+https://cwc.gov.in/sites/default/files/flood-appraisal-report-nbo-2024.pdf#page=17
+https://cwc.gov.in/sites/default/files/admin/lower-narmada-amp-tapi-subzone-3b.pdf#page=16
