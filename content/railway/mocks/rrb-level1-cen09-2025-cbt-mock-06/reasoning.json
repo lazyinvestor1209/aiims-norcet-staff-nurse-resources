@@ -1,20 +1,20 @@
 [
   {
     "id": "rrb:level1-cbt-m06-r01",
-    "text": "Which term follows in the chain 4, 9, 19, 39, 79?",
+    "text": "A list starts with 30. To form the next four terms, add 3, subtract 6, add 9, then subtract 12. Continue the same rule for two more operations. What is the resulting sixth new term?",
     "options": [
-      "149",
-      "158",
-      "119",
-      "159"
+      "24",
+      "39",
+      "18",
+      "21"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 149 does not satisfy the rule.\n\nB. Incorrect. 158 only doubles.\n\nC. Incorrect. 119 uses a different increment.\n\nD. Correct. Double the preceding term and add one: 79×2+1=159.",
+    "rationale": "A. Incorrect. 24 is the result after four operations.\n\nB. Incorrect. 39 is the result after five operations.\n\nC. Incorrect. 18 is the final amount subtracted, not final term.\n\nD. Correct. Continue +15, −18. Then 30+3−6+9−12+15−18=21.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "series",
-    "objective": "Double and add 1.",
-    "difficulty": "easy",
+    "objective": "Track cumulative sequence with alternating increments tied to term positions",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -26,27 +26,27 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "149 does not satisfy the rule.",
-      "158 only doubles.",
-      "119 uses a different increment.",
-      "Double the preceding term and add one: 79×2+1=159."
+      "24 is the result after four operations.",
+      "39 is the result after five operations.",
+      "18 is the final amount subtracted, not final term.",
+      "Continue +15, −18. Then 30+3−6+9−12+15−18=21."
     ],
     "translations": {
       "hi": {
-        "text": "4, 9, 19, 39, 79 की शृंखला का अगला पद क्या है?",
+        "text": "एक सूची 30 से शुरू होती है। अगले चार पद बनाने के लिए 3 जोड़ें, 6 घटाएँ, 9 जोड़ें और 12 घटाएँ। इसी नियम से दो और संक्रियाएँ करें। प्राप्त छठा नया पद क्या है?",
         "options": [
-          "149",
-          "158",
-          "119",
-          "159"
+          "24",
+          "39",
+          "18",
+          "21"
         ],
         "optionRationales": [
-          "149 नियम पूरा नहीं करता।",
-          "158 केवल दोगुना है।",
-          "119 में गलत वृद्धि है।",
-          "हर पद को दोगुना करके 1 जोड़ते हैं; 79×2+1=159।"
+          "24 चार संक्रियाओं बाद का परिणाम है।",
+          "39 पाँच संक्रियाओं बाद का परिणाम है।",
+          "18 अंतिम घटाई गई राशि है, अंतिम पद नहीं।",
+          "आगे +15, −18 होंगे। तब 30+3−6+9−12+15−18=21।"
         ],
-        "rationale": "A. गलत। 149 नियम पूरा नहीं करता।\n\nB. गलत। 158 केवल दोगुना है।\n\nC. गलत। 119 में गलत वृद्धि है।\n\nD. सही। हर पद को दोगुना करके 1 जोड़ते हैं; 79×2+1=159।"
+        "rationale": "A. गलत। 24 चार संक्रियाओं बाद का परिणाम है।\n\nB. गलत। 39 पाँच संक्रियाओं बाद का परिणाम है।\n\nC. गलत। 18 अंतिम घटाई गई राशि है, अंतिम पद नहीं।\n\nD. सही। आगे +15, −18 होंगे। तब 30+3−6+9−12+15−18=21।"
       }
     }
   },
@@ -154,20 +154,20 @@
   },
   {
     "id": "rrb:level1-cbt-m06-r04",
-    "text": "Which letter pair follows AZ, CX, EV, GT?",
+    "text": "Which group continues the pattern B3Y, D6W, F9U, ?",
     "options": [
-      "HS",
-      "IR",
-      "IS",
-      "JQ"
+      "H12T",
+      "H12S",
+      "G12S",
+      "H15S"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. HS shifts each letter only one place.\n\nB. Correct. First letter +2 and second −2: GT→IR.\n\nC. Incorrect. IS shifts the second letter only one place.\n\nD. Incorrect. JQ shifts each by three.",
+    "rationale": "A. Incorrect. T moves back only one from U.\n\nB. Correct. First letters advance 2, middle numbers add 3, last letters move back 2: H12S.\n\nC. Incorrect. G advances only one from F.\n\nD. Incorrect. 15 increases by 6 instead of 3.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "letters",
-    "objective": "First +2, second -2.",
-    "difficulty": "easy",
+    "objective": "Complete coordinated letter-number group with three independent progressions",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -179,27 +179,27 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "HS shifts each letter only one place.",
-      "First letter +2 and second −2: GT→IR.",
-      "IS shifts the second letter only one place.",
-      "JQ shifts each by three."
+      "T moves back only one from U.",
+      "First letters advance 2, middle numbers add 3, last letters move back 2: H12S.",
+      "G advances only one from F.",
+      "15 increases by 6 instead of 3."
     ],
     "translations": {
       "hi": {
-        "text": "AZ, CX, EV, GT के बाद कौन-सा अक्षर युग्म आएगा?",
+        "text": "B3Y, D6W, F9U, ? के क्रम में कौन-सा समूह आगे आएगा?",
         "options": [
-          "HS",
-          "IR",
-          "IS",
-          "JQ"
+          "H12T",
+          "H12S",
+          "G12S",
+          "H15S"
         ],
         "optionRationales": [
-          "पहले और दूसरे अक्षर में केवल एक-एक स्थान बदला है।",
-          "पहला अक्षर 2 आगे, दूसरा 2 पीछे जाता है; GT→IR।",
-          "दूसरा अक्षर केवल 1 पीछे गया है।",
-          "पहला 3 आगे और दूसरा 3 पीछे है।"
+          "T, U से केवल एक पीछे है।",
+          "पहला अक्षर 2 आगे, बीच की संख्या 3 अधिक और अंतिम अक्षर 2 पीछे जाता है: H12S।",
+          "G, F से केवल एक आगे है।",
+          "15 में 3 के बजाय 6 की वृद्धि है।"
         ],
-        "rationale": "A. गलत। पहले और दूसरे अक्षर में केवल एक-एक स्थान बदला है।\n\nB. सही। पहला अक्षर 2 आगे, दूसरा 2 पीछे जाता है; GT→IR।\n\nC. गलत। दूसरा अक्षर केवल 1 पीछे गया है।\n\nD. गलत। पहला 3 आगे और दूसरा 3 पीछे है।"
+        "rationale": "A. गलत। T, U से केवल एक पीछे है।\n\nB. सही। पहला अक्षर 2 आगे, बीच की संख्या 3 अधिक और अंतिम अक्षर 2 पीछे जाता है: H12S।\n\nC. गलत। G, F से केवल एक आगे है।\n\nD. गलत। 15 में 3 के बजाय 6 की वृद्धि है।"
       }
     }
   },
@@ -409,19 +409,19 @@
   },
   {
     "id": "rrb:level1-cbt-m06-r09",
-    "text": "Sunita cycles 8 km west, then 6 km south. What is the straight distance back to her start?",
+    "text": "Two people start at a common marker. P walks 7 m east then 4 m north. Q walks 3 m west then 4 m north. How far apart are P and Q at the end?",
     "options": [
-      "14 km",
-      "10 km",
-      "2 km",
-      "12 km"
+      "4 m",
+      "10 m",
+      "8 m",
+      "14 m"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. 14 km is the path length.\n\nB. Correct. The perpendicular legs give √(8²+6²)=10 km.\n\nC. Incorrect. The legs are perpendicular; subtracting them is invalid.\n\nD. Incorrect. 12 km is not the Pythagorean result.",
+    "rationale": "A. Incorrect. 4 m is their common northward movement.\n\nB. Correct. Both finish at the same north coordinate, with east-west separation 7+3=10 m.\n\nC. Incorrect. 8 m adds the northward movements, which do not separate them.\n\nD. Incorrect. 14 m adds the common northward distance to the east-west separation.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "directions",
-    "objective": "Right triangle 6-8-10.",
+    "objective": "Find relative east-west separation of two travellers moving from common origin",
     "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
@@ -434,27 +434,27 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "14 km is the path length.",
-      "The perpendicular legs give √(8²+6²)=10 km.",
-      "The legs are perpendicular; subtracting them is invalid.",
-      "12 km is not the Pythagorean result."
+      "4 m is their common northward movement.",
+      "Both finish at the same north coordinate, with east-west separation 7+3=10 m.",
+      "8 m adds the northward movements, which do not separate them.",
+      "14 m adds the common northward distance to the east-west separation."
     ],
     "translations": {
       "hi": {
-        "text": "सुनीता 8 किमी पश्चिम और फिर 6 किमी दक्षिण साइकिल चलाती है। आरंभिक स्थान से उसकी सीधी दूरी कितनी है?",
+        "text": "दो लोग एक ही चिह्न से चलते हैं। P 7 मी पूर्व और फिर 4 मी उत्तर जाता है। Q 3 मी पश्चिम और फिर 4 मी उत्तर जाता है। अंत में P और Q कितनी दूरी पर हैं?",
         "options": [
-          "14 किमी",
-          "10 किमी",
-          "2 किमी",
-          "12 किमी"
+          "4 मी",
+          "10 मी",
+          "8 मी",
+          "14 मी"
         ],
         "optionRationales": [
-          "14 किमी तय की गई कुल दूरी है, सीधी दूरी नहीं।",
-          "समकोण त्रिभुज से √(8²+6²)=10 किमी।",
-          "दिशाएँ लंबवत हैं; केवल 8−6 नहीं करते।",
-          "12 किमी पाइथागोरस गणना के बराबर नहीं है।"
+          "4 मी दोनों का समान उत्तर की ओर चलना है।",
+          "दोनों समान उत्तरी निर्देशांक पर पहुँचते हैं, पूर्व-पश्चिम दूरी 7+3=10 मी।",
+          "8 मी में उत्तर की दोनों दूरियाँ जुड़ी हैं, जो उन्हें अलग नहीं करतीं।",
+          "14 मी में समान उत्तर की दूरी भी जोड़ दी गई है।"
         ],
-        "rationale": "A. गलत। 14 किमी तय की गई कुल दूरी है, सीधी दूरी नहीं।\n\nB. सही। समकोण त्रिभुज से √(8²+6²)=10 किमी।\n\nC. गलत। दिशाएँ लंबवत हैं; केवल 8−6 नहीं करते।\n\nD. गलत। 12 किमी पाइथागोरस गणना के बराबर नहीं है।"
+        "rationale": "A. गलत। 4 मी दोनों का समान उत्तर की ओर चलना है।\n\nB. सही। दोनों समान उत्तरी निर्देशांक पर पहुँचते हैं, पूर्व-पश्चिम दूरी 7+3=10 मी।\n\nC. गलत। 8 मी में उत्तर की दोनों दूरियाँ जुड़ी हैं, जो उन्हें अलग नहीं करतीं।\n\nD. गलत। 14 मी में समान उत्तर की दूरी भी जोड़ दी गई है।"
       }
     }
   },
@@ -511,20 +511,20 @@
   },
   {
     "id": "rrb:level1-cbt-m06-r11",
-    "text": "Kiran says of a woman, 'She is the daughter of my father's only son.' Kiran is a man. Who is the woman?",
+    "text": "Meena and Kavita are sisters. Meena's son is Uday. Kavita's daughter is Tara. Uday and Tara are distinct people. How is Uday related to Tara?",
     "options": [
-      "His sister",
-      "His niece",
-      "His cousin",
-      "His daughter"
+      "Maternal uncle",
+      "Brother",
+      "Paternal uncle",
+      "Maternal aunt's son"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. A sister is the father's daughter, not the son's daughter.\n\nB. Incorrect. There is no other son of Kiran's father.\n\nC. Incorrect. No cousin relationship is established.\n\nD. Correct. Kiran is the only son, so the woman is his daughter.",
+    "rationale": "A. Incorrect. A maternal uncle is her mother's brother.\n\nB. Incorrect. Their mothers are different; the given relationship is through sisters.\n\nC. Incorrect. A paternal uncle is her father's brother.\n\nD. Correct. Meena is Tara's mother's sister; her son is Tara's maternal aunt's son.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "family",
-    "objective": "He is the only son.",
-    "difficulty": "easy",
+    "objective": "Determine family relationship across two siblings married into another family",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -536,46 +536,46 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "A sister is the father's daughter, not the son's daughter.",
-      "There is no other son of Kiran's father.",
-      "No cousin relationship is established.",
-      "Kiran is the only son, so the woman is his daughter."
+      "A maternal uncle is her mother's brother.",
+      "Their mothers are different; the given relationship is through sisters.",
+      "A paternal uncle is her father's brother.",
+      "Meena is Tara's mother's sister; her son is Tara's maternal aunt's son."
     ],
     "translations": {
       "hi": {
-        "text": "किरण ने एक महिला के बारे में कहा, 'वह मेरे पिता के इकलौते पुत्र की बेटी है।' किरण पुरुष है। महिला किरण की क्या लगती है?",
+        "text": "मीना और कविता बहनें हैं। मीना का बेटा उदय है और कविता की बेटी तारा है। उदय और तारा अलग-अलग व्यक्ति हैं। उदय, तारा का क्या लगता है?",
         "options": [
-          "बहन",
-          "भतीजी",
-          "चचेरी/ममेरी बहन",
-          "बेटी"
+          "मामा",
+          "सगा भाई",
+          "चाचा या ताऊ",
+          "मौसेरा भाई"
         ],
         "optionRationales": [
-          "बहन पिता की बेटी होती है, इकलौते पुत्र की बेटी नहीं।",
-          "इकलौता पुत्र स्वयं किरण है, कोई भाई नहीं।",
-          "चचेरी/ममेरी बहन का संबंध नहीं बनता।",
-          "किरण स्वयं अपने पिता का इकलौता पुत्र है; उसकी बेटी ही महिला है।"
+          "मामा उसकी माँ का भाई होता है।",
+          "दोनों की माताएँ अलग हैं; संबंध बहनों के माध्यम से है।",
+          "चाचा या ताऊ पिता का भाई होता है।",
+          "मीना तारा की माँ की बहन है; उसका बेटा तारा का मौसेरा भाई है।"
         ],
-        "rationale": "A. गलत। बहन पिता की बेटी होती है, इकलौते पुत्र की बेटी नहीं।\n\nB. गलत। इकलौता पुत्र स्वयं किरण है, कोई भाई नहीं।\n\nC. गलत। चचेरी/ममेरी बहन का संबंध नहीं बनता।\n\nD. सही। किरण स्वयं अपने पिता का इकलौता पुत्र है; उसकी बेटी ही महिला है।"
+        "rationale": "A. गलत। मामा उसकी माँ का भाई होता है।\n\nB. गलत। दोनों की माताएँ अलग हैं; संबंध बहनों के माध्यम से है।\n\nC. गलत। चाचा या ताऊ पिता का भाई होता है।\n\nD. सही। मीना तारा की माँ की बहन है; उसका बेटा तारा का मौसेरा भाई है।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-r12",
-    "text": "A is the brother of B. B is the sister of C. C is the father of D. How is A related to D?",
+    "text": "Four parcels L, M, N and P all have different weights. L is heavier than M. N is lighter than M. P is heavier than N but lighter than M. Which parcel is second-lightest?",
     "options": [
-      "Father",
-      "Brother",
-      "Grandfather",
-      "Uncle"
+      "N",
+      "M",
+      "L",
+      "P"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. C is the father.\n\nB. Incorrect. A is the father's brother, not D's brother.\n\nC. Incorrect. A grandfather is the father's father.\n\nD. Correct. A is C's brother and C is D's father, so A is D's paternal uncle.",
+    "rationale": "A. Incorrect. N is lightest.\n\nB. Incorrect. M is second-heaviest.\n\nC. Incorrect. L is heaviest.\n\nD. Correct. The ordering from lightest is N<P<M<L; P is second-lightest.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "family",
-    "objective": "A is the father's brother.",
-    "difficulty": "easy",
+    "objective": "Infer definite ordering when two independent comparisons intersect",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -587,27 +587,27 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "C is the father.",
-      "A is the father's brother, not D's brother.",
-      "A grandfather is the father's father.",
-      "A is C's brother and C is D's father, so A is D's paternal uncle."
+      "N is lightest.",
+      "M is second-heaviest.",
+      "L is heaviest.",
+      "The ordering from lightest is N<P<M<L; P is second-lightest."
     ],
     "translations": {
       "hi": {
-        "text": "A, B का भाई है। B, C की बहन है। C, D का पिता है। A का D से क्या संबंध है?",
+        "text": "चार पार्सल L, M, N और P के वजन अलग हैं। L, M से भारी है। N, M से हल्का है। P, N से भारी लेकिन M से हल्का है। दूसरा सबसे हल्का पार्सल कौन-सा है?",
         "options": [
-          "पिता",
-          "भाई",
-          "दादा",
-          "चाचा/ताऊ"
+          "N",
+          "M",
+          "L",
+          "P"
         ],
         "optionRationales": [
-          "C पिता है।",
-          "A पिता का भाई है, D का भाई नहीं।",
-          "दादा पिता का पिता होता है।",
-          "A, C का भाई है; C पिता है, इसलिए A पिता का भाई है।"
+          "N सबसे हल्का है।",
+          "M दूसरा सबसे भारी है।",
+          "L सबसे भारी है।",
+          "हल्के से भारी का क्रम N<P<M<L है; P दूसरा सबसे हल्का है।"
         ],
-        "rationale": "A. गलत। C पिता है।\n\nB. गलत। A पिता का भाई है, D का भाई नहीं।\n\nC. गलत। दादा पिता का पिता होता है।\n\nD. सही। A, C का भाई है; C पिता है, इसलिए A पिता का भाई है।"
+        "rationale": "A. गलत। N सबसे हल्का है।\n\nB. गलत। M दूसरा सबसे भारी है।\n\nC. गलत। L सबसे भारी है।\n\nD. सही। हल्के से भारी का क्रम N<P<M<L है; P दूसरा सबसे हल्का है।"
       }
     }
   },
@@ -766,19 +766,19 @@
   },
   {
     "id": "rrb:level1-cbt-m06-r16",
-    "text": "A clock gains 5 minutes per true hour. Set right at 8 a.m., what does it show when the true time is 2 p.m.?",
+    "text": "A correctly set clock shows 2:40 p.m. at the moment it stops. It remains stopped for 18 minutes, then resumes running normally without its hands being reset. When it subsequently shows 3:15 p.m., what is the actual time?",
     "options": [
-      "2:30 p.m.",
-      "2:25 p.m.",
-      "2:35 p.m.",
-      "1:30 p.m."
+      "3:33 p.m.",
+      "3:15 p.m.",
+      "2:57 p.m.",
+      "3:40 p.m."
     ],
     "answer": 0,
-    "rationale": "A. Correct. In six true hours it gains 6×5=30 minutes, showing 2:30.\n\nB. Incorrect. 25 minutes is five hours of gain.\n\nC. Incorrect. 35 minutes is seven hours of gain.\n\nD. Incorrect. It gains, rather than loses, time.",
+    "rationale": "A. Correct. After restarting, the clock stays 18 minutes behind; actual time is 3:15+18=3:33.\n\nB. Incorrect. 3:15 ignores the stopped interval.\n\nC. Incorrect. 2:57 subtracts rather than adds the lost interval.\n\nD. Incorrect. 3:40 adds 25 minutes rather than 18.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "clock",
-    "objective": "6 hours x 5 minutes.",
+    "objective": "Infer actual elapsed time when clock was temporarily stopped",
     "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
@@ -791,27 +791,27 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "In six true hours it gains 6×5=30 minutes, showing 2:30.",
-      "25 minutes is five hours of gain.",
-      "35 minutes is seven hours of gain.",
-      "It gains, rather than loses, time."
+      "After restarting, the clock stays 18 minutes behind; actual time is 3:15+18=3:33.",
+      "3:15 ignores the stopped interval.",
+      "2:57 subtracts rather than adds the lost interval.",
+      "3:40 adds 25 minutes rather than 18."
     ],
     "translations": {
       "hi": {
-        "text": "एक घड़ी हर वास्तविक घंटे में 5 मिनट आगे बढ़ जाती है। उसे सुबह 8 बजे सही किया गया। वास्तविक समय दोपहर 2 बजे होने पर घड़ी क्या दिखाएगी?",
+        "text": "सही समय पर सेट घड़ी रुकने के समय दोपहर 2:40 दिखाती है। वह 18 मिनट बंद रहती है, फिर सुइयाँ दोबारा सेट किए बिना सामान्य रूप से चलती है। बाद में वह 3:15 दिखाए तो वास्तविक समय क्या है?",
         "options": [
-          "दोपहर 2:30",
-          "दोपहर 2:25",
-          "दोपहर 2:35",
-          "दोपहर 1:30"
+          "दोपहर 3:33",
+          "दोपहर 3:15",
+          "दोपहर 2:57",
+          "दोपहर 3:40"
         ],
         "optionRationales": [
-          "6 घंटे में 6×5=30 मिनट आगे; 2:30।",
-          "25 मिनट केवल 5 घंटों की बढ़त है।",
-          "35 मिनट 7 घंटों की बढ़त है।",
-          "घड़ी आगे बढ़ती है, पीछे नहीं।"
+          "दोबारा चलने पर घड़ी 18 मिनट पीछे रहती है; वास्तविक समय 3:15+18=3:33।",
+          "3:15 में बंद रहने का समय नहीं गिना गया है।",
+          "2:57 में खोया समय जोड़ने के बजाय घटाया गया है।",
+          "3:40 में 18 के बजाय 25 मिनट जोड़े गए हैं।"
         ],
-        "rationale": "A. सही। 6 घंटे में 6×5=30 मिनट आगे; 2:30।\n\nB. गलत। 25 मिनट केवल 5 घंटों की बढ़त है।\n\nC. गलत। 35 मिनट 7 घंटों की बढ़त है।\n\nD. गलत। घड़ी आगे बढ़ती है, पीछे नहीं।"
+        "rationale": "A. सही। दोबारा चलने पर घड़ी 18 मिनट पीछे रहती है; वास्तविक समय 3:15+18=3:33।\n\nB. गलत। 3:15 में बंद रहने का समय नहीं गिना गया है।\n\nC. गलत। 2:57 में खोया समय जोड़ने के बजाय घटाया गया है।\n\nD. गलत। 3:40 में 18 के बजाय 25 मिनट जोड़े गए हैं।"
       }
     }
   },
@@ -1123,20 +1123,20 @@
   },
   {
     "id": "rrb:level1-cbt-m06-r23",
-    "text": "If yesterday was two days after Monday, what is tomorrow?",
+    "text": "In a leap year, 27 February is a Monday. What weekday is 2 March of the same year?",
     "options": [
+      "Wednesday",
       "Thursday",
-      "Saturday",
       "Friday",
-      "Wednesday"
+      "Tuesday"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Thursday is today.\n\nB. Incorrect. Saturday advances one day too far.\n\nC. Correct. Yesterday was Wednesday, today Thursday, tomorrow Friday.\n\nD. Incorrect. Wednesday was yesterday.",
+    "rationale": "A. Incorrect. Wednesday falls on 29 February.\n\nB. Incorrect. Thursday falls on 1 March.\n\nC. Correct. 28 Feb is Tuesday, 29 Feb Wednesday, 1 Mar Thursday and 2 Mar Friday.\n\nD. Incorrect. Tuesday falls on 28 February.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "calendar",
-    "objective": "Yesterday was Wednesday.",
-    "difficulty": "easy",
+    "objective": "Determine weekday displacement when crossing a leap-year February boundary",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1148,27 +1148,27 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "Thursday is today.",
-      "Saturday advances one day too far.",
-      "Yesterday was Wednesday, today Thursday, tomorrow Friday.",
-      "Wednesday was yesterday."
+      "Wednesday falls on 29 February.",
+      "Thursday falls on 1 March.",
+      "28 Feb is Tuesday, 29 Feb Wednesday, 1 Mar Thursday and 2 Mar Friday.",
+      "Tuesday falls on 28 February."
     ],
     "translations": {
       "hi": {
-        "text": "यदि बीता हुआ कल सोमवार के दो दिन बाद था, तो आने वाला कल कौन-सा वार होगा?",
+        "text": "एक अधिवर्ष में 27 फरवरी सोमवार है। उसी वर्ष 2 मार्च को कौन-सा वार होगा?",
         "options": [
+          "बुधवार",
           "गुरुवार",
-          "शनिवार",
           "शुक्रवार",
-          "बुधवार"
+          "मंगलवार"
         ],
         "optionRationales": [
-          "गुरुवार आज है।",
-          "शनिवार एक दिन अधिक है।",
-          "बीता कल बुधवार था; आज गुरुवार और आने वाला कल शुक्रवार है।",
-          "बुधवार बीता हुआ कल था।"
+          "बुधवार 29 फरवरी को है।",
+          "गुरुवार 1 मार्च को है।",
+          "28 फरवरी मंगलवार, 29 फरवरी बुधवार, 1 मार्च गुरुवार और 2 मार्च शुक्रवार है।",
+          "मंगलवार 28 फरवरी को है।"
         ],
-        "rationale": "A. गलत। गुरुवार आज है।\n\nB. गलत। शनिवार एक दिन अधिक है।\n\nC. सही। बीता कल बुधवार था; आज गुरुवार और आने वाला कल शुक्रवार है।\n\nD. गलत। बुधवार बीता हुआ कल था।"
+        "rationale": "A. गलत। बुधवार 29 फरवरी को है।\n\nB. गलत। गुरुवार 1 मार्च को है।\n\nC. सही। 28 फरवरी मंगलवार, 29 फरवरी बुधवार, 1 मार्च गुरुवार और 2 मार्च शुक्रवार है।\n\nD. गलत। मंगलवार 28 फरवरी को है।"
       }
     }
   },
@@ -1225,20 +1225,20 @@
   },
   {
     "id": "rrb:level1-cbt-m06-r25",
-    "text": "Which word cannot be made from the letters of EXAMINATION, using no letter more times than it occurs there?",
+    "text": "Write the letters of EXAMINATION from left to right. Take letters at positions 2, 4, 6, 8 and 10 in that order. Which string is obtained?",
     "options": [
-      "NATION",
-      "ANIMAL",
-      "MAXI",
-      "EXIT"
+      "XMNAO",
+      "XMNTO",
+      "EAIIN",
+      "XMITO"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. All letters of NATION occur with sufficient multiplicity.\n\nB. Correct. ANIMAL needs L, which is absent.\n\nC. Incorrect. M,A,X,I are available for MAXI.\n\nD. Incorrect. E,X,I,T are available for EXIT.",
+    "rationale": "A. Incorrect. The eighth letter is T, not A.\n\nB. Correct. E(1) X(2) A(3) M(4) I(5) N(6) A(7) T(8) I(9) O(10) N(11), giving XMNTO.\n\nC. Incorrect. E begins at position 1; these are not the requested even positions.\n\nD. Incorrect. The sixth letter is N, not I.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "word-formation",
-    "objective": "There is no L.",
-    "difficulty": "easy",
+    "objective": "Select character subsequence satisfying fixed alternating positions",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1250,27 +1250,27 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "All letters of NATION occur with sufficient multiplicity.",
-      "ANIMAL needs L, which is absent.",
-      "M,A,X,I are available for MAXI.",
-      "E,X,I,T are available for EXIT."
+      "The eighth letter is T, not A.",
+      "E(1) X(2) A(3) M(4) I(5) N(6) A(7) T(8) I(9) O(10) N(11), giving XMNTO.",
+      "E begins at position 1; these are not the requested even positions.",
+      "The sixth letter is N, not I."
     ],
     "translations": {
       "hi": {
-        "text": "EXAMINATION के अक्षरों का उपयोग करके कौन-सा शब्द नहीं बनाया जा सकता? हर अक्षर उतनी ही बार प्रयोग करें जितनी बार मूल शब्द में है।",
+        "text": "EXAMINATION के अक्षर बाएँ से दाएँ लिखें। स्थान 2, 4, 6, 8 और 10 के अक्षर इसी क्रम में लें। कौन-सा अक्षर-समूह मिलेगा?",
         "options": [
-          "NATION",
-          "ANIMAL",
-          "MAXI",
-          "EXIT"
+          "XMNAO",
+          "XMNTO",
+          "EAIIN",
+          "XMITO"
         ],
         "optionRationales": [
-          "NATION के सभी अक्षर उपलब्ध हैं।",
-          "ANIMAL के लिए L चाहिए, जो मूल शब्द में नहीं है।",
-          "MAXI के लिए M,A,X,I उपलब्ध हैं।",
-          "EXIT के अक्षर E,X,I,T उपलब्ध हैं।"
+          "आठवाँ अक्षर T है, A नहीं।",
+          "E(1) X(2) A(3) M(4) I(5) N(6) A(7) T(8) I(9) O(10) N(11), अतः XMNTO।",
+          "E पहले स्थान पर है; ये माँगे गए सम स्थान नहीं हैं।",
+          "छठा अक्षर N है, I नहीं।"
         ],
-        "rationale": "A. गलत। NATION के सभी अक्षर उपलब्ध हैं।\n\nB. सही। ANIMAL के लिए L चाहिए, जो मूल शब्द में नहीं है।\n\nC. गलत। MAXI के लिए M,A,X,I उपलब्ध हैं।\n\nD. गलत। EXIT के अक्षर E,X,I,T उपलब्ध हैं।"
+        "rationale": "A. गलत। आठवाँ अक्षर T है, A नहीं।\n\nB. सही। E(1) X(2) A(3) M(4) I(5) N(6) A(7) T(8) I(9) O(10) N(11), अतः XMNTO।\n\nC. गलत। E पहले स्थान पर है; ये माँगे गए सम स्थान नहीं हैं।\n\nD. गलत। छठा अक्षर N है, I नहीं।"
       }
     }
   },
@@ -1327,19 +1327,19 @@
   },
   {
     "id": "rrb:level1-cbt-m06-r27",
-    "text": "A square paper is folded in half twice and a single hole is punched through all four layers at an interior point away from all creases and edges. How many holes show when opened?",
+    "text": "A square sheet's corners clockwise from the upper left are A, B, C and D. It is folded exactly along diagonal AC so that B lies on D. Which corners stay on the fold line?",
     "options": [
-      "2",
-      "3",
-      "8",
-      "4"
+      "B and D",
+      "A and B",
+      "C and D",
+      "A and C"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Two would correspond to two layers.\n\nB. Incorrect. There are not three layers.\n\nC. Incorrect. Eight would require eight layers.\n\nD. Correct. Two half-folds give four layers, so an interior punch produces four distinct holes.",
+    "rationale": "A. Incorrect. B and D map onto each other away from the crease.\n\nB. Incorrect. B is not on diagonal AC.\n\nC. Incorrect. D is not on diagonal AC.\n\nD. Correct. The fold line is the diagonal joining A and C; these points remain on the crease.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "paper-folding",
-    "objective": "Four layers.",
+    "objective": "Identify fixed corners during a single diagonal fold",
     "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
@@ -1352,27 +1352,27 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "Two would correspond to two layers.",
-      "There are not three layers.",
-      "Eight would require eight layers.",
-      "Two half-folds give four layers, so an interior punch produces four distinct holes."
+      "B and D map onto each other away from the crease.",
+      "B is not on diagonal AC.",
+      "D is not on diagonal AC.",
+      "The fold line is the diagonal joining A and C; these points remain on the crease."
     ],
     "translations": {
       "hi": {
-        "text": "एक वर्गाकार कागज को दो बार आधा मोड़ा जाता है। चारों परतों के भीतर मोड़ और किनारों से दूर एक छेद किया जाता है। कागज खोलने पर कितने छेद दिखेंगे?",
+        "text": "एक वर्गाकार शीट के ऊपर-बाएँ से दक्षिणावर्त कोने A, B, C और D हैं। इसे ठीक विकर्ण AC पर इस प्रकार मोड़ा जाता है कि B, D पर आए। कौन-से कोने तह की रेखा पर बने रहते हैं?",
         "options": [
-          "2",
-          "3",
-          "8",
-          "4"
+          "B और D",
+          "A और B",
+          "C और D",
+          "A और C"
         ],
         "optionRationales": [
-          "दो छेद केवल दो परतों से होते।",
-          "तीन परतें नहीं हैं।",
-          "आठ छेद के लिए आठ परतें चाहिए।",
-          "हर बार आधा मोड़ने से परतें दोगुनी होती हैं। दो मोड़ों से 4 परतें और 4 अलग छेद।"
+          "B और D तह से दूर एक-दूसरे पर आते हैं।",
+          "B विकर्ण AC पर नहीं है।",
+          "D विकर्ण AC पर नहीं है।",
+          "तह की रेखा A और C को जोड़ने वाला विकर्ण है; ये बिंदु तह पर रहते हैं।"
         ],
-        "rationale": "A. गलत। दो छेद केवल दो परतों से होते।\n\nB. गलत। तीन परतें नहीं हैं।\n\nC. गलत। आठ छेद के लिए आठ परतें चाहिए।\n\nD. सही। हर बार आधा मोड़ने से परतें दोगुनी होती हैं। दो मोड़ों से 4 परतें और 4 अलग छेद।"
+        "rationale": "A. गलत। B और D तह से दूर एक-दूसरे पर आते हैं।\n\nB. गलत। B विकर्ण AC पर नहीं है।\n\nC. गलत। D विकर्ण AC पर नहीं है।\n\nD. सही। तह की रेखा A और C को जोड़ने वाला विकर्ण है; ये बिंदु तह पर रहते हैं।"
       }
     }
   },
@@ -1429,19 +1429,19 @@
   },
   {
     "id": "rrb:level1-cbt-m06-r29",
-    "text": "How many squares of all sizes bounded by grid lines are in a 3 by 3 grid of small squares?",
+    "text": "A rectangular grid has four rows and five columns of unit squares. How many different axis-aligned rectangles of area 6 unit squares have their upper-left corner exactly at the upper-left corner of the grid?",
     "options": [
-      "9",
-      "10",
-      "14",
-      "13"
+      "1",
+      "3",
+      "2",
+      "6"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Nine counts only unit squares.\n\nB. Incorrect. Ten omits the four 2×2 squares.\n\nC. Correct. 9 unit + 4 size-two + 1 size-three = 14.\n\nD. Incorrect. Thirteen omits the largest square.",
+    "rationale": "A. Incorrect. Both 2×3 and 3×2 fit, not just one.\n\nB. Incorrect. A third factor pair cannot fit within 4×5.\n\nC. Correct. Possible row×column sizes are 2×3 and 3×2. 1×6 and 6×1 exceed grid dimensions.\n\nD. Incorrect. 6 counts units of area rather than possible rectangles.",
     "section": "reasoning",
     "chapterId": "reasoning",
     "topicId": "visual-spatial",
-    "objective": "9 + 4 + 1.",
+    "objective": "Count grid rectangles constrained by fixed corner and area",
     "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
@@ -1454,27 +1454,27 @@
       "reference": "Existing held RRB Group D Mock 06 original reasoning item; independent reasoning review and all-ref substantive uniqueness pending."
     },
     "optionRationales": [
-      "Nine counts only unit squares.",
-      "Ten omits the four 2×2 squares.",
-      "9 unit + 4 size-two + 1 size-three = 14.",
-      "Thirteen omits the largest square."
+      "Both 2×3 and 3×2 fit, not just one.",
+      "A third factor pair cannot fit within 4×5.",
+      "Possible row×column sizes are 2×3 and 3×2. 1×6 and 6×1 exceed grid dimensions.",
+      "6 counts units of area rather than possible rectangles."
     ],
     "translations": {
       "hi": {
-        "text": "छोटे वर्गों की 3×3 जाली में जाली की रेखाओं से बने सभी आकारों के कुल कितने वर्ग हैं?",
+        "text": "एक आयताकार ग्रिड में इकाई वर्गों की चार पंक्तियाँ और पाँच स्तंभ हैं। 6 इकाई वर्ग क्षेत्रफल वाले कितने अलग-अलग आयत (भुजाएँ ग्रिड के समानांतर) हैं जिनका ऊपरी-बायाँ कोना ठीक ग्रिड के ऊपरी-बाएँ कोने पर हो?",
         "options": [
-          "9",
-          "10",
-          "14",
-          "13"
+          "1",
+          "3",
+          "2",
+          "6"
         ],
         "optionRationales": [
-          "9 केवल 1×1 वर्ग हैं।",
-          "10 में 2×2 के चार वर्ग छूटते हैं।",
-          "9 छोटे + 4 मध्यम + 1 बड़ा=14।",
-          "13 में सबसे बड़ा वर्ग छूटता है।"
+          "2×3 और 3×2 दोनों बैठते हैं, केवल एक नहीं।",
+          "तीसरा गुणनखंड युग्म 4×5 में नहीं बैठता।",
+          "संभव पंक्ति×स्तंभ आकार 2×3 और 3×2 हैं। 1×6 और 6×1 ग्रिड की विमाओं से बड़े हैं।",
+          "6 क्षेत्रफल की इकाइयाँ गिनता है, संभावित आयत नहीं।"
         ],
-        "rationale": "A. गलत। 9 केवल 1×1 वर्ग हैं।\n\nB. गलत। 10 में 2×2 के चार वर्ग छूटते हैं।\n\nC. सही। 9 छोटे + 4 मध्यम + 1 बड़ा=14।\n\nD. गलत। 13 में सबसे बड़ा वर्ग छूटता है।"
+        "rationale": "A. गलत। 2×3 और 3×2 दोनों बैठते हैं, केवल एक नहीं।\n\nB. गलत। तीसरा गुणनखंड युग्म 4×5 में नहीं बैठता।\n\nC. सही। संभव पंक्ति×स्तंभ आकार 2×3 और 3×2 हैं। 1×6 और 6×1 ग्रिड की विमाओं से बड़े हैं।\n\nD. गलत। 6 क्षेत्रफल की इकाइयाँ गिनता है, संभावित आयत नहीं।"
       }
     }
   },

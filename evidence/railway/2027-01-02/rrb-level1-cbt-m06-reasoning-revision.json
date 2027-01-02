@@ -1,0 +1,18 @@
+{
+  "status": "draft-held",
+  "previousHead": "d89852f2ed5c6686ca9aa563f62cfdc68e9ea6d8",
+  "substantiveReviewJob": 165025384015,
+  "revisedReasoning": [
+    "r01",
+    "r04",
+    "r09",
+    "r11",
+    "r12",
+    "r16",
+    "r23",
+    "r25",
+    "r27",
+    "r29"
+  ],
+  "notes": "Ten new bilingual reasoning items; all source, key, semantic and head-level gates must still be verified. No public catalog change."
+}
