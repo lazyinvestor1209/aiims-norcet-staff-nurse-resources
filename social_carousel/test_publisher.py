@@ -36,12 +36,12 @@ class TestPublisher(unittest.TestCase):
         with patch.object(sys,"argv",["publisher.py","--publish-test"]),patch("publisher.connected_meta") as meta:
             with self.assertRaisesRegex(RuntimeError,"new tests are disabled"): main()
             meta.assert_not_called()
-        context={"GITHUB_REF":"refs/heads/main","GITHUB_RUN_ATTEMPT":"1","GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources","GITHUB_REPOSITORY_ID":"1471139370","GITHUB_EVENT_NAME":"workflow_dispatch","IG_PUBLISH_ENABLED":"true"}
+        context={"GITHUB_REF":"refs/heads/main","GITHUB_RUN_ATTEMPT":"1","GITHUB_REPOSITORY":"lazyinvestor1209/test-ai-platform","GITHUB_REPOSITORY_ID":"1471139370","GITHUB_EVENT_NAME":"workflow_dispatch","IG_PUBLISH_ENABLED":"true"}
         with patch.dict(os.environ,context,clear=True):
             with self.assertRaises(RuntimeError):authorized_carousel(dt.datetime(2026,12,28,18,0,tzinfo=TZ))
 
     def test_one_time_manual_carousel_keeps_nominal_slots_isolated(self):
-        context={"GITHUB_REF":"refs/heads/main","GITHUB_RUN_ATTEMPT":"1","GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources","GITHUB_REPOSITORY_ID":"1471139370","GITHUB_EVENT_NAME":"issue_comment","IG_PUBLISH_ENABLED":"true"}
+        context={"GITHUB_REF":"refs/heads/main","GITHUB_RUN_ATTEMPT":"1","GITHUB_REPOSITORY":"lazyinvestor1209/test-ai-platform","GITHUB_REPOSITORY_ID":"1471139370","GITHUB_EVENT_NAME":"issue_comment","IG_PUBLISH_ENABLED":"true"}
         now=dt.datetime(2026,12,29,8,0,tzinfo=TZ)
         key="manual-carousel-2026-12-29"
         with patch.dict(os.environ,context,clear=True),patch("publisher.manual_event",return_value=None),patch("publisher.event_mode",return_value=("manual_once","2026-12-29",13)):
@@ -182,7 +182,7 @@ class TestPublisher(unittest.TestCase):
     def test_explicit_nursing_id_required_before_network_and_media(self):
         from publisher import connected_meta
         context={"GITHUB_REF":"refs/heads/main","GITHUB_EVENT_NAME":"workflow_dispatch",
-                 "GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources",
+                 "GITHUB_REPOSITORY":"lazyinvestor1209/test-ai-platform",
                  "IG_ACCESS_TOKEN":"synthetic-token"}
         for bad in ("","not-numeric","0","123 ","１２３","1/2","123","17841476010893269"):
             with patch.dict(os.environ,{**context,"IG_USER_ID":bad},clear=True),patch("publisher.request.build_opener") as network:
@@ -203,7 +203,7 @@ class TestPublisher(unittest.TestCase):
     def test_live_wrong_account_stops_before_carousel_render(self):
         from nursing_brand import ACCOUNT_ID
         api=Meta("fake-secret",user_id=ACCOUNT_ID)
-        with patch.dict(os.environ,{"GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources"}),patch.object(sys,"argv",["publisher.py"]),patch("publisher.authorized_carousel",return_value=("2026-12-29-06",6)),patch("publisher.load_bank",return_value=[]),patch("publisher.check_carousel_checkout"),patch("publisher.State") as state,patch("publisher.test_confirmed",return_value=True),patch("publisher.unresolved_publication",return_value=False),patch("publisher.existing_slot",return_value=None),patch("publisher.connected_meta",return_value=api),patch.object(api,"call",return_value={"id":ACCOUNT_ID,"username":"wrong"}) as call,patch("publisher.prepare_slot") as render,patch("publisher.TemporaryMedia") as media:
+        with patch.dict(os.environ,{"GITHUB_REPOSITORY":"lazyinvestor1209/test-ai-platform"}),patch.object(sys,"argv",["publisher.py"]),patch("publisher.authorized_carousel",return_value=("2026-12-29-06",6)),patch("publisher.load_bank",return_value=[]),patch("publisher.check_carousel_checkout"),patch("publisher.State") as state,patch("publisher.test_confirmed",return_value=True),patch("publisher.unresolved_publication",return_value=False),patch("publisher.existing_slot",return_value=None),patch("publisher.connected_meta",return_value=api),patch.object(api,"call",return_value={"id":ACCOUNT_ID,"username":"wrong"}) as call,patch("publisher.prepare_slot") as render,patch("publisher.TemporaryMedia") as media:
             with self.assertRaisesRegex(RuntimeError,"Token is not for"):
                 main()
             call.assert_called_once_with(ACCOUNT_ID,{"fields":"id,username"})

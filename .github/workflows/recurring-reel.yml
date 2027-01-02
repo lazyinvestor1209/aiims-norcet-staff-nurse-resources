@@ -15,7 +15,7 @@ concurrency:
   queue: max
 jobs:
   release:
-    if: github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && github.actor_id == '360935507' && github.ref == 'refs/heads/main' && github.run_attempt == '1'
+    if: github.repository_id == '1471139370' && github.repository_owner_id == '360935507' && github.actor_id == '360935507' && github.ref == 'refs/heads/main' && github.run_attempt == '1'
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     outputs:
@@ -85,7 +85,7 @@ jobs:
           artifact-ids: ${{ needs.source.outputs.artifact_id }}
           merge-multiple: true
           run-id: ${{ github.run_id }}
-          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          repository: ${{ github.repository }}
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/verified-source
       - id: verify
@@ -224,7 +224,7 @@ jobs:
           artifact-ids: ${{ needs.source.outputs.artifact_id }}
           merge-multiple: true
           run-id: ${{ github.run_id }}
-          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          repository: ${{ github.repository }}
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/voice-source
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
@@ -232,7 +232,7 @@ jobs:
           artifact-ids: ${{ needs.voice-reserve.outputs.reservation_id }}
           merge-multiple: true
           run-id: ${{ github.run_id }}
-          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          repository: ${{ github.repository }}
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/voice-reservation
       - run: |
@@ -277,7 +277,7 @@ jobs:
           artifact-ids: ${{ needs.source.outputs.artifact_id }}
           merge-multiple: true
           run-id: ${{ github.run_id }}
-          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          repository: ${{ github.repository }}
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/voice-source
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
@@ -285,7 +285,7 @@ jobs:
           artifact-ids: ${{ needs.voice-call.outputs.artifact_id }}
           merge-multiple: true
           run-id: ${{ github.run_id }}
-          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          repository: ${{ github.repository }}
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/actual-voice
       - run: |
@@ -349,7 +349,7 @@ jobs:
           artifact-ids: ${{ needs.source.outputs.artifact_id }}
           merge-multiple: true
           run-id: ${{ github.run_id }}
-          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          repository: ${{ github.repository }}
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/voice-source
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
@@ -357,7 +357,7 @@ jobs:
           artifact-ids: ${{ needs.voice-call.outputs.artifact_id }}
           merge-multiple: true
           run-id: ${{ github.run_id }}
-          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          repository: ${{ github.repository }}
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/actual-voice
       - run: |
@@ -412,7 +412,7 @@ jobs:
           artifact-ids: ${{ needs.source.outputs.artifact_id }}
           merge-multiple: true
           run-id: ${{ github.run_id }}
-          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          repository: ${{ github.repository }}
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/voice-source
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
@@ -420,7 +420,7 @@ jobs:
           artifact-ids: ${{ needs.actual-review.outputs.artifact_id }}
           merge-multiple: true
           run-id: ${{ github.run_id }}
-          repository: lazyinvestor1209/aiims-norcet-staff-nurse-resources
+          repository: ${{ github.repository }}
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/actual-review
       - run: |

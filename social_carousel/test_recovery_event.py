@@ -7,9 +7,9 @@ class TestRecoveryEvent(unittest.TestCase):
     def setUp(self):
         self.now=dt.datetime(2026,12,28,13,10,tzinfo=TZ)
         self.env={"GITHUB_EVENT_NAME":"issue_comment","GITHUB_REF":"refs/heads/main",
-                  "GITHUB_REPOSITORY":"lazyinvestor1209/aiims-norcet-staff-nurse-resources","GITHUB_RUN_ATTEMPT":"1"}
+                  "GITHUB_REPOSITORY":"lazyinvestor1209/test-ai-platform","GITHUB_REPOSITORY_ID":"1471139370","GITHUB_RUN_ATTEMPT":"1"}
         owner={"id":360935507,"login":"lazyinvestor1209"}
-        self.payload={"action":"created","repository":{"full_name":self.env["GITHUB_REPOSITORY"],"default_branch":"main","owner":owner.copy()},
+        self.payload={"action":"created","repository":{"full_name":self.env["GITHUB_REPOSITORY"],"id":1471139370,"default_branch":"main","owner":owner.copy()},
           "issue":{"number":800,"locked":True,"state":"open"},"sender":owner.copy(),
           "comment":{"id":42,"user":owner.copy(),"author_association":"OWNER","body":"probe 2026-12-28 13",
                      "created_at":"2026-12-28T07:39:00Z","updated_at":"2026-12-28T07:39:00Z"}}
@@ -61,7 +61,7 @@ class TestRecoveryEvent(unittest.TestCase):
         self.assertEqual(validate(data,now+dt.timedelta(days=2),self.env),("recover","2026-12-29",6))
     def test_reject_malformed_and_untrusted_events(self):
         for path,key,value in [
-            ((),"action","edited"), (("repository",),"full_name","untrusted/repo"),
+            ((),"action","edited"), (("repository",),"full_name","untrusted/repo"), (("repository",),"id",123),
             (("repository",),"default_branch","other"), (("repository","owner"),"id",1),
             (("issue",),"number",72), (("issue",),"locked",False), (("issue",),"state","closed"),
             (("issue",),"pull_request",{}), (("sender",),"id",1), (("comment","user"),"id",1),
@@ -78,7 +78,7 @@ class TestRecoveryEvent(unittest.TestCase):
             with self.subTest(path=path,key=key), self.assertRaises(ValueError):
                 validate(candidate,self.now,self.env)
     def test_reject_context_stale_and_wrong_date(self):
-        for key,value in [("GITHUB_EVENT_NAME","push"),("GITHUB_REF","refs/heads/stale"),("GITHUB_REPOSITORY","other/r"),("GITHUB_RUN_ATTEMPT","2")]:
+        for key,value in [("GITHUB_EVENT_NAME","push"),("GITHUB_REF","refs/heads/stale"),("GITHUB_REPOSITORY","other/r"),("GITHUB_REPOSITORY_ID","1"),("GITHUB_RUN_ATTEMPT","2")]:
             with self.subTest(key=key), self.assertRaises(ValueError):
                 validate(self.payload,self.now,dict(self.env,**{key:value}))
         for now in [dt.datetime(2026,12,28,13,22,tzinfo=TZ),dt.datetime(2026,12,28,14,31,tzinfo=TZ),dt.datetime(2026,12,29,13,10,tzinfo=TZ),dt.datetime(2026,12,28,13,8,tzinfo=TZ)]:
@@ -136,7 +136,7 @@ class TestRecoveryEvent(unittest.TestCase):
     def test_live_comment_readback_rejects_edit_or_deleted(self):
         from unittest.mock import patch
         from manual_publish_event import verify_live_recovery
-        comment=copy.deepcopy(self.payload["comment"]);comment["issue_url"]="https://api.github.com/repos/lazyinvestor1209/aiims-norcet-staff-nurse-resources/issues/800"
+        comment=copy.deepcopy(self.payload["comment"]);comment["issue_url"]="https://api.github.com/repos/lazyinvestor1209/test-ai-platform/issues/800"
         issue=copy.deepcopy(self.payload["issue"])
         env={"RECOVERY_READ_TOKEN":"offline-fixture"}
         with patch("manual_publish_event._read_manual_json",side_effect=[comment,issue]):

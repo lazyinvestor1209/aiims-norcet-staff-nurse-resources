@@ -65,7 +65,7 @@ jobs:
           retention-days: 2
 
   verify-account:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.verify_account && !inputs.verify_gemini
+    if: github.repository_id == '1471139370' && github.repository_owner_id == '360935507' && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.verify_account && !inputs.verify_gemini
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -82,7 +82,7 @@ jobs:
         run: /usr/bin/python3 social_carousel/publisher.py --verify-account
 
   verify-gemini:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'lazyinvestor1209/aiims-norcet-staff-nurse-resources' && inputs.verify_gemini && !inputs.verify_account
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository_id == '1471139370' && github.repository_owner_id == '360935507' && inputs.verify_gemini && !inputs.verify_account
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -105,7 +105,7 @@ jobs:
           retention-days: 2
 
   recovery-gate:
-    if: github.event_name == 'issue_comment' && github.ref == 'refs/heads/main' && github.event.issue.number == 800 && github.event.comment.body != 'quiz' && github.event.comment.body != 'reel' && github.event.issue.locked && !github.event.issue.pull_request && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER'
+    if: github.repository_id == '1471139370' && github.repository_owner_id == '360935507' && github.event_name == 'issue_comment' && github.ref == 'refs/heads/main' && github.event.issue.number == 800 && github.event.comment.body != 'quiz' && github.event.comment.body != 'reel' && github.event.issue.locked && !github.event.issue.pull_request && github.event.sender.id == 360935507 && github.event.comment.user.id == 360935507 && github.event.comment.author_association == 'OWNER'
     runs-on: ubuntu-latest
     timeout-minutes: 2
     permissions:
@@ -126,7 +126,7 @@ jobs:
 
   publish:
     needs: [preview, recovery-gate]
-    if: always() && !cancelled() && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && (needs.recovery-gate.outputs.mode == 'recover' || needs.recovery-gate.outputs.mode == 'manual_once' || needs.recovery-gate.outputs.mode == 'manual') && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
+    if: always() && !cancelled() && github.repository_id == '1471139370' && github.repository_owner_id == '360935507' && github.ref == 'refs/heads/main' && ((github.event_name == 'schedule' && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')) || (github.event_name == 'issue_comment' && needs.recovery-gate.result == 'success' && (needs.recovery-gate.outputs.mode == 'recover' || needs.recovery-gate.outputs.mode == 'manual_once' || needs.recovery-gate.outputs.mode == 'manual') && (vars.IG_PUBLISH_ENABLED == '' || vars.IG_PUBLISH_ENABLED == 'true')))
     concurrency:
       group: sarkaripe-instagram-publisher
       cancel-in-progress: false
