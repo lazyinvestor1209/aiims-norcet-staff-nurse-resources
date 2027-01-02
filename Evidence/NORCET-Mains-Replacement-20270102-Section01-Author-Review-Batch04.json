@@ -24,7 +24,7 @@
   "plannedFullPaperSize": 160,
   "authoredCandidates": 5,
   "language": "en",
-  "sourceReview": "Primary official source scope checked; clinical phenotype for steroid myopathy corroborated from published peer-reviewed review plus official prednisone labeling. Original questions and separate rationales; no verbatim PYQ; no medication dosing or procedural instructions. All retained candidates remain subject to independent source, concept and option review. Five-provider coaching evidence and complete all-bank/open-candidate semantic clearance pending. No blueprint or previous batch modified.",
+  "sourceReview": "Independent exact original source review supported all five keys and rationale cells. Source and stem precision improvements and two distractor corrections applied. Subsequent independent exact comparator readback retained S1-05 and S1-06 as distinct scored objectives (interpret discordant course/lactate and medication-induced pH confound, respectively) rather than repeat monitoring/initial placement choices. Exact amended head recheck, five-provider coaching evidence and complete all-bank/open-candidate clearance remain pending. Original questions, no verbatim PYQ, no medication dosing or procedural instructions. No blueprint or previous batches changed.",
   "comparison": {
     "nursingSnapshot": "c22b0c16163539122d72bde62cf5b3f02457d842",
     "coverage": {
@@ -88,7 +88,7 @@
       "releaseState": "held",
       "duplicateScreen": {
         "authorDistinction": "Child Health Mock04 Q073 asks which laboratory surveillance WHO advises during IV SABA; rationale includes lactate and potassium monitoring but not persistent tachypnoea from elevated lactate despite improved airflow. Our question asks interpretation of discordant clinical/laboratory improvement after nebulised therapy, not tests to order. Strict independent semantic review needed.",
-        "status": "Author screened current main corpus and held #1083; independent clinical and strict nearest-neighbour review pending"
+        "status": "Author current-corpus and prior-version independent nearest comparator/source review; exact amended head and full all-ref semantic audit pending."
       }
     },
     {
@@ -100,7 +100,7 @@
         "replacementObjective": "Recognise that acid suppression can alter gastric aspirate pH during tube-position safety assessment",
         "reason": "Prior blueprint objective is saturated in existing material; propose a distinct clinical learning objective in the same chapter without changing the section structure."
       },
-      "stem": "A patient receiving a proton pump inhibitor has a newly inserted nasogastric feeding tube. During the authorised tube-position check, the gastric aspirate pH is higher than the institution's accepted safe-use threshold. Which explanation helps the nurse interpret the result?",
+      "stem": "A patient receiving a proton pump inhibitor has a newly inserted nasogastric feeding tube. During the authorised tube-position check, the pH of the aspirate obtained through the tube is higher than the institution's accepted safe-use threshold. Which explanation helps the nurse interpret the result?",
       "options": {
         "A": "A high aspirate pH establishes that the tube lies in the respiratory tract.",
         "B": "The proton pump inhibitor may reduce gastric acidity, but the tube's position still requires approved confirmation before use.",
@@ -115,8 +115,8 @@
         "D": "Medication history helps explain pH variation but is not permission to change the institutional safety threshold."
       },
       "source": {
-        "url": "https://doclibrary-rcht.cornwall.nhs.uk/DocumentsLibrary/RoyalCornwallHospitalsTrust/Clinical/Dietetics/OngoingCareandManagementofFineBoreNasogastricFeedingTubesNGinAdultsPolicy.pdf#page=26",
-        "sourceScope": "Royal Cornwall Hospitals NHS Trust 2026, adult NG tube policy p26: acid suppression raises pH; follow institutional approved confirmation. Corroborating CUH official patient guidance https://www.cuh.nhs.uk/patient-information/how-do-i-look-after-my-nasogastric-tube-ngt/ no use of tube outside accepted pH threshold until confirmation."
+        "url": "https://doclibrary-rcht.cornwall.nhs.uk/DocumentsLibrary/RoyalCornwallHospitalsTrust/Clinical/Dietetics/OngoingCareandManagementofFineBoreNasogastricFeedingTubesNGinAdultsPolicy.pdf#page=12",
+        "sourceScope": "Royal Cornwall Hospitals NHS Trust adult NG tube policy p12, §§6.4.2.9–11: acid suppression may raise pH; p26 flowchart corroborates. Follow institutional approved position confirmation; elevated pH does not establish location. CUH official guidance https://www.cuh.nhs.uk/patient-information/how-do-i-look-after-my-nasogastric-tube-ngt/ confirms no use until safe confirmation. No presumption that the aspirate is gastric."
       },
       "scenario": true,
       "language": "en",
@@ -125,7 +125,7 @@
       "releaseState": "held",
       "duplicateScreen": {
         "authorDistinction": "Foundations Mock02 Q102 / Nutrition Feeding Aspiration Q6 require approved tube placement confirmation before first use, and explain escalation for unsafe pH. Held #1083 q055/074/005 also ask reliable initial-placement indicator. New candidate specifically tests acid-suppressing medication's influence on aspirate pH, not choice of initial confirmation test; generic safety preserved as qualifier. Strict independent review needed. Hepatobiliary Evidence Mock01 Q098 mentions acid suppression and elevated gastric pH in suspected gastrinoma, but evaluates gastrinoma diagnosis rather than NG position-check confound.",
-        "status": "Author screened current main corpus and held #1083; independent clinical and strict nearest-neighbour review pending"
+        "status": "Author current-corpus and prior-version independent nearest comparator/source review; exact amended head and full all-ref semantic audit pending."
       }
     },
     {
@@ -162,7 +162,7 @@
       "releaseState": "held",
       "duplicateScreen": {
         "authorDistinction": "Biochemistry 22 Q10 discusses elevated aldolase despite normal CK in suspected inflammatory myopathy. Musculoskeletal 04C Q13 high CK after exertion; immunology colchicine Q115 and statin Q48 have different medication mechanism/CK profile. Targeted steroid-myopathy term scan zero. New chronic glucocorticoid proximal weakness/normal CK objective; prior cortisol-binding proposal rejected.",
-        "status": "Author screened current main corpus and held #1083; independent clinical and strict nearest-neighbour review pending"
+        "status": "Author current-corpus and prior-version independent nearest comparator/source review; exact amended head and full all-ref semantic audit pending."
       }
     },
     {
@@ -178,14 +178,14 @@
       "options": {
         "A": "The history confirms latex allergy without need for additional history or testing.",
         "B": "The foods suggest a delayed irritant reaction to additives in synthetic gloves.",
-        "C": "The food association is mainly an allergy to synthetic nitrile polymer proteins.",
+        "C": "These food reactions have no bearing on latex sensitivity assessment until a patient has previously reacted to latex.",
         "D": "These foods contain similar proteins to natural rubber latex in some patients, so the history is a reason for further latex allergy assessment."
       },
       "answer": "D",
       "rationales": {
         "A": "Food reactions alone cannot diagnose latex allergy. A clinician must review the actual exposure and reaction history and assess whether testing is appropriate.",
         "B": "Immediate oral itching and swelling after food exposure do not support a delayed contact reaction to glove additives.",
-        "C": "The recognised protein cross-reactivity is linked to natural rubber latex, not synthetic nitrile material.",
+        "C": "Food reactions alone cannot diagnose latex allergy, but the known cross-reactive association makes such a history relevant to sensitivity assessment even without a previous documented latex reaction.",
         "D": "Certain food allergies, including banana and avocado, are associated with natural rubber latex sensitivity because of protein cross-reactivity. The history warrants assessment, not a definite latex allergy diagnosis."
       },
       "source": {
@@ -199,7 +199,7 @@
       "releaseState": "held",
       "duplicateScreen": {
         "authorDistinction": "Foundations Mock03 Q97 / Safety Q9 and Immunology Q13 require latex precautions in known severe latex allergy. Existing NORCET Mains007 Q126 addresses latex packaging warning in allergic infant. Our learning objective is food-associated cross-reactivity prompting sensitivity-risk review before confirmed allergy; no targeted avocado/kiwi/chestnut and latex co-occurrence.",
-        "status": "Author screened current main corpus and held #1083; independent clinical and strict nearest-neighbour review pending"
+        "status": "Author current-corpus and prior-version independent nearest comparator/source review; exact amended head and full all-ref semantic audit pending."
       }
     },
     {
@@ -215,14 +215,14 @@
       "options": {
         "A": "An immediate local radiation burn from a current treatment session.",
         "B": "Radiation recall dermatitis triggered after previous radiotherapy.",
-        "C": "A generalised drug eruption expected to follow the distribution of clothing.",
+        "C": "A diffuse morbilliform drug eruption involving previously untreated skin.",
         "D": "An acute infusion-site injury at the unrelated intravenous cannula site."
       },
       "answer": "B",
       "rationales": {
         "A": "By history there is no current radiation treatment; the skin had healed before the later systemic therapy.",
         "B": "Some systemic anticancer drugs can trigger inflammation in previously irradiated tissue after radiation has ended. The old treatment-field distribution and chronology support consideration of radiation recall; other causes still need evaluation.",
-        "C": "A generalised drug eruption can occur with oncology treatment, but the exact previous radiation-field localisation is more characteristic of recall.",
+        "C": "A diffuse drug eruption may occur with systemic oncology treatment, but the exact localisation to an old radiation field, after that field healed, is more characteristic of recall.",
         "D": "An infusion-site injury would be expected at or around the cannula rather than solely in a distant prior radiation field."
       },
       "source": {
@@ -236,7 +236,7 @@
       "releaseState": "held",
       "duplicateScreen": {
         "authorDistinction": "Neurological Mock03 Q047 delayed brain injury after stereotactic radiation, Oncology Mock01 Q028 delayed pelvic radiation injury versus other bleeding causes. Our objective is drug-triggered recurrence of skin inflammation recently after new systemic anticancer medication, confined to former healed radiation field. Targeted radiation recall scan zero.",
-        "status": "Author screened current main corpus and held #1083; independent clinical and strict nearest-neighbour review pending"
+        "status": "Author current-corpus and prior-version independent nearest comparator/source review; exact amended head and full all-ref semantic audit pending."
       }
     }
   ],
@@ -259,5 +259,5 @@
     "difficultyUnclassified": true,
     "admitted": false
   },
-  "independentReview": "PENDING exact-head clinical/source and strict semantic review; do not publish."
+  "independentReview": "Independent clinical/source checks and strict nearest-comparator review on c318d6232aecaa41a7599926ba306b507e2d55ef passed all five subject to precise amendments. Exact amended head pending independent recheck; held only, do not publish."
 }
