@@ -111,6 +111,20 @@ class Claim:
     content_id:str|None
 
 @dataclass(frozen=True)
+class ScriptAdmission:
+    key:str
+    contract_sha256:str
+    source_id:str
+    facts_sha256:str
+    source_review_sha256:str
+    mode:str # local_template or provider
+    template_sha256:str|None
+    transcript_sha256:str|None
+    provider_project_sha256:str|None
+    provider_free_proof_sha256:str|None
+    provider_reservation_sha256:str|None
+
+@dataclass(frozen=True)
 class TestPublishAdmission:
     key:str
     contract_sha256:str
@@ -137,7 +151,7 @@ class Store:
         self.db.row_factory=sqlite3.Row
         self.db.execute("PRAGMA journal_mode=WAL")
         self.db.execute("CREATE TABLE IF NOT EXISTS stages (key TEXT PRIMARY KEY,stage INTEGER,rev INTEGER,status TEXT,"
-                        "owner TEXT,lease REAL,attempt INTEGER,next_at REAL,outputs TEXT,content_id TEXT,reason TEXT,created REAL,contract TEXT,test_admission TEXT)")
+                        "owner TEXT,lease REAL,attempt INTEGER,next_at REAL,outputs TEXT,content_id TEXT,reason TEXT,created REAL,contract TEXT,test_admission TEXT,script_admission TEXT,script_mode TEXT,script_transcript TEXT,script_reservation TEXT)")
         self.db.execute("CREATE TABLE IF NOT EXISTS source_claims (account TEXT,identity TEXT,content_hash TEXT,key TEXT UNIQUE,"
                         "PRIMARY KEY(account,identity),UNIQUE(account,content_hash))")
     def close(self):self.db.close()
@@ -152,15 +166,15 @@ class Store:
         due=dt.datetime.combine(day,dt.time(h,mi),IST).astimezone(UTC)
         req(stamp(now)>=stamp(due),"SLOT_NOT_DUE")
         req(sha(contract_sha256),"CONTRACT_SHA_REQUIRED")
-        self.db.execute("INSERT OR IGNORE INTO stages VALUES (?,0,0,'pending',NULL,NULL,0,0,'{}',NULL,NULL,?,?,NULL)",(key,stamp(now),contract_sha256))
+        self.db.execute("INSERT OR IGNORE INTO stages VALUES (?,0,0,'pending',NULL,NULL,0,0,'{}',NULL,NULL,?,?,NULL,NULL,NULL,NULL,NULL)",(key,stamp(now),contract_sha256))
         req(self._row(key)["contract"]==contract_sha256,"CONTRACT_DRIFT")
         return self.summary(key)
     def _inputs(self,row):
-        return digest({"key":row["key"],"stage":STAGES[row["stage"]],"outputs":json.loads(row["outputs"]),"content_id":row["content_id"],"contract":row["contract"],"test_admission":row["test_admission"]})
+        return digest({"key":row["key"],"stage":STAGES[row["stage"]],"outputs":json.loads(row["outputs"]),"content_id":row["content_id"],"contract":row["contract"],"test_admission":row["test_admission"],"script_admission":row["script_admission"],"script_mode":row["script_mode"]})
     def _txn(self): self.db.execute("BEGIN IMMEDIATE")
     def _commit(self):self.db.execute("COMMIT")
     def _rollback(self):self.db.execute("ROLLBACK")
-    def claim(self,key,owner,now,*,expected_contract_sha256,lease_seconds=120,side_effect_authorized=False,test_publish_admission=None):
+    def claim(self,key,owner,now,*,expected_contract_sha256,lease_seconds=120,side_effect_authorized=False,test_publish_admission=None,script_admission=None):
         req(sha(expected_contract_sha256),"CONTRACT_SHA_REQUIRED")
         req(isinstance(owner,str) and 1<=len(owner)<=100 and type(lease_seconds) is int and 1<=lease_seconds<=1800,"LEASE_INVALID")
         t=stamp(now);self._txn()
@@ -170,7 +184,7 @@ class Store:
             stage=STAGES[idx]
             if r["status"]=="running":
                 req(r["lease"]<=t,"LEASE_BUSY")
-                if stage in NO_REPLAY:
+                if stage in NO_REPLAY and not (stage in ("script_reserve","script") and r["script_mode"]=="local_template"):
                     self.db.execute("UPDATE stages SET status='held',reason='UNKNOWN_PREVIOUS_EFFECT',owner=NULL,lease=NULL,rev=rev+1 WHERE key=? AND rev=?",(key,r["rev"]))
                     self._commit();return None
             req(t>=r["next_at"],"RETRY_NOT_DUE")
@@ -180,7 +194,31 @@ class Store:
             # Reference local state never actually integrates external effects.
             # A future adapter must verify project/queue/ledger and owner gates
             # before passing true; stage reservation alone is not authority.
-            if stage in SIDE_EFFECTS or stage in ("script_reserve","voice_reserve","publish_reserve"):
+            if stage in ("script_reserve","script"):
+                a=script_admission
+                row=self.db.execute("SELECT identity,content_hash FROM source_claims WHERE key=?",(key,)).fetchone()
+                qa=json.loads(r["outputs"]).get("source_review",{}).get("artifact_sha256")
+                req(type(a) is ScriptAdmission and a.key==key and a.contract_sha256==r["contract"] and row is not None
+                    and a.source_id==r["content_id"]==row["identity"] and a.facts_sha256==row["content_hash"]
+                    and a.source_review_sha256==qa and sha(qa) and a.mode in ("local_template","provider"),
+                    "EXACT_SCRIPT_ROUTE_ADMISSION_REQUIRED")
+                if a.mode=="local_template":
+                    req(sha(a.template_sha256) and sha(a.transcript_sha256) and all(x is None for x in
+                        (a.provider_project_sha256,a.provider_free_proof_sha256,a.provider_reservation_sha256)),
+                        "LOCAL_SCRIPT_ROUTE_INVALID")
+                else:
+                    req(a.template_sha256 is None and a.transcript_sha256 is None and all(sha(x) for x in
+                        (a.provider_project_sha256,a.provider_free_proof_sha256,a.provider_reservation_sha256))
+                        and side_effect_authorized is True,"PROVIDER_SCRIPT_ROUTE_UNVERIFIED")
+                ad=digest([a.key,a.contract_sha256,a.source_id,a.facts_sha256,a.source_review_sha256,a.mode,
+                    a.template_sha256,a.transcript_sha256,a.provider_project_sha256,a.provider_free_proof_sha256,a.provider_reservation_sha256])
+                req(r["script_admission"] in (None,ad),"SCRIPT_ROUTE_DRIFT")
+                if r["script_admission"] is None:
+                    req(stage=="script_reserve","SCRIPT_RESERVATION_REQUIRED")
+                    self.db.execute("UPDATE stages SET script_admission=?,script_mode=?,script_transcript=?,script_reservation=? WHERE key=? AND rev=?",
+                        (ad,a.mode,a.transcript_sha256,a.provider_reservation_sha256,key,r["rev"]))
+                    r=self._row(key)
+            elif stage in SIDE_EFFECTS or stage in ("voice_reserve","publish_reserve"):
                 req(side_effect_authorized is True,"EXTERNAL_EFFECT_ADAPTER_NOT_ADMITTED")
             if key.endswith(":test") and stage in ("publish_reserve","publish_send"):
                 a=test_publish_admission
@@ -222,7 +260,13 @@ class Store:
                     self.db.execute("UPDATE stages SET status='held',reason='SOURCE_DUPLICATE',owner=NULL,lease=NULL,rev=rev+1 WHERE key=? AND rev=?",(c.key,r["rev"]))
                     self._commit();return None
             if c.stage in ("actual_asr","render_final","actual_media_qa","verify_permalink"):req(actual_review is True,"ACTUAL_REVIEW_REQUIRED")
-            if c.stage in SIDE_EFFECTS:req(isinstance(effect_receipt,str) and sha(effect_receipt),"EXACT_EFFECT_RECEIPT_REQUIRED")
+            if c.stage=="script_reserve":
+                expected=r["script_admission"] if r["script_mode"]=="local_template" else r["script_reservation"]
+                req(artifact_sha256==expected and effect_receipt is None,"EXACT_SCRIPT_RESERVATION_REQUIRED")
+            if c.stage=="script" and r["script_mode"]=="local_template":
+                req(artifact_sha256==r["script_transcript"] and effect_receipt is None,"EXACT_LOCAL_SCRIPT_REQUIRED")
+            elif c.stage in SIDE_EFFECTS:
+                req(isinstance(effect_receipt,str) and sha(effect_receipt),"EXACT_EFFECT_RECEIPT_REQUIRED")
             outputs[c.stage]={"artifact_sha256":artifact_sha256,"input_sha256":c.inputs_sha256,
                               "attempt":c.attempt,"effect_receipt_sha256":effect_receipt}
             idx=r["stage"]+1;status="complete" if idx==len(STAGES) else "review_ready" if c.key.endswith(":test") and c.stage=="actual_media_qa" else "pending"
@@ -237,7 +281,7 @@ class Store:
         req(type(transient) is bool and type(quota_available) is bool,"FAILURE_INVALID")
         self._txn()
         try:
-            r=self._exact(c,now);retry=(transient and c.stage not in NO_REPLAY and c.attempt<MAX_ATTEMPTS and quota_available)
+            r=self._exact(c,now);retry=(transient and (c.stage not in NO_REPLAY or (c.stage in ("script_reserve","script") and r["script_mode"]=="local_template")) and c.attempt<MAX_ATTEMPTS and quota_available)
             delay=0
             if retry:
                 # Stable deterministic jitter seeded by nominal/stage/attempt.
@@ -265,7 +309,7 @@ class Store:
                 r["reason"]=="UNKNOWN_PROVIDER_OUTCOME" and stage in ("script","voice_generate")) or (
                 r["reason"]=="UNKNOWN_META_POST" and stage=="publish_send")
             req(r["status"]=="held" and uncertain and r["rev"]==e.expected_revision and r["contract"]==e.contract_sha256
-                and stage==e.stage and stage in SIDE_EFFECTS and self._inputs(r)==e.expected_input_sha256,
+                and stage==e.stage and stage in SIDE_EFFECTS and (stage!="script" or r["script_mode"]=="provider") and self._inputs(r)==e.expected_input_sha256,
                 "RECONCILIATION_STATE_MISMATCH")
             outputs=json.loads(r["outputs"])
             outputs[stage]={"artifact_sha256":e.artifact_sha256,"input_sha256":e.expected_input_sha256,
@@ -279,5 +323,5 @@ class Store:
     def summary(self,key):
         r=self._row(key);return {"key":key,"stage":STAGES[r["stage"]] if r["stage"]<len(STAGES) else None,
             "status":r["status"],"attempt":r["attempt"],"reason":r["reason"],"content_id":r["content_id"],
-            "revision":r["rev"],"contract_sha256":r["contract"],"test_admission_sha256":r["test_admission"],"next_at":r["next_at"],"outputs":json.loads(r["outputs"]),
+            "revision":r["rev"],"contract_sha256":r["contract"],"test_admission_sha256":r["test_admission"],"script_admission_sha256":r["script_admission"],"script_mode":r["script_mode"],"next_at":r["next_at"],"outputs":json.loads(r["outputs"]),
             "publish_authorized":False,"notify":r["status"]=="held"}
