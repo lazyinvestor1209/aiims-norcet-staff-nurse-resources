@@ -1,0 +1,6 @@
+JustMockAI Nursing — Pulse oximetry light absorption.
+Source ID: nursing-pulse-ox-fda-nih-original-v1
+Clinical educational sources:
+FDA Pulse Oximeter Basics: https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics
+NIH NHLBI Updating Pulse Oximeters: https://www.nhlbi.nih.gov/news/2023/updating-pulse-oximeters
+Original procedural Blender training device and animated light/pulse educational illustrations, not a real clinical device, measured patient result or diagnostic demonstration. AI-generated narration (Gemini Kore), English medical terms with Hindi explanation. No copied source visuals or music. Visible AI narration disclosure added; narration gain reduced uniformly, no new synthesis, retiming or padding.

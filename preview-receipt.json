@@ -1,0 +1,36 @@
+{
+  "account": "nursing",
+  "nominal": "2027-01-02-06",
+  "source_id": "nursing-pulse-ox-fda-nih-original-v1",
+  "transcript_sha256": "bc3073a93f4f3f13785eacfb76bfdb49770d2e989baec6e1a7ba503d1f74c5cd",
+  "source_file_sha256": {
+    "manifest.json": "9a4d0bfebe3c9a624295ae501b03f436da81fdccd4f7519af0540cad44d82378",
+    "model.py": "502730e7287856b47b9144c90f1c41991c72c22b9433433c72e2d8142894f977",
+    "compose.py": "7aef88cbf552e5f5f9ee045e757f8aec0392d37b63bed2e9387800e6bfe031a7"
+  },
+  "video_sha256": "0ff31a9b20f580ec1d245e3b082bf3ff0d045c5eb0d791337a28ce6d7b58d815",
+  "audio_sha256": "2a6571f8c8b941759fc0af4880fe74dc416cafc26abcb661ae838573f24a448e",
+  "seconds": 46.36666666666667,
+  "actual_voice_seconds": 46.36,
+  "concept_50_60_target_met": false,
+  "scene_frame_counts": [
+    232,
+    354,
+    317,
+    305,
+    183
+  ],
+  "alignment": "approximate reviewed-word weights, manual actual voice/scene checking required",
+  "native_visual_sampling_fps": 15,
+  "delivery_fps": 30,
+  "complete_mcq": false,
+  "status": "HELD REVIEW ONLY — no automatic publication or admission",
+  "requests": 1,
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Kore",
+  "run_id": "53230985765",
+  "project_sha256": "e86a0a6ab6bccd6bd204b23f9cd9aed1d8d7d3916a9db0fb3a3be1d15c72b840",
+  "provider_day": "2027-01-01",
+  "owner_comment_id": 8295984560,
+  "source_head": "e4653b4a4b2235c4efe0c1c2e9cdb61dae1f3210"
+}
