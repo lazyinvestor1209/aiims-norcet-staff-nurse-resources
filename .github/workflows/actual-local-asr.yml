@@ -5,6 +5,8 @@ on:
       - 'social_pipeline/actual_asr.py'
       - 'social_pipeline/test_actual_asr.py'
       - 'social_pipeline/asr_mixed_fixture.py'
+      - 'social_pipeline/asr_vad_mixed_proof.py'
+      - 'social_pipeline/test_asr_vad_mixed_proof.py'
       - 'social_pipeline/test_asr_mixed_fixture.py'
       - 'social_pipeline/ACTUAL_ASR_GUIDE.md'
       - '.github/workflows/actual-local-asr.yml'
@@ -19,7 +21,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Pure strict alignment tests
-        run: /usr/bin/python3 -m unittest social_pipeline.test_actual_asr social_pipeline.test_asr_mixed_fixture -v
+        run: /usr/bin/python3 -m unittest social_pipeline.test_actual_asr social_pipeline.test_asr_mixed_fixture social_pipeline.test_asr_vad_mixed_proof -v
       - name: Isolated pinned public development dependencies
         run: |
           sudo apt-get update -qq
@@ -64,3 +66,10 @@ jobs:
           HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
         run: |
           "$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.asr_mixed_fixture --model-dir "$RUNNER_TEMP/asr-model" --output "$RUNNER_TEMP/asr-mixed-proof"
+      - name: Actual VAD chunk auto vs known source language technical comparison
+        env:
+          HF_HUB_OFFLINE: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+        run: |
+          "$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.asr_vad_mixed_proof --model-dir "$RUNNER_TEMP/asr-model" --output "$RUNNER_TEMP/asr-vad-mixed-proof"
