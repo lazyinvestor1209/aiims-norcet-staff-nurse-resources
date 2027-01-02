@@ -1,7 +1,7 @@
 name: Held native pressure injury visual proof
 on:
   pull_request:
-    types: [opened, synchronize, reopened]
+    types: [labeled]
     paths:
       - 'social_visuals/clinical_storyboard/**'
       - '.github/workflows/clinical-storyboard-hosted-visual.yml'
@@ -12,9 +12,10 @@ concurrency:
   cancel-in-progress: false
 jobs:
   bake:
-    # This is a held single-PR visual experiment only, never a production
-    # schedule, provider call, publication, nor a private-runner cost fallback.
-    if: github.event.pull_request.number == 1195 && github.event.pull_request.head.repo.id == github.event.repository.id && github.event.pull_request.head.ref == 'draft/clinical-rigged-storytelling-room-20270102' && github.event.repository.private == false
+    # The original exact-head hosted render succeeded. Future re-render requires
+    # a deliberate new label event, so finishing-source updates do not repeat it.
+    # This remains a held single-PR visual experiment only, never production.
+    if: github.event.pull_request.number == 1195 && github.event.pull_request.head.repo.id == github.event.repository.id && github.event.pull_request.head.ref == 'draft/clinical-rigged-storytelling-room-20270102' && github.event.repository.private == false && github.event.action == 'labeled' && github.event.label.name == 'held-native-render-approved'
     runs-on: ubuntu-24.04
     timeout-minutes: 22
     steps:
