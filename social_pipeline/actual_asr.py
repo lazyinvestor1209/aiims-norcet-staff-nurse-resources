@@ -234,8 +234,7 @@ def align_measured_words(reviewed_script,section_texts,words,duration,*,aliases=
             "expected_tokens":len(expected),"observed_tokens":len(heard),"aliases_sha256":alias_sha,
             "alignment_passed":True,"human_listening_reviewed":False,"publication_allowed":False}
 
-def align_audio(audio_path,expected_audio_sha256,reviewed_script,expected_script_sha256,model_dir,*,expected_model_lock_sha256,
-                section_texts=None,aliases=(),expected_aliases_sha256=None):
+def measure_actual_audio(audio_path,expected_audio_sha256,reviewed_script,expected_script_sha256,model_dir,*,expected_model_lock_sha256):
     """Actual CPU INT8 inference of exact WAV bytes; no expected text prompting."""
     req(is_sha(expected_audio_sha256) and is_sha(expected_script_sha256) and type(reviewed_script) is str
         and digest(reviewed_script.encode("utf8"))==expected_script_sha256,"AUDIO_OR_SCRIPT_PIN_INVALID")
@@ -244,7 +243,7 @@ def align_audio(audio_path,expected_audio_sha256,reviewed_script,expected_script
         rate=f.getframerate();count=f.getnframes()
         req(f.getcomptype()=="NONE" and f.getnchannels()==1 and f.getsampwidth()==2 and 16000<=rate<=48000
             and 0<count<=rate*MAX_AUDIO_SECONDS,"PCM_WAV_REQUIRED")
-        req(len(f.readframes(count))==2*count,"PCM_TRUNCATED")
+        pcm=f.readframes(count);req(len(pcm)==2*count,"PCM_TRUNCATED")
     duration=count/rate
     model_info=preflight_model(model_dir,expected_model_lock_sha256)
     os.environ["HF_HUB_OFFLINE"]="1";os.environ["HF_HUB_DISABLE_TELEMETRY"]="1"
@@ -257,10 +256,48 @@ def align_audio(audio_path,expected_audio_sha256,reviewed_script,expected_script
             words.append({"text":word.word,"start":float(word.start),"end":float(word.end),"probability":float(word.probability)})
             req(len(words)<=800,"ASR_WORD_LIMIT")
     req(file_hash(p)==expected_audio_sha256,"AUDIO_CHANGED_DURING_ASR")
-    result=align_measured_words(reviewed_script,section_texts,words,duration,aliases=aliases,expected_aliases_sha256=expected_aliases_sha256)
-    result.update({"schema":1,"audio_sha256":expected_audio_sha256,"script_sha256":expected_script_sha256,
-                   "actual_asr_executed":True,"language_reported":info.language,"model":model_info,
-                   "engine":"faster-whisper-cpu-int8","word_timestamps_measured":True})
+    # PCM level measurement and VAD speech duration are actual signal checks,
+    # not intelligibility or pronunciation judgments.
+    from array import array
+    import sys
+    samples=array("h");samples.frombytes(pcm)
+    if sys.byteorder!="little":samples.byteswap()
+    peak=max(abs(x) for x in samples)/32768
+    rms=math.sqrt(sum(x*x for x in samples)/len(samples))/32768
+    vad=float(info.duration_after_vad)
+    # Non-finite recognizer numbers cannot be serialized or used as timings.
+    for w in words:
+        for k in ("start","end","probability"):
+            if not math.isfinite(w[k]):w[k]=None
+    return {"schema":1,"audio_sha256":expected_audio_sha256,"script_sha256":expected_script_sha256,
+            "actual_asr_executed":True,"language_reported":info.language,"model":model_info,
+            "engine":"faster-whisper-cpu-int8","words":words,"duration_seconds":duration,
+            "pcm_peak":peak,"pcm_rms":rms,"vad_speech_seconds":vad if math.isfinite(vad) else None,
+            "word_timestamps_measured":bool(words)}
+
+def align_audio(audio_path,expected_audio_sha256,reviewed_script,expected_script_sha256,model_dir,*,expected_model_lock_sha256,
+                section_texts=None,aliases=(),expected_aliases_sha256=None):
+    """Strict diagnostic: any transcript mismatch still holds; no change to existing API."""
+    measured=measure_actual_audio(audio_path,expected_audio_sha256,reviewed_script,expected_script_sha256,model_dir,
+                                  expected_model_lock_sha256=expected_model_lock_sha256)
+    result=align_measured_words(reviewed_script,section_texts,measured["words"],measured["duration_seconds"],
+                                aliases=aliases,expected_aliases_sha256=expected_aliases_sha256)
+    result.update(measured)
+    return result
+
+def align_audio_graded(audio_path,expected_audio_sha256,reviewed_script,expected_script_sha256,model_dir,*,expected_model_lock_sha256,
+                       section_texts=None,aliases=(),expected_aliases_sha256=None,provider_receipt_sha256,provider_transcript_sha256):
+    """One actual local inference; graded captions and independent listening hold."""
+    from social_pipeline.graded_asr import grade_measured
+    req(is_sha(provider_receipt_sha256) and provider_transcript_sha256==expected_script_sha256 and is_sha(provider_transcript_sha256),
+        "VERIFIED_PROVIDER_TRANSCRIPT_RECEIPT_REQUIRED")
+    # Validate reviewed text/aliases before the actual local inference.
+    prepare_aliases(aliases,expected_aliases_sha256)
+    req(section_texts is None or (type(section_texts) in (tuple,list) and " ".join(section_texts)==reviewed_script),"SECTION_SCRIPT_MISMATCH")
+    measured=measure_actual_audio(audio_path,expected_audio_sha256,reviewed_script,expected_script_sha256,model_dir,
+                                  expected_model_lock_sha256=expected_model_lock_sha256)
+    result=grade_measured(reviewed_script,section_texts,measured,aliases=aliases,expected_aliases_sha256=expected_aliases_sha256)
+    result.update({"provider_receipt_sha256":provider_receipt_sha256,"provider_transcript_sha256":provider_transcript_sha256})
     return result
 
 if __name__=="__main__":
