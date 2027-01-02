@@ -4460,7 +4460,7 @@ try:
             expect(page.locator(panel_id+" > .study-panel-body")).to_be_hidden()
         page.locator("#library-link").click()
         expect(cards).to_have_count(count,timeout=30000)
-        assert page.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
+        assert page.locator("#library .library-toolbar").evaluate("e=>{const pad=parseFloat(getComputedStyle(e).paddingLeft);return pad>=12&&Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left-pad)<2}")
         toolbar=page.locator("#library-results .library-results-toolbar")
         expect(toolbar.locator("#count")).to_be_visible()
         expect(toolbar.locator("#master-series-entry")).to_be_visible()
@@ -5533,7 +5533,7 @@ try:
                 assert mobile.locator("#library-search-toggle").bounding_box()["height"]>=44
                 assert mobile.locator("#library-search-toggle").evaluate("e=>Math.abs(e.getBoundingClientRect().top-document.querySelector('#library-panel-toggle').getBoundingClientRect().top)<1")
                 print(f"V12 compact mobile library and independent panels passed at {width}x{height}.",flush=True)
-            assert mobile.locator("#library .library-toolbar").evaluate("e=>Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left)<2")
+            assert mobile.locator("#library .library-toolbar").evaluate("e=>{const pad=parseFloat(getComputedStyle(e).paddingLeft);return pad>=12&&Math.abs(e.querySelector('h1').getBoundingClientRect().left-e.getBoundingClientRect().left-pad)<2}")
             assert mobile.locator("#library .library-toolbar .panel-icon").evaluate_all("els=>els.every(e=>e.getBoundingClientRect().width>=44&&e.getBoundingClientRect().height>=44)")
             toolbar=mobile.locator("#library-results .library-results-toolbar")
             expect(toolbar.locator("#count")).to_be_visible()
@@ -5757,7 +5757,8 @@ try:
                     icon_box=filter_icon.bounding_box()
                     heading_box=mobile.locator(".progress-heading").bounding_box()
                     assert icon_box["width"]>=44 and icon_box["height"]>=44
-                    assert abs(icon_box["x"]+icon_box["width"]-heading_box["x"]-heading_box["width"])<=2
+                    inset=mobile.locator(".progress-heading").evaluate("e=>parseFloat(getComputedStyle(e).paddingRight)")
+                    assert inset>=12 and abs(icon_box["x"]+icon_box["width"]+inset-heading_box["x"]-heading_box["width"])<=2
                     filter_icon.tap()
                     expect(mobile.locator("#progress-chapter")).to_be_visible()
                     expect(mobile.locator("#progress-chapter")).to_have_value("Nursing-Foundations")

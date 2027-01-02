@@ -1491,3 +1491,8 @@ html.studio-react body #home .rail-home .hero-library {font-size:13px;font-weigh
 @media(max-width:600px) {
   .mock-series-premium .exam-series-card-info {margin-inline-start:0}
 }
+/* Keep the compact Library controls within 60px while retaining 44px targets. */
+@media(max-width:600px) {
+  html.studio-react body main #library.library > .library-toolbar {padding-block:6px!important}
+  html.studio-react body main #library.library > .library-toolbar h1 {font-size:18px;line-height:1.2;text-wrap:balance}
+}
