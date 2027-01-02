@@ -1520,3 +1520,19 @@ html.studio-react body #home .rail-home .hero-library {font-size:13px;font-weigh
 @media(max-width:380px){.goal-toast{flex-wrap:wrap;gap:6px}.goal-toast button{width:100%}}
 
 #metrics .metrics-method-card>summary{min-height:44px;align-content:center}
+
+/* Give the chapter trail a full tap area without expanding hidden controls. */
+#reader>.toolbar>a,#reader .breadcrumbs a{
+ display:inline-flex;align-items:center;min-height:44px;
+ padding-inline:6px;border-radius:8px;line-height:1.35;
+}
+#reader>.toolbar>a[hidden],#back-top[hidden]{display:none!important}
+#reader .breadcrumbs li{align-items:center}
+#reader .toolbar a:is(:hover,:focus-visible){background:var(--ds-action-subtle);color:var(--ds-action-ink)}
+html.studio-react #reader>.reader-head{
+ background:var(--paper) linear-gradient(115deg,color-mix(in srgb,var(--ds-action) 7%,var(--paper)),var(--paper) 68%);
+ border-radius:var(--ds-radius-panel,16px);
+}
+@media(min-width:1100px){
+ html.studio-react #reader #chapter-videos .chapter-destination-list{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+}

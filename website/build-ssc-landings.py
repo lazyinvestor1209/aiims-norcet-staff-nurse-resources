@@ -300,6 +300,8 @@ def render_page(prefix, route, title, description, heading, body, shell, private
         ("./exams.html?exam=ssc&progress=1", "My Progress"), ("./exams.html?exam=ssc&metrics=1", "Metrics")))
     html = html.replace('id="exam-navigation" aria-label="Main navigation"></nav>',
                         'id="exam-navigation" aria-label="Main navigation">'+static_nav+'</nav>', 1)
+    if private:
+        body = f'<div data-paper-fallback>{body}</div>'
     guide = (f'<main id="exam-main"><article id="ssc-native-guide" class="policy-article ssc-native-guide">'
              f'<h1>{e(heading)}</h1>{body}'
              '<p>Independent educational study resource, not the Staff Selection Commission or an official examination service. '
