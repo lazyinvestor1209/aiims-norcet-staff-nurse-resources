@@ -5,10 +5,11 @@ from zoneinfo import ZoneInfo
 from urllib import request,error
 from social_pipeline.remote_slot_journal import Journal,Slot,need,sha,digest,encode,STAGES,Held
 from social_pipeline.git_slot_transport import GitRefTransport
+from social_pipeline.catalog_scene_director import verify_catalog_direction
 ROOT=Path(__file__).resolve().parents[1]
 REPO="lazyinvestor1209/test-ai-platform";REPO_ID=1471139370;OWNER_ID=360935507
 UTC=dt.timezone.utc;IST=ZoneInfo("Asia/Kolkata")
-REQUIRED_FILES={"social_pipeline/recurring_source_release.py","social_pipeline/recurring_source_runner.py","social_pipeline/recurring_runtime_bridge.py","social_pipeline/recurring_generation.py","social_pipeline/remote_slot_journal.py","social_pipeline/git_slot_transport.py","social_pipeline/generation_preview.py","social_pipeline/stage_machine.py",".github/workflows/recurring-reel.yml"}
+REQUIRED_FILES={"social_pipeline/recurring_source_release.py","social_pipeline/recurring_source_runner.py","social_pipeline/recurring_runtime_bridge.py","social_pipeline/recurring_generation.py","social_pipeline/catalog_scene_director.py","social_pipeline/scene_director.py","social_pipeline/remote_slot_journal.py","social_pipeline/git_slot_transport.py","social_pipeline/generation_preview.py","social_pipeline/stage_machine.py",".github/workflows/recurring-reel.yml"}
 INTENT_FIELDS={"account","day","hour","repo_id","owner_id","route_id","issue_number","issue_id","head","contract_sha256","schedule_sha256","route_map_sha256","request_id","idempotency_key"}
 BUNDLE_FIELDS={"schema","mode","slot","run_id","request_id","ledger_commit","source_identity","source_id","source_review_sha256","template_sha256","transcript_sha256","scene_plan_sha256","files","actual_voice","publication_authorized"}
 def hash_file(p):
@@ -64,6 +65,7 @@ def bundle(out,i,slot,run,ledger_commit,source):
        "source_review_sha256":files["source.json"]["sha256"],"template_sha256":files["manifest.json"]["sha256"],"transcript_sha256":m["transcript_sha256"],"scene_plan_sha256":m["scene_plan_sha256"],
        "files":files,"actual_voice":False,"publication_authorized":False}
     need(source["source_identity"]==b["source_identity"] and source["source_id"]==b["source_id"],"SOURCE_RECEIPT_DRIFT")
+    verify_catalog_direction(m,source)
     (out/"bundle.json").write_bytes(encode(b));return b
 def verify_bundle(folder,expected_hash,slot,i,run):
     p=folder/"bundle.json";need(p.is_file() and not p.is_symlink() and p.stat().st_size<=100_000 and sha(expected_hash) and hash_file(p)==expected_hash,"BUNDLE_SHA_DRIFT")
@@ -82,6 +84,7 @@ def verify_bundle(folder,expected_hash,slot,i,run):
       and source["manifest"]==manifest and source["source"]["official_facts_verified"] is True and source["source"]["rights_verified"] is True
       and summary.get("stage")=="voice_reserve" and summary.get("publish_authorized") is False and summary.get("contract_sha256")==slot.contract
       and visual["video_sha256"]==files["native-preview.mp4"]["sha256"] and visual["decoded_full"] is True and visual["actual_native_frames"]>0 and visual["actual_audio"] is False,"SOURCE_VISUAL_RECEIPT")
+    verify_catalog_direction(manifest,source["source"])
     return b
 def verify_metadata(m,artifact_id,archive_sha,run,head):
     need(numeric(artifact_id) and numeric(run) and sha(archive_sha) and type(m) is dict and str(m.get("id"))==artifact_id and m.get("expired") is False
