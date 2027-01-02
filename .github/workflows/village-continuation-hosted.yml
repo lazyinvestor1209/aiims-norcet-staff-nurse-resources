@@ -1,0 +1,130 @@
+name: Held village continuation native visual checkpoint
+on:
+  pull_request:
+    paths:
+      - 'social_previews/village_continuation_hosted/**'
+      - '.github/workflows/village-continuation-hosted.yml'
+permissions:
+  contents: read
+concurrency:
+  group: held-village-continuation-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  render:
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.repository_id == 1471139370 &&
+      github.repository_owner_id == 360935507 &&
+      github.event.pull_request.head.repo.id == 1471139370 &&
+      github.event.pull_request.user.id == 360935507 &&
+      github.event.pull_request.head.ref == 'draft/village-continuation-native-hosted-20270102'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 28
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - {index: 0, start: 0, end: 360}
+          - {index: 1, start: 360, end: 720}
+          - {index: 2, start: 720, end: 1080}
+          - {index: 3, start: 1080, end: 1440}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Pinned original native dependency and exact checked-out head
+        working-directory: social_previews/village_continuation_hosted
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "${{ github.event.pull_request.head.sha }}"
+          node --version
+          node --check scene.mjs
+          node --check render.mjs
+          python3 -m py_compile verify.py
+          npm install --ignore-scripts --no-audit --no-fund --save=false --package-lock=false
+          version="$(node -p 'require("./node_modules/three/package.json").version')"
+          echo "Three version: $version"
+          test "$version" = "0.170.0"
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffmpeg -version | sed -n '1p'
+          ffprobe -version | sed -n '1p'
+          CHROME_BIN="$(command -v google-chrome || command -v chromium)"
+          "$CHROME_BIN" --version
+      - name: Render one 15-second checkpoint, at most one local retry
+        working-directory: social_previews/village_continuation_hosted
+        shell: bash
+        env:
+          START_FRAME: ${{ matrix.start }}
+          END_FRAME: ${{ matrix.end }}
+        run: |
+          set -euo pipefail
+          export CHROME_BIN="$(command -v google-chrome || command -v chromium)"
+          test -x "$CHROME_BIN"
+          for attempt in 1 2; do
+            out="$RUNNER_TEMP/village-checkpoint-$START_FRAME-$attempt"
+            if timeout --kill-after=10s 12m node render.mjs "$START_FRAME" "$END_FRAME" "$out" 2>&1 | tee "$RUNNER_TEMP/village-attempt-$attempt.log"; then
+              test -s "$out/receipt.json" && test -s "$out/chunk.mp4"
+              mv "$out" "$RUNNER_TEMP/village-checkpoint"
+              exit 0
+            fi
+            echo "Local visual attempt $attempt failed; no external operation occurred."
+          done
+          exit 1
+      - name: Save exact completed checkpoint for later resume
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: village-continuation-chunk-${{ matrix.index }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/village-checkpoint/
+          retention-days: 3
+          if-no-files-found: error
+          overwrite: false
+          compression-level: 0
+      - name: Preserve failed local render diagnostics only
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: village-continuation-render-log-${{ matrix.index }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/village-attempt-*.log
+          retention-days: 3
+          if-no-files-found: warn
+  assemble:
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: village-continuation-chunk-*-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/chunk-review
+          merge-multiple: false
+      - name: Verify source pins, all 1440 frames and full decode
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          python3 social_previews/village_continuation_hosted/verify.py "$RUNNER_TEMP/chunk-review" "$RUNNER_TEMP/village-final"
+      - name: Save exact assembled visual-only video and review receipt
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: village-continuation-60s-VISUAL-ONLY-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/village-final/village-continuation-60s-VISUAL-ONLY.mp4
+            ${{ runner.temp }}/village-final/contact.jpg
+            ${{ runner.temp }}/village-final/visual-receipt.json
+          retention-days: 3
+          if-no-files-found: error
+          overwrite: false
+          compression-level: 0
