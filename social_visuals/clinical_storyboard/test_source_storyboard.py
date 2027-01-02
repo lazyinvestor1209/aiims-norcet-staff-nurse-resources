@@ -1,0 +1,39 @@
+"""Offline license/provenance and storyboard policy checks; no Blender/network."""
+import hashlib,json,tempfile,unittest,zipfile
+from pathlib import Path
+from unittest.mock import patch
+from . import prepare_assets as p
+ROOT=Path(__file__).resolve().parent
+class Tests(unittest.TestCase):
+ def test_source_story(self):
+  m=json.loads((ROOT/"storyboard.json").read_text())
+  self.assertIs(m["publication_allowed"],False);self.assertIs(m["do_not_republish_existing"],True)
+  self.assertEqual(m["voice"]["name"],"Kore");self.assertEqual(len(m["sections"]),5)
+  self.assertEqual(" ".join(s["script"] for s in m["sections"]),m["transcript"])
+  self.assertTrue(100<=len(m["transcript"].split())<=140)
+  self.assertEqual(len(m["source_urls"]),2)
+  self.assertIn("nurse",m["sections"][0]["visual"].lower());self.assertIn("patient",m["sections"][0]["visual"].lower())
+  self.assertIn("सेव",m["sections"][-1]["script"])
+  for s in m["sections"]:self.assertTrue(s["cue"].get("marker") and s["cue"].get("purpose"))
+ def test_pinned_asset_pack_fixture_no_download(self):
+  with tempfile.TemporaryDirectory() as td:
+   d=Path(td);z=d/"fixture.zip";a=d/"assets"
+   with zipfile.ZipFile(z,"w") as f:
+    f.writestr("packs/makehuman_system_assets.json",json.dumps({"fixture":{"license":"CC0","author":"makehuman_system"}}))
+    f.writestr("clothes/fixture/fixture.obj","fixture bytes only")
+   with patch.object(p,"PACK_BYTES",z.stat().st_size),patch.object(p,"PACK_SHA",p.sha_file(z)),patch.object(p,"ASSET_IDS",("fixture",)),patch.object(p,"FOLDERS",("clothes/fixture/",)):
+    receipt=p.pack_receipt(z,a,extract=True)
+    self.assertEqual(receipt,p.pack_receipt(z,a));self.assertIs(receipt["publication_allowed"],False)
+    (a/"clothes/fixture/fixture.obj").write_text("changed")
+    with self.assertRaisesRegex(RuntimeError,"BYTES_MISMATCH"):p.pack_receipt(z,a)
+ def test_artifact_provenance_not_self_declared(self):
+  with tempfile.TemporaryDirectory() as td:
+   z=Path(td)/"fixture.zip";z.write_bytes(b"unverified")
+   with self.assertRaisesRegex(RuntimeError,"PACK_PIN"):p.verify_pack(z)
+ def test_scene_code_compiles_and_no_provider(self):
+  for name in ("room.py","prepare_assets.py","render_local.py"):compile((ROOT/name).read_text(),name,"exec")
+  r=(ROOT/"room.py").read_text()
+  self.assertIn('HumanService.add_builtin_rig(body,"game_engine")',r)
+  self.assertIn("pose_patient",r);self.assertIn("scene_pose",r)
+  self.assertNotIn("generate_many",r)
+if __name__=="__main__":unittest.main()
