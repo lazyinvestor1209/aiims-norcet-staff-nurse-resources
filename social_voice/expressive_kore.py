@@ -30,7 +30,12 @@ MODES = {
     "quiz_question": "Playful curious challenge, slightly faster hook then clear evenly spaced options; do not hint at the answer.",
     "quiz_answer": "A brief thoughtful beat, lively confident reveal followed by patient explanation and friendly encouragement.",
 }
-_STAGE = re.compile(r"\[\s*(?:pause|laugh|music|sfx|whisper|excited|speaker)\b[^\]]*\]|\(\s*(?:pause|laugh|music|sfx|whisper|excited)\b[^)]*\)", re.I)
+# Match explicit stage directions only, not clinical parentheticals/options.
+_CUE = (r"(?:(?:(?:short|long|dramatic|brief)\s+)?pause(?:\s+\d+(?:\.\d+)?\s*(?:s|sec|seconds))?"
+        r"|sigh(?:s|ing)?|laugh(?:s|ing)?|chuckle(?:s|ing)?|gasp(?:s|ing)?|breath|heavy breath"
+        r"|cough(?:s|ing)?|whisper(?:s|ing)?|excited|music|sfx|(?:speaking\s+)?(?:slowly|rapidly)|speaker)")
+_STAGE = re.compile(r"(?:\[\s*"+_CUE+r"\s*\]|\(\s*"+_CUE+r"\s*\))", re.I)
+_SPEAKER_PREFIX = re.compile(r"^\s*(?:narrator|speaker(?:\s+\d+)?|voice[ -]?over)\s*:", re.I | re.M)
 
 class ExpressivePlanError(ValueError):
     pass
@@ -71,7 +76,7 @@ def build_review_payload(transcript, *, expected_transcript_sha256, language, mo
     require(type(transcript) is str and 4 <= len(transcript.split()) <= 300
             and 0 < len(transcript) <= 2500 and transcript == transcript.strip()
             and "<" not in transcript and ">" not in transcript
-            and not _STAGE.search(transcript)
+            and not _STAGE.search(transcript) and not _SPEAKER_PREFIX.search(transcript)
             and not any(ord(c) < 32 and c not in "\n\t" for c in transcript),
             "EXPRESSIVE_TRANSCRIPT_INVALID")
     require(isinstance(expected_transcript_sha256, str)
