@@ -463,22 +463,22 @@
     "section": "quant",
     "chapterId": "quant-compound-interest",
     "topicId": "compound-interest",
-    "objective": "Track compound-interest balance with intermediate withdrawal and changed rate",
-    "difficulty": "medium",
-    "text": "An account starts with ₹8,000. At the end of the first year 5% interest is credited, then ₹2,200 is withdrawn. In the second year the remaining balance earns 10% interest. What is the balance at the end of year two?",
+    "objective": "Solve equal annual loan instalments with interest applied before each payment",
+    "difficulty": "difficult",
+    "text": "A loan of ₹4,100 carries 5% annual compound interest. It is fully repaid in two equal instalments, each paid immediately after the annual interest is added. What is each instalment?",
     "options": [
-      "₹7,040",
-      "₹6,820",
-      "₹7,020",
-      "₹6,200"
+      "₹2,050",
+      "₹2,205",
+      "₹2,152.50",
+      "₹2,260.13"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. 7040 would give interest on more than the actual remaining balance.\n\nB. Correct. 8000×1.05−2200=6200; then 6200×1.10=₹6820.\n\nC. Incorrect. 7020 is not 110% of ₹6200.\n\nD. Incorrect. 6200 is the balance before second-year interest.",
+    "rationale": "A. Incorrect. 2050 is half the interest-free principal.\n\nB. Correct. Let instalment be x. After year 1 the balance is 4305−x. At year 2, 1.05(4305−x)=x, so 4520.25=2.05x and x=2205.\n\nC. Incorrect. 2152.50 is half the first-year balance and leaves unpaid second-year interest.\n\nD. Incorrect. 2260.13 is approximately half the unamortised two-year balance, ignoring the first instalment's timing.",
     "optionRationales": [
-      "7040 would give interest on more than the actual remaining balance.",
-      "8000×1.05−2200=6200; then 6200×1.10=₹6820.",
-      "7020 is not 110% of ₹6200.",
-      "6200 is the balance before second-year interest."
+      "2050 is half the interest-free principal.",
+      "Let instalment be x. After year 1 the balance is 4305−x. At year 2, 1.05(4305−x)=x, so 4520.25=2.05x and x=2205.",
+      "2152.50 is half the first-year balance and leaves unpaid second-year interest.",
+      "2260.13 is approximately half the unamortised two-year balance, ignoring the first instalment's timing."
     ],
     "reviewed": false,
     "source": {
@@ -492,20 +492,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "एक खाते में शुरू में ₹8,000 हैं। पहले वर्ष के अंत में 5% ब्याज जुड़ता है, फिर ₹2,200 निकाल लिए जाते हैं। दूसरे वर्ष शेष राशि पर 10% ब्याज मिलता है। दूसरे वर्ष के अंत में राशि कितनी होगी?",
+        "text": "₹4,100 का ऋण 5% वार्षिक चक्रवृद्धि ब्याज पर है। हर वर्ष का ब्याज जुड़ते ही भुगतान की जाने वाली दो बराबर किस्तों में ऋण पूरा चुकाया जाता है। प्रत्येक किस्त कितनी है?",
         "options": [
-          "₹7,040",
-          "₹6,820",
-          "₹7,020",
-          "₹6,200"
+          "₹2,050",
+          "₹2,205",
+          "₹2,152.50",
+          "₹2,260.13"
         ],
         "optionRationales": [
-          "7040 में वास्तविक शेष से अधिक राशि पर ब्याज मिलता है।",
-          "8000×1.05−2200=6200; फिर 6200×1.10=₹6820।",
-          "7020, ₹6200 का 110% नहीं है।",
-          "6200 दूसरे वर्ष के ब्याज से पहले की राशि है।"
+          "2050 बिना ब्याज मूलधन का आधा है।",
+          "किस्त x मानें। पहले वर्ष बाद शेष 4305−x है। दूसरे वर्ष 1.05(4305−x)=x, अतः 4520.25=2.05x और x=2205।",
+          "2152.50 पहले वर्ष की राशि का आधा है और दूसरे वर्ष का ब्याज शेष छोड़ देता है।",
+          "2260.13 लगभग बिना पहले भुगतान के दो वर्षीय शेष का आधा है; इसमें पहली किस्त का समय नहीं गिना गया है।"
         ],
-        "rationale": "A. गलत। 7040 में वास्तविक शेष से अधिक राशि पर ब्याज मिलता है।\n\nB. सही। 8000×1.05−2200=6200; फिर 6200×1.10=₹6820।\n\nC. गलत। 7020, ₹6200 का 110% नहीं है।\n\nD. गलत। 6200 दूसरे वर्ष के ब्याज से पहले की राशि है।"
+        "rationale": "A. गलत। 2050 बिना ब्याज मूलधन का आधा है।\n\nB. सही। किस्त x मानें। पहले वर्ष बाद शेष 4305−x है। दूसरे वर्ष 1.05(4305−x)=x, अतः 4520.25=2.05x और x=2205।\n\nC. गलत। 2152.50 पहले वर्ष की राशि का आधा है और दूसरे वर्ष का ब्याज शेष छोड़ देता है।\n\nD. गलत। 2260.13 लगभग बिना पहले भुगतान के दो वर्षीय शेष का आधा है; इसमें पहली किस्त का समय नहीं गिना गया है।"
       }
     }
   },

@@ -514,22 +514,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-classification",
     "topicId": "classification",
-    "objective": "Distinguish one word from a set by the exact number of vowel occurrences",
+    "objective": "Classify English word by simultaneous adjacent-letter constraints",
     "difficulty": "easy",
-    "text": "Which word contains exactly two vowel letters (A, E, I, O, U), counting repeated letters separately?",
+    "text": "Which English word has a pair of consecutive identical consonants but does not have two consecutive vowels (A, E, I, O, U)?",
     "options": [
-      "ORANGE",
-      "LEMON",
-      "BANANA",
-      "POTATO"
+      "COOL",
+      "LETTER",
+      "TRAIN",
+      "RIVER"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. ORANGE has three vowels, O, A and E.\n\nB. Correct. LEMON has two vowels, E and O.\n\nC. Incorrect. BANANA has three occurrences of A.\n\nD. Incorrect. POTATO has three vowels, O, A and O.",
+    "rationale": "A. Incorrect. COOL has adjacent vowels OO and no doubled consonant.\n\nB. Correct. LETTER has TT together and no adjacent vowels.\n\nC. Incorrect. TRAIN has adjacent vowels AI and no doubled consonant.\n\nD. Incorrect. RIVER has no pair of adjacent identical consonants.",
     "optionRationales": [
-      "ORANGE has three vowels, O, A and E.",
-      "LEMON has two vowels, E and O.",
-      "BANANA has three occurrences of A.",
-      "POTATO has three vowels, O, A and O."
+      "COOL has adjacent vowels OO and no doubled consonant.",
+      "LETTER has TT together and no adjacent vowels.",
+      "TRAIN has adjacent vowels AI and no doubled consonant.",
+      "RIVER has no pair of adjacent identical consonants."
     ],
     "reviewed": false,
     "source": {
@@ -543,20 +543,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "किस शब्द में ठीक दो स्वर अक्षर (A, E, I, O, U) हैं? दोहराए अक्षरों को अलग-अलग गिनें।",
+        "text": "किस अंग्रेजी शब्द में लगातार दो समान व्यंजन हैं, लेकिन लगातार दो स्वर (A, E, I, O, U) नहीं हैं?",
         "options": [
-          "ORANGE",
-          "LEMON",
-          "BANANA",
-          "POTATO"
+          "COOL",
+          "LETTER",
+          "TRAIN",
+          "RIVER"
         ],
         "optionRationales": [
-          "ORANGE में O, A और E तीन स्वर हैं।",
-          "LEMON में E और O दो स्वर हैं।",
-          "BANANA में A तीन बार है।",
-          "POTATO में O, A, O तीन स्वर हैं।"
+          "COOL में OO आसन्न स्वर हैं और दोहरा व्यंजन नहीं है।",
+          "LETTER में TT साथ हैं और कोई आसन्न स्वर नहीं है।",
+          "TRAIN में AI आसन्न स्वर हैं और दोहरा व्यंजन नहीं है।",
+          "RIVER में लगातार समान व्यंजन का युग्म नहीं है।"
         ],
-        "rationale": "A. गलत। ORANGE में O, A और E तीन स्वर हैं।\n\nB. सही। LEMON में E और O दो स्वर हैं।\n\nC. गलत। BANANA में A तीन बार है।\n\nD. गलत। POTATO में O, A, O तीन स्वर हैं।"
+        "rationale": "A. गलत। COOL में OO आसन्न स्वर हैं और दोहरा व्यंजन नहीं है।\n\nB. सही। LETTER में TT साथ हैं और कोई आसन्न स्वर नहीं है।\n\nC. गलत। TRAIN में AI आसन्न स्वर हैं और दोहरा व्यंजन नहीं है।\n\nD. गलत। RIVER में लगातार समान व्यंजन का युग्म नहीं है।"
       }
     }
   },
