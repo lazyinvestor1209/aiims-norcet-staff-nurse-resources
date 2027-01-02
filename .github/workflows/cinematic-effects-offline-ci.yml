@@ -10,6 +10,11 @@ on:
       - 'social_motion/test_cinematic_shots.py'
       - 'social_motion/cinematic_shots_smoke.py'
       - 'social_motion/CINEMATIC_CAMERA_GUIDE.md'
+      - 'social_motion/cinematic_materials.py'
+      - 'social_motion/test_cinematic_materials.py'
+      - 'social_motion/cinematic_materials_smoke.py'
+      - 'social_motion/cinematic_materials_ab_smoke.py'
+      - 'social_motion/CINEMATIC_MATERIALS_GUIDE.md'
       - '.github/workflows/cinematic-effects-offline-ci.yml'
 permissions:
   contents: read
@@ -25,6 +30,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s social_motion -p 'test_cinematic_effects.py' -v
           python3 -B -m unittest discover -s social_motion -p 'test_cinematic_shots.py' -v
+          python3 -B -m unittest discover -s social_motion -p 'test_cinematic_materials.py' -v
           python3 -B social_motion/cinematic_shots.py
           python3 -B social_motion/cinematic_effects.py village_horror
           python3 -B social_motion/cinematic_effects.py clinical_exam
