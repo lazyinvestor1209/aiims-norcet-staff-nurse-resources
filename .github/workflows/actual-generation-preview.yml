@@ -66,6 +66,18 @@ jobs:
           HF_HUB_DISABLE_TELEMETRY: '1'
         run: |
           "$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_generation_preview ${{ github.event.issue.number == 800 && 'nursing' || 'exams' }} "$RUNNER_TEMP/source-model-review" "$RUNNER_TEMP/asr-model" prepare
+      - name: Nursing full normalized key commitment, no provider
+        if: github.event.issue.number == 800
+        env:
+          ACCOUNT_GEMINI_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIPELINE_READ_TOKEN: ${{ github.token }}
+        run: '"$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_generation_preview nursing "$RUNNER_TEMP/source-model-review" "$RUNNER_TEMP/asr-model" bind-key'
+      - name: Exams full normalized key commitment, no provider
+        if: github.event.issue.number == 886
+        env:
+          ACCOUNT_GEMINI_KEY: ${{ secrets.EXAMS_GEMINI_API_KEY }}
+          PIPELINE_READ_TOKEN: ${{ github.token }}
+        run: '"$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.actual_generation_preview exams "$RUNNER_TEMP/source-model-review" "$RUNNER_TEMP/asr-model" bind-key'
       - name: Retain only small exact prep receipt; no model weights or paid artifact storage
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:

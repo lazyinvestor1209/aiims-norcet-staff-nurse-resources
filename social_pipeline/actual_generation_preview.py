@@ -43,14 +43,28 @@ def verify_review(admission,source,source_dir):
        and source["source_identity"]==admission["source_identity"]
        and source["transcript_sha256"]==admission["transcript_sha256"]
        and source["manifest_sha256"]==admission["manifest_sha256"],"EXACT_SOURCE_VISUAL_REVIEW_REQUIRED")
-def validate_key(proof,api_key,admission,m,now):
-    # Strong complete key fingerprint before any provider path.
-    g.req(isinstance(api_key,str) and hmac.compare_digest(g.sha_bytes(api_key.encode()),admission["key_sha256"]),"ACCOUNT_FULL_KEY_HASH_MISMATCH")
-    g.validate_voice_proof(proof,proof.account,api_key,m,now)
+def normalize_key(value):
+    # Match the VoiceClient's exact trim/nonempty contract. Reject only
+    # control bytes unsafe in HTTP headers; no legacy prefix/length rules.
+    g.req(isinstance(value,str),"VOICE_KEY_UNAVAILABLE")
+    key=value.strip()
+    g.req(bool(key) and not any(ord(x)<32 or ord(x)==127 for x in key),"VOICE_KEY_UNAVAILABLE")
+    return key
+def bind_key(account,raw,admission,env,event):
+    key=normalize_key(raw)
+    digest=g.sha_bytes(key.encode())
+    g.req(hmac.compare_digest(g.sha_bytes(key[-4:].encode()),admission["mapping_hint_sha256"]),"CONFIRMED_FREE_PROJECT_HINT_MISMATCH")
+    return key,digest,gate.key_commitment(account,admission,digest,env,event)
+def validate_key(proof,api_key,admission,m,now,prep,env,event):
+    key,digest,commitment=bind_key(proof.account,api_key,admission,env,event)
+    g.req(hmac.compare_digest(digest,proof.key_sha256) and hmac.compare_digest(commitment,prep["key_binding_sha256"]),"ACCOUNT_FULL_KEY_BINDING_MISMATCH")
+    g.validate_voice_proof(proof,proof.account,key,m,now)
+    return key
 
 def run(account,out,model_dir,token,api_key,env,event,prep):
     now=dt.datetime.now(g.UTC);admission=auth(account,env,event,now)
-    g.req(isinstance(api_key,str) and api_key and api_key.strip()==api_key,"VOICE_KEY_REQUIRED")
+    api_key,full_key_sha,commitment=bind_key(account,api_key,admission,env,event)
+    g.req(hmac.compare_digest(commitment,prep.get("key_binding_sha256","")),"PREPARED_FULL_KEY_BINDING_CHANGED")
     # Current actual official source, fresh local frames; no provider before all proofs.
     source_dir=out/"source";source_dir.mkdir()
     m,frame,source=g.source_preview(account,now,source_dir,token,correction_review_passed=True)
@@ -59,9 +73,10 @@ def run(account,out,model_dir,token,api_key,env,event,prep):
     key=slot(account,now.astimezone(g.IST).date(),9,20,test=True)
     contract=state.summary(key)["contract_sha256"]
     g.req(admission["contract_sha256"]==contract,"CURRENT_LEDGER_CONTRACT_REVIEW_REQUIRED")
-    proof=g.VoiceProof(**{x.name:(dt.datetime.fromisoformat(admission[x.name]) if x.name=="checked_at" else admission[x.name]) for x in fields(g.VoiceProof)})
+    proof_fields={x.name:(dt.datetime.fromisoformat(admission[x.name]) if x.name=="checked_at" else admission[x.name]) for x in fields(g.VoiceProof) if x.name!="key_sha256"}
+    proof=g.VoiceProof(key_sha256=full_key_sha,**proof_fields)
     g.req(proof.durable_slot==key,"VOICE_SLOT_PROOF_MISMATCH")
-    validate_key(proof,api_key,admission,m,dt.datetime.now(g.UTC))
+    validate_key(proof,api_key,admission,m,dt.datetime.now(g.UTC),prep,env,event)
     from social_pipeline import actual_asr
     actual_asr.preflight_model(model_dir,proof.model_lock_sha256)
     def claim(**kw):
@@ -124,8 +139,16 @@ def prepare(account,out,model_dir,token,env,event):
       "source_route_sha256":admission["source_route_sha256"],"visual_preflight_sha256":admission["visual_preflight_sha256"],
       "fresh_visual_preflight_sha256":g.sha_file(source_dir/"visual-preflight.json"),
       "contract_sha256":summary["contract_sha256"],"model_lock_sha256":result["model_lock_sha256"],"ledger_commit":source["ledger_commit"]}
-    gate.validate_prep(account,admission,prep,env,event,dt.datetime.now(g.UTC))
+    gate.validate_prep(account,admission,prep,env,event,dt.datetime.now(g.UTC),require_binding=False)
     g.write_json(out/"prepare-receipt.json",prep)
+def bind_prepared(account,out,token,raw,env,event):
+    now=dt.datetime.now(g.UTC);admission=auth(account,env,event,now);verify_live_owner(token,event)
+    path=out/"prepare-receipt.json";prep=json.loads(path.read_text())
+    gate.validate_prep(account,admission,prep,env,event,now,require_binding=False)
+    g.req(gate.ledger_tip(account,token)==prep["ledger_commit"],"ACCOUNT_LEDGER_DRIFT")
+    _,_,commitment=bind_key(account,raw,admission,env,event)
+    prep["key_binding_sha256"]=commitment;prep["key_mapping_verified"]=True
+    gate.validate_prep(account,admission,prep,env,event,now);g.write_json(path,prep)
 def main():
     account=sys.argv[1];out=Path(sys.argv[2]);model=Path(sys.argv[3]);mode=sys.argv[4] if len(sys.argv)>4 else "actual"
     try:
@@ -133,6 +156,7 @@ def main():
         # Gate before filesystem/material setup or any source/provider.
         auth(account,env,event,dt.datetime.now(g.UTC))
         if mode=="prepare":prepare(account,out,model,env.get("PIPELINE_READ_TOKEN",""),env,event);return
+        if mode=="bind-key":bind_prepared(account,out,env.get("PIPELINE_READ_TOKEN",""),env.get("ACCOUNT_GEMINI_KEY",""),env,event);return
         g.req(mode=="actual","ACTUAL_PREVIEW_MODE_INVALID")
         out.mkdir(exist_ok=False)
         run(account,out,model,env.get("PIPELINE_READ_TOKEN",""),env.get("ACCOUNT_GEMINI_KEY",""),env,event,json.loads(Path(sys.argv[5]).read_text()))

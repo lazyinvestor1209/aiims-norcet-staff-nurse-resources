@@ -209,7 +209,7 @@ def validate_voice_proof(proof,account,key,m,now):
           (proof.project_sha256,proof.key_sha256,proof.owner_review_sha256,proof.contract_sha256,
            proof.transcript_sha256,proof.model_lock_sha256))
         and proof.transcript_sha256==sha_bytes(m["transcript"].encode()) and proof.durable_slot.startswith(account+":")
-        and isinstance(key,str) and len(key)>=20 and key.strip()==key and hmac.compare_digest(sha_bytes(key.encode()),proof.key_sha256),
+        and isinstance(key,str) and bool(key) and key.strip()==key and not any(ord(c)<32 or ord(c)==127 for c in key) and hmac.compare_digest(sha_bytes(key.encode()),proof.key_sha256),
         "VOICE_PROJECT_OR_QUOTA_PROOF_REQUIRED")
     reset=dt.datetime.combine(now.astimezone(pt).date()+dt.timedelta(days=1),dt.time(),pt).astimezone(UTC)
     req(reset-now>dt.timedelta(minutes=3),"VOICE_PROVIDER_RESET_BOUNDARY")

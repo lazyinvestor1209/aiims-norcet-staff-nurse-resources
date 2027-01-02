@@ -23,17 +23,20 @@ class Tests(unittest.TestCase):
     with patch.object(r.gate,"authorize",return_value=admission),patch.object(r.gate,"validate_prep"),patch.object(r.gate,"live_owner"),patch.object(r.gate,"ledger_tip",return_value="a"*40),patch.object(r.gate,"_git",return_value="existing") as git:
         with self.assertRaisesRegex(r.gate.Hold,"VOICE_RESERVED_NO_RETRY"):r.gate.reserve("exams",self.env,self.event,{"ledger_commit":"a"*40},"synthetic",self.now)
         self.assertEqual(git.call_count,1)
- def test_full_key_collision_holds_before_provider(self):
-    with patch.object(r.g,"validate_voice_proof") as fallback:
-        with self.assertRaisesRegex(r.g.Held,"ACCOUNT_FULL_KEY_HASH_MISMATCH"):
-            r.validate_key(None,"other-with-same-tail",{"key_sha256":r.g.sha_bytes(b"original-with-same-tail")},{},self.now)
-        fallback.assert_not_called()
-    m={"transcript":"synthetic"};now=self.now
-    key="synthetic-long-original-tail";other="synthetic-long-different-tail"
-    proof=r.g.VoiceProof("exams","a"*64,r.g.sha_bytes(key.encode()),True,1,now.astimezone(r.g.ZoneInfo("America/Los_Angeles")).date().isoformat(),now,"b"*64,"c"*64,r.g.sha_bytes(b"synthetic"),"exams:2027-01-02:0920:test","d"*64)
-    self.assertTrue(r.g.validate_voice_proof(proof,"exams",key,m,now))
-    with self.assertRaisesRegex(r.g.Held,"VOICE_PROJECT_OR_QUOTA_PROOF_REQUIRED"):
-        r.g.validate_voice_proof(proof,"exams",other,m,now)
+ def test_normalized_full_key_commitment_and_same_suffix_collision(self):
+    original="opaque.value!with-tail";different="other.value!with-tail"
+    admission={"project_sha256":"a"*64,"mapping_hint_sha256":r.g.sha_bytes(b"tail")}
+    k,d,c=r.bind_key("exams","  "+original+"\n",admission,self.env,self.event)
+    self.assertEqual(k,original);self.assertEqual(d,r.g.sha_bytes(original.encode()))
+    _,other,other_commit=r.bind_key("exams",different,admission,self.env,self.event)
+    self.assertNotEqual(d,other);self.assertNotEqual(c,other_commit)
+    now=self.now;m={"transcript":"synthetic"}
+    proof=r.g.VoiceProof("exams","a"*64,d,True,1,now.astimezone(r.g.ZoneInfo("America/Los_Angeles")).date().isoformat(),now,"b"*64,"c"*64,r.g.sha_bytes(b"synthetic"),"exams:2027-01-02:0920:test","d"*64)
+    self.assertEqual(r.validate_key(proof,original,admission,m,now,{"key_binding_sha256":c},self.env,self.event),original)
+    with self.assertRaisesRegex(r.g.Held,"ACCOUNT_FULL_KEY_BINDING_MISMATCH"):
+        r.validate_key(proof,different,admission,m,now,{"key_binding_sha256":c},self.env,self.event)
+    with self.assertRaisesRegex(r.g.Held,"CONFIRMED_FREE_PROJECT_HINT_MISMATCH"):r.bind_key("exams","different-ending",admission,self.env,self.event)
+    with self.assertRaisesRegex(r.g.Held,"VOICE_KEY_UNAVAILABLE"):r.normalize_key("a\nb")
  def test_semantics_ignore_only_incidental_source_bytes(self):
     s={"source":{"facts":["same truth"],"raw_html_sha256":"a","observed_at":"now","normalized_rows_sha256":"b","current_source_evidence":{"u":{"page_sha256":"old","reviewed_anchor_sha256":"same"}}},"source_attempts":[{"result":"source_unavailable","reason":"timeout"}]}
     import copy

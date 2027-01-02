@@ -17,10 +17,12 @@ def sha_file(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
 def expected_files(account):
     candidates=("nursing_crpf_20270102","nursing_glove_hygiene_evergreen") if account=="nursing" else ("exams_ibps_20270102","exams_rain_shadow_20270102")
-    return {"social_pipeline/actual_generation_gate.py","social_pipeline/actual_generation_preview.py",
+    files={"social_pipeline/actual_generation_gate.py","social_pipeline/actual_generation_preview.py",
        "social_pipeline/generation_preview.py","social_pipeline/stage_machine.py","social_pipeline/actual_asr.py",
        "social_voice/narration.py","social_voice/creator_style.py","social_voice/motion_admissions.py","social_visuals/concept_3d.py","social_motion/effects.py","social_motion/cinematic_mix.py",".github/workflows/actual-generation-preview.yml",
        } | {"social_previews/"+candidate+"/"+name for candidate in candidates for name in ("candidate.py","renderer.py","manifest.json")}
+    if account=="nursing":files.add("social_previews/nursing_glove_hygiene_evergreen/network.py")
+    return files
 def authorize(account,env,event,now):
     ist=ZoneInfo("Asia/Kolkata");due=datetime(2027,1,2,9,20,tzinfo=ist)
     require(now.tzinfo is not None and due<=now.astimezone(ist) and now.astimezone(ist).date()==due.date(),"SOURCE_PREVIEW_NOT_DUE_OR_EXPIRED")
@@ -44,7 +46,7 @@ def authorize(account,env,event,now):
     require(created.tzinfo is not None and timedelta(0)<=now-created<=timedelta(minutes=45),"REAL_PREVIEW_OWNER_COMMAND_STALE")
     require(set(ADMISSIONS)=={"nursing","exams"},"CURRENT_FREE_PROJECT_PROOFS_REQUIRED")
     a,b=ADMISSIONS["nursing"],ADMISSIONS["exams"]
-    require(a["project_sha256"]!=b["project_sha256"] and a["key_sha256"]!=b["key_sha256"],"DISTINCT_PROJECTS_REQUIRED")
+    require(a["project_sha256"]!=b["project_sha256"] and a["mapping_hint_sha256"]!=b["mapping_hint_sha256"],"DISTINCT_PROJECTS_REQUIRED")
     selected=ADMISSIONS[account]
     pins=selected.get("executable_sha256")
     require(type(pins) is dict and set(pins)==expected_files(account)
@@ -84,11 +86,14 @@ def ledger_tip(account,token):
     return sha
 def reservation_ref(account):
     return f"refs/heads/preview-voice-reservations/2027-01-02-0920/{account}"
-def validate_prep(account,admission,prep,env,event,now):
+def key_commitment(account,admission,full_key_sha256,env,event):
+    require(re.fullmatch("[a-f0-9]{64}",full_key_sha256 or "") is not None,"FULL_KEY_DIGEST_INVALID")
+    return digest_obj(["runtime-key-binding-v1",account,admission["project_sha256"],env["GITHUB_RUN_ID"],event["comment"]["id"],full_key_sha256])
+def validate_prep(account,admission,prep,env,event,now,*,require_binding=True):
     pt=ZoneInfo("America/Los_Angeles")
     checked=datetime.fromisoformat(admission["checked_at"])
     reset=datetime.combine(now.astimezone(pt).date()+timedelta(days=1),time(),pt).astimezone(timezone.utc)
-    require(admission.get("free_tier") is True and ((type(admission.get("remaining")) is int and 1<=admission["remaining"]<=10) or (admission.get("remaining")=="unknown" and admission.get("owner_one_attempt_unknown_quota") is True))
+    require(all(re.fullmatch("[a-f0-9]{64}",admission.get(x,"") or "") for x in ("project_sha256","mapping_hint_sha256","owner_review_sha256","contract_sha256","model_lock_sha256")) and admission.get("free_tier") is True and ((type(admission.get("remaining")) is int and 1<=admission["remaining"]<=10) or (admission.get("remaining")=="unknown" and admission.get("owner_one_attempt_unknown_quota") is True))
       and timedelta(0)<=now-checked<=timedelta(hours=6) and admission.get("provider_day")==now.astimezone(pt).date().isoformat()
       and reset-now>timedelta(minutes=3) and admission.get("durable_slot")==f"{account}:2027-01-02:0920:test",
       "CURRENT_FREE_PROJECT_PROOF_REQUIRED")
@@ -99,25 +104,32 @@ def validate_prep(account,admission,prep,env,event,now):
        and prep.get("visual_preflight_sha256")==admission["visual_preflight_sha256"]
        and prep.get("contract_sha256")==admission["contract_sha256"]
        and prep.get("model_lock_sha256")==admission["model_lock_sha256"]
+       and re.fullmatch("[a-f0-9]{64}",prep.get("fresh_visual_preflight_sha256","")) is not None
        and re.fullmatch("[a-f0-9]{40}",prep.get("ledger_commit","")) is not None,"PREPARATION_RECEIPT_MISMATCH")
+    if require_binding:require(prep.get("key_mapping_verified") is True and re.fullmatch("[a-f0-9]{64}",prep.get("key_binding_sha256","")) is not None,"RUNTIME_FULL_KEY_BINDING_REQUIRED")
+def git_auth_env(token):
+    require(isinstance(token,str) and token and token.strip()==token,"RESERVATION_WRITE_TOKEN_REQUIRED")
+    child=dict(os.environ);child["GIT_CONFIG_COUNT"]="1";child["GIT_CONFIG_KEY_0"]="http.https://github.com/.extraheader"
+    child["GIT_CONFIG_VALUE_0"]="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+token).encode()).decode()
+    return child
 def reserve(account,env,event,prep,token,now):
     admission=authorize(account,env,event,now);validate_prep(account,admission,prep,env,event,now);live_owner(token,event)
     require(ledger_tip(account,token)==prep["ledger_commit"],"ACCOUNT_LEDGER_DRIFT")
-    ref=reservation_ref(account);require(not _git(["ls-remote","--heads","origin",ref]),"VOICE_RESERVED_NO_RETRY")
+    ref=reservation_ref(account);child=git_auth_env(token)
+    require(not _git(["ls-remote","--heads","origin",ref],env=child),"VOICE_RESERVED_NO_RETRY")
     receipt={"schema":1,"status":"reserved-do-not-replay","preview_only":True,"account":account,
        "slot":admission["durable_slot"],"provider_day":admission["provider_day"],"project_sha256":admission["project_sha256"],
        "transcript_sha256":admission["transcript_sha256"],"contract_sha256":admission["contract_sha256"],
        "model_lock_sha256":admission["model_lock_sha256"],"owner_review_sha256":admission["owner_review_sha256"],
        "source_ledger_commit":prep["ledger_commit"],"owner_comment_id":event["comment"]["id"],"run_id":env["GITHUB_RUN_ID"],
-       "admission_sha256":digest_obj(admission),"prep_sha256":digest_obj(prep),"calls":1}
+       "admission_sha256":digest_obj(admission),"prep_sha256":digest_obj(prep),"key_binding_sha256":prep["key_binding_sha256"],
+       "fresh_visual_preflight_sha256":prep["fresh_visual_preflight_sha256"],"calls":1}
     raw=(json.dumps(receipt,sort_keys=True,separators=(",",":"),ensure_ascii=False)+"\n").encode()
     blob=_git(["hash-object","-w","--stdin"],raw);tree=_git(["mktree"],f"100644 blob {blob}\treceipt.json\n".encode())
     commit=_git(["-c","user.name=JustMockAI review","-c","user.email=actions@users.noreply.github.com","commit-tree",tree,"-m","Reserve one non-replay review call"],b"")
-    child=dict(os.environ);child["GIT_CONFIG_COUNT"]="1";child["GIT_CONFIG_KEY_0"]="http.https://github.com/.extraheader"
-    child["GIT_CONFIG_VALUE_0"]="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+token).encode()).decode()
     try:_git(["push","--force-with-lease="+ref+":","origin",commit+":"+ref],env=child)
     except Exception:raise Hold("VOICE_RESERVATION_UNCERTAIN") from None
-    require(_git(["ls-remote","--heads","origin",ref]).split()[:1]==[commit],"VOICE_RESERVATION_UNCERTAIN")
+    require(_git(["ls-remote","--heads","origin",ref],env=child).split()[:1]==[commit],"VOICE_RESERVATION_UNCERTAIN")
 def confirmed_reservation(account,admission,prep,env,event,token,now):
     validate_prep(account,admission,prep,env,event,now);live_owner(token,event)
     require(ledger_tip(account,token)==prep["ledger_commit"],"ACCOUNT_LEDGER_DRIFT")
@@ -129,7 +141,8 @@ def confirmed_reservation(account,admission,prep,env,event,token,now):
        and receipt.get("owner_comment_id")==event["comment"]["id"] and receipt.get("slot")==admission["durable_slot"]
        and receipt.get("provider_day")==admission["provider_day"] and receipt.get("project_sha256")==admission["project_sha256"]
        and receipt.get("source_ledger_commit")==prep["ledger_commit"] and receipt.get("admission_sha256")==digest_obj(admission)
-       and receipt.get("prep_sha256")==digest_obj(prep) and receipt.get("calls")==1
+       and receipt.get("prep_sha256")==digest_obj(prep) and receipt.get("key_binding_sha256")==prep["key_binding_sha256"]
+       and receipt.get("fresh_visual_preflight_sha256")==prep["fresh_visual_preflight_sha256"] and receipt.get("calls")==1
        and api("/repos/"+REPO+"/git/ref/"+ref.removeprefix("refs/"),token).get("object",{}).get("sha")==sha,
        "VOICE_RESERVATION_DRIFT")
     return {**receipt,"reservation_commit":sha}
