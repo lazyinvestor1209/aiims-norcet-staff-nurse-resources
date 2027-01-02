@@ -94,7 +94,7 @@ html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-series{display:grid;gap:1
 html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-series-grid,html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-history-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:9px;min-width:0}
 html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-series-card,html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-attempt-card{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 10px;padding:10px;min-width:0;border:1px solid var(--line);border-radius:var(--ds-radius,10px);background:var(--paper)}
 html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-series-card>div,html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-attempt-card>div{display:grid;gap:3px;min-width:0;flex:1 1 150px;overflow-wrap:anywhere}
-html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-series-card h2{font-size:15px;margin:0;line-height:1.35}
+html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-series-card .exam-series-card-title{font-size:15px;margin:0;line-height:1.35}
 html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-series-card p,html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-attempt-card small{font-size:12px;margin:0;line-height:1.45}
 html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-entry-action{min-height:44px;font-size:12px;display:inline-flex;align-items:center;justify-content:center;margin:0}
 html:is([data-exam=ssc],[data-exam=railway]) .ssc-mock-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;border:1px solid var(--line);background:var(--paper);border-radius:var(--ds-radius,10px);padding:10px 12px;min-width:0}

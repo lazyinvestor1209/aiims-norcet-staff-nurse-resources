@@ -147,3 +147,40 @@ test('saved results never inherit current mock difficulty from a different sourc
   assert.equal(api.mockDifficultyForSSCResult(data,mock,profile,stale),null);assert.equal(JSON.stringify(stale),before);
  }
 });
+
+test('unwindowed exam uses real admitted rows, exposes filter feedback and restores cards',()=>{
+ const {api,document,nodes}=fixture();
+ const host=document.createElement('section');
+ const insertions=[];
+ const groups={available:[{record:{id:'one',mockDifficulty:{level:'L2',confidence:'high',reviewed:true}}},{record:{id:'held'}}]};
+ api.examPageTemplate({host,groups,render(record,phase){
+  assert.equal(phase,'available');
+  host.children[0].before=(...items)=>insertions.push(...items);
+  return record.id==='held'?null:api.seriesCard({title:'Full mock',mockDifficulty:record.mockDifficulty}).card;
+ }});
+ assert.equal(host.children.length,1);
+ const [toolbar,empty]=insertions,section=host.children[0];
+ const card=nodes.find(node=>node.tag==='article');
+ assert.equal(card.attrs['aria-label'],'Full mock');
+ assert.equal(card.children[0].children[0].tag,'h3');
+ assert.equal(toolbar.children.length,1);
+ const select=nodes.find(node=>node.tag==='select');
+ assert.equal(select.attrs['aria-label'],'Mock difficulty');
+ for(const [level,hidden] of [['L6',true],['L2',false],['pending',true],['all',false]]){
+  select.value=level;select.listeners.change();
+  assert.equal(card.hidden,hidden);
+  assert.equal(empty.hidden,!hidden);
+  assert.equal(section.hidden,hidden);
+  assert.equal(section.children[0].children[1].textContent,hidden?'0':'1');
+ }
+});
+
+test('locked paper has a name, a difficulty and no launch target',()=>{
+ const {api,nodes}=fixture();
+ const card=api.manifestCard({family:'ssc',mock:{id:'future',questions:100,minutes:60,correctMarks:2},
+  title:'Future paper',state:'Locked',href:null});
+ assert.equal(card.dataset.sscMock,'future');
+ assert.equal(card.dataset.mockDifficulty,'pending');
+ assert.equal(nodes.find(node=>node.tag==='a'),undefined);
+ assert.equal(nodes.find(node=>node.textContent==='Locked').tag,'span');
+});

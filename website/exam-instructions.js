@@ -68,6 +68,7 @@
  // controls, and historical results without exposing their score/timer logic.
  function seriesCard({title,meta='',state='',running=false,headingTag='h3',className='',actionsClass='',mockDifficulty=undefined}={}){
   const card=node('article',undefined,(className+' exam-series-card').trim());
+  card.setAttribute('aria-label',title);
   const head=node('div',undefined,'card-heading exam-series-card-heading');
   head.append(node(headingTag,title,'exam-series-card-title'));
   if(mockDifficulty!==undefined){const aside=node('div',undefined,'exam-series-card-info');card.dataset.mockDifficulty=mockDifficultyLevel(mockDifficulty);if(state)aside.append(node('span',state,'card-state exam-series-card-state'+(running?' running':'')));aside.append(mockDifficultyBadge(mockDifficulty));head.append(aside)}
@@ -75,6 +76,24 @@
   card.append(head);if(meta)card.append(node('p',meta,'card-meta exam-series-card-meta'));
   const actions=node('div',undefined,(actionsClass+' exam-series-card-actions').trim());
   return {card,actions};
+ }
+ // Manifest-backed papers use the same action and metadata. A missing href
+ // deliberately creates no navigation target, including for future releases.
+ function manifestCard({family,mock,title,state,href,windowBadge}){
+  const meta=mock.questions+' questions · '+mock.minutes+' min · '+mock.questions*mock.correctMarks+' marks';
+  const {card,actions}=seriesCard({title,meta,state,className:'ssc-mock-series-card',
+   actionsClass:'ssc-mock-series-card-actions',mockDifficulty:mock.mockDifficulty??null});
+  card.dataset[family+'Mock']=mock.id;
+  if(windowBadge)card.append(windowBadge);
+  if(href){
+   const open=node('a','Open Mock Test','studio-action ssc-mock-entry-action');
+   open.href=href;
+   const heading=card.querySelector('.exam-series-card-title');
+   heading.id=family+'-mock-card-title-'+mock.id;
+   open.setAttribute('aria-describedby',heading.id);
+   actions.append(open);card.append(actions);linkCard(card,open);
+  }
+  return card;
  }
  // Shared, informational catalog-only status. No rank, percentile, backend,
  // interaction, account or estimate is provided by this announcement.
@@ -144,10 +163,75 @@
   const nav=node('nav',undefined,'series-jump-nav');nav.setAttribute('aria-label','Jump to mock test sections');
   const update=()=>{for(const button of nav.children){const part=buckets[button.dataset.phase];button.hidden=part.region.hidden;button.querySelector('.series-jump-count').textContent=part.count.textContent}};
   for(const [phase,label] of [['live','Live'],['upcoming','Upcoming'],['past','Past']]){
+   if(!buckets[phase])continue;
    const part=buckets[phase],button=node('button',undefined,'series-jump-button');button.type='button';button.dataset.phase=phase;button.append(node('span',label),node('span',part.count.textContent,'series-jump-count'));
    button.addEventListener('click',()=>{if(part.region.hidden)return;const heading=part.region.querySelector('h2');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}part.region.scrollIntoView({block:'start',behavior:'auto'})});nav.append(button);
   }
   update();return {nav,update};
+ }
+ /**
+  * Mount the listing between the exam overview and its history/resources.
+  * Adapters supply released records only. They own routing, locks and actions.
+  * @template T
+  * @param {{host:HTMLElement, groups:Partial<Record<'live'|'upcoming'|'past'|'available',Array<{record:T}>>>,
+  * render:(record:T,phase:string,grid:HTMLElement)=>HTMLElement|null,
+  * tools?:HTMLElement, gridClass?:string, weekly?:boolean}} config
+  */
+ function examPageTemplate({host,groups,render,tools,gridClass='',weekly=false}){
+  const labels={live:'Live mock tests',upcoming:'Upcoming mock tests',past:'Past mocks',available:'Available mock tests'};
+  const buckets={},entries=[];
+  for(const [phase,label] of Object.entries(labels)){
+   if(!groups[phase])continue;
+   const live=phase==='live',featured=weekly&&live;
+   const region=node('section',undefined,'practice-schedule-section'+(featured?' weekly-feature':''));
+   region.dataset.scheduleSection=phase;
+   region.setAttribute('aria-label',featured?'Current mock tests':label);
+   if(weekly&&phase==='upcoming')region.dataset.scheduledUpcoming='true';
+   const heading=node('div',undefined,'practice-section-heading'+(weekly?' catalog-heading':'')+(featured?' weekly-heading':''));
+   const count=node('span','0','practice-section-count');
+   heading.append(node('h2',label),count);
+   const grid=seriesGrid(gridClass+(featured?' weekly-card-grid':''));
+   region.append(heading,grid);
+   host.append(region);
+   if(live&&tools)host.append(tools);
+   const rows=[];
+   for(const {record} of groups[phase]){
+    const card=render(record,phase,grid);
+    if(card){if(card.parentNode!==grid)grid.append(card);rows.push({record,card})}
+   }
+   entries.push(...rows);
+   count.textContent=String(rows.length);
+   if(!rows.length){
+    region.hidden=phase==='upcoming';
+    if(!region.hidden)grid.append(node('p',live?'No live practice window right now.':'No practice papers available yet.','muted'));
+   }
+   buckets[phase]={region,count,rows};
+  }
+  if(!buckets.live&&tools)host.append(tools);
+  if(!entries.length)return;
+  const toolbar=node('div',undefined,'series-filter-toolbar');
+  const jump=Object.keys(buckets).length>1?seriesSectionNav(buckets):null;
+  if(jump)toolbar.append(jump.nav);
+  const empty=node('p','No mock tests match this difficulty.','muted series-empty');
+  empty.hidden=true;
+  toolbar.append(mockDifficultyFilter(entries.map(entry=>entry.record),level=>{
+   let total=0;
+   for(const [phase,{region,count,rows}] of Object.entries(buckets)){
+    let visible=0;
+    for(const {record,card} of rows){
+     card.hidden=!mockDifficultyMatches(record,level);
+     if(!card.hidden)visible++;
+    }
+    total+=visible;
+    count.textContent=String(visible);
+    region.hidden=!visible&&(level!=='all'||phase==='upcoming');
+   }
+   empty.hidden=total>0;
+   jump?.update();
+  }));
+  // Keep the current live action within reach even on short phones.
+  if(buckets.live)buckets.live.region.after(toolbar,empty);
+  else Object.values(buckets)[0].region.before(toolbar,empty);
  }
  function paletteDisclosure(label,className=''){const details=node('details',undefined,(className+' exam-simulator-palette-disclosure').trim());details.open=true;details.append(node('summary',label));return details}
  // Decorate the existing engine-owned nodes; no moving or serializing learner
@@ -336,5 +420,5 @@
  document.addEventListener('fullscreenchange',syncControls);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopCamera()});
  window.addEventListener('pagehide',event=>{if(actionDialog?.dialog.open)dismissAction(actionDialog.owner);if(event?.persisted){stopCamera();exitFullscreen()}else endSession()});
- window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,seriesTools,seriesSectionNav,linkCard,nursingMockTitle,sscMockTitle,rankNotice,paletteDisclosure,decorateSimulator,mockDifficultyLevel,mockDifficultyBadge,mockDifficultyForMasterResult,mockDifficultyForSSCResult,mockDifficultyMatches,mockDifficultyFilter,SSC_CGL_TIER1});
+ window.SarkariPeExamInstructions=Object.freeze({open,confirmAction,completedAction,dismissAction,masterRules,chapterRules,guest,beginSession,endSession,focusControls,stopCamera,seriesCard,seriesGrid,seriesTools,seriesSectionNav,examPageTemplate,manifestCard,linkCard,nursingMockTitle,sscMockTitle,rankNotice,paletteDisclosure,decorateSimulator,mockDifficultyLevel,mockDifficultyBadge,mockDifficultyForMasterResult,mockDifficultyForSSCResult,mockDifficultyMatches,mockDifficultyFilter,SSC_CGL_TIER1});
 })();

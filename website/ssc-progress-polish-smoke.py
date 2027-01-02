@@ -258,8 +258,8 @@ try:
                 expect(card.locator("[tabindex],button")).to_have_count(0)
                 assert card.locator("a").get_attribute("href")==target
                 card.evaluate("el=>{el.tabIndex=-1}")
-                if width<600: card.locator("h2").tap()
-                else: card.locator("h2").click()
+                if width<600: card.locator("h3.exam-series-card-title").tap()
+                else: card.locator("h3.exam-series-card-title").click()
                 expect(page.locator("#ssc-mock-reader")).to_be_visible(timeout=30000)
                 expect(page.locator(".ssc-mock-landing-heading")).to_be_visible(timeout=30000)
                 expect(page.locator(".ssc-mock-exam:visible")).to_have_count(0)
