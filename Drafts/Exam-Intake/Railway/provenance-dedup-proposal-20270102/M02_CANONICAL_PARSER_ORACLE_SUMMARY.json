@@ -1,0 +1,31 @@
+{
+  "canonicalGateStatus": "RED; unchanged",
+  "canonicalMatchCounts": 1331,
+  "canonicalParserBlob": "6bd6c7d20c751a594252ac401e6c6274e75a7d27",
+  "canonicalParserSha256": "bbf5080fa1b81e38fae3780799add52831aa0b2037422e17bf7139302d41d7ca",
+  "canonicalParserSourceCommit": "182d91e536529768d75105771961476c460df850",
+  "counts": {
+    "blob_extension_pairs": 8336,
+    "canonical_rows": 159679,
+    "tagged_rows": 159679
+  },
+  "extraTaggedMatchCounts": 0,
+  "freshRefClaim": false,
+  "historicalExemptionsAuthorized": 0,
+  "missingCanonicalMatchCounts": 0,
+  "optionalClauseEnabled": false,
+  "parityErrors": [],
+  "previousReceiptUniqueMatchCounts": 1331,
+  "priorExtraAfterCorrection": 0,
+  "priorInventoryGraphSha256": "ef944542e27f93eb6721e1b56f96115a8eb456a634815e02e5dbc28805bce540",
+  "priorMissingAfterCorrection": 0,
+  "priorRawReceiptSha256": "5ee86876e75aaadcada8f4d86310f3894b71dee72e5ce012a00f1d5348d911ba",
+  "priorSnapshotSha256": "4ecf42d3ee78019cd6b8fa235c19136d64332dbe59014926f301b275506a416b",
+  "releaseAuthorized": false,
+  "selectedPriorPairOccurrenceChecksPassed": 20,
+  "selectedPriorPairUniqueChecks": 10,
+  "selectedPriorPairUniquePassed": 10,
+  "status": "HELD_PRIOR_SNAPSHOT_CANONICAL_PARSER_ORACLE_NOT_RELEASE",
+  "summarySha256": "a57f63f7f7b0d8ba3709593a2002d2e61e878ba286c1f92f5db1387059c70029",
+  "taggedMatchCounts": 1331
+}

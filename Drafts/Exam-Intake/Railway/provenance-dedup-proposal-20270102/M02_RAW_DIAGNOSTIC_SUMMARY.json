@@ -1,0 +1,766 @@
+{
+  "blockedOppositeLocaleOptions": [
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-q10",
+      "candidateLang": "en",
+      "candidateLocaleSha256": "50638711d2b00a53f1bfd5d649a888896c69b588ffed034ddb027c7de330ae19",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "ebc9056873568a4b6c8c2cd6fc2b35fdb0c220b7a901c6b1ff9efd7ef121fd82",
+      "historicalPairLocaleDigests": [
+        "9fcbd498709fd105647e7b801c5b0dc0936dd6a60dd84133ba75423949b6f202",
+        "c818f69e84a33dc546c99e6303cd1d216c204b4610db24977bc59243b9c10060"
+      ],
+      "hypotheticalReviewKey": "30214ba21a1bf755b7adebe4cc2d31e698bddeaa3f14fa68d38332c8ac411602",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "13dd4d110d3d15679cbac7e6a6b10a08962c7d93a08664910decf6c8901b1bc9",
+      "selectedPairLocaleDigests": [
+        "50638711d2b00a53f1bfd5d649a888896c69b588ffed034ddb027c7de330ae19",
+        "f9e2deaf38628d3225ec701d2b69a452ac7269b807170f1c48f3569b16a7b2fc"
+      ],
+      "sourceBlob": "abb2d310c304114e8de7b677ce4cb2bfd6a4c131",
+      "sourceCommit": "4a01eed97dc5693f87269e2d338d26265fbd39ac",
+      "sourceId": "rrb:level1-cbt-m02-q10",
+      "sourceLang": "hi",
+      "sourceLocaleSha256": "9fcbd498709fd105647e7b801c5b0dc0936dd6a60dd84133ba75423949b6f202",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-quant.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-quant-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-q10",
+      "candidateLang": "en",
+      "candidateLocaleSha256": "50638711d2b00a53f1bfd5d649a888896c69b588ffed034ddb027c7de330ae19",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "13dd4d110d3d15679cbac7e6a6b10a08962c7d93a08664910decf6c8901b1bc9",
+      "historicalPairLocaleDigests": [
+        "f9e2deaf38628d3225ec701d2b69a452ac7269b807170f1c48f3569b16a7b2fc",
+        "50638711d2b00a53f1bfd5d649a888896c69b588ffed034ddb027c7de330ae19"
+      ],
+      "hypotheticalReviewKey": "411b5ebd9433c62f87eeb7a6030210a272dc5c2ee9dc3c2a00558de0e11d079a",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "13dd4d110d3d15679cbac7e6a6b10a08962c7d93a08664910decf6c8901b1bc9",
+      "selectedPairLocaleDigests": [
+        "50638711d2b00a53f1bfd5d649a888896c69b588ffed034ddb027c7de330ae19",
+        "f9e2deaf38628d3225ec701d2b69a452ac7269b807170f1c48f3569b16a7b2fc"
+      ],
+      "sourceBlob": "64d912d31d0ebcf79eb162420af71bb39eacd658",
+      "sourceCommit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "sourceId": "rrb:level1-cbt-m02-q10",
+      "sourceLang": "hi",
+      "sourceLocaleSha256": "f9e2deaf38628d3225ec701d2b69a452ac7269b807170f1c48f3569b16a7b2fc",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/quant.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-reviewed-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-q10",
+      "candidateLang": "hi",
+      "candidateLocaleSha256": "f9e2deaf38628d3225ec701d2b69a452ac7269b807170f1c48f3569b16a7b2fc",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "ebc9056873568a4b6c8c2cd6fc2b35fdb0c220b7a901c6b1ff9efd7ef121fd82",
+      "historicalPairLocaleDigests": [
+        "c818f69e84a33dc546c99e6303cd1d216c204b4610db24977bc59243b9c10060",
+        "9fcbd498709fd105647e7b801c5b0dc0936dd6a60dd84133ba75423949b6f202"
+      ],
+      "hypotheticalReviewKey": "30214ba21a1bf755b7adebe4cc2d31e698bddeaa3f14fa68d38332c8ac411602",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "13dd4d110d3d15679cbac7e6a6b10a08962c7d93a08664910decf6c8901b1bc9",
+      "selectedPairLocaleDigests": [
+        "f9e2deaf38628d3225ec701d2b69a452ac7269b807170f1c48f3569b16a7b2fc",
+        "50638711d2b00a53f1bfd5d649a888896c69b588ffed034ddb027c7de330ae19"
+      ],
+      "sourceBlob": "abb2d310c304114e8de7b677ce4cb2bfd6a4c131",
+      "sourceCommit": "4a01eed97dc5693f87269e2d338d26265fbd39ac",
+      "sourceId": "rrb:level1-cbt-m02-q10",
+      "sourceLang": "en",
+      "sourceLocaleSha256": "c818f69e84a33dc546c99e6303cd1d216c204b4610db24977bc59243b9c10060",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-quant.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-quant-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-q10",
+      "candidateLang": "hi",
+      "candidateLocaleSha256": "f9e2deaf38628d3225ec701d2b69a452ac7269b807170f1c48f3569b16a7b2fc",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "13dd4d110d3d15679cbac7e6a6b10a08962c7d93a08664910decf6c8901b1bc9",
+      "historicalPairLocaleDigests": [
+        "50638711d2b00a53f1bfd5d649a888896c69b588ffed034ddb027c7de330ae19",
+        "f9e2deaf38628d3225ec701d2b69a452ac7269b807170f1c48f3569b16a7b2fc"
+      ],
+      "hypotheticalReviewKey": "411b5ebd9433c62f87eeb7a6030210a272dc5c2ee9dc3c2a00558de0e11d079a",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "13dd4d110d3d15679cbac7e6a6b10a08962c7d93a08664910decf6c8901b1bc9",
+      "selectedPairLocaleDigests": [
+        "f9e2deaf38628d3225ec701d2b69a452ac7269b807170f1c48f3569b16a7b2fc",
+        "50638711d2b00a53f1bfd5d649a888896c69b588ffed034ddb027c7de330ae19"
+      ],
+      "sourceBlob": "64d912d31d0ebcf79eb162420af71bb39eacd658",
+      "sourceCommit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "sourceId": "rrb:level1-cbt-m02-q10",
+      "sourceLang": "en",
+      "sourceLocaleSha256": "50638711d2b00a53f1bfd5d649a888896c69b588ffed034ddb027c7de330ae19",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/quant.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-reviewed-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-r04",
+      "candidateLang": "en",
+      "candidateLocaleSha256": "08ea47a927c6511853c35917e65558e97633d5632d3136674f6f4475df676e97",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "a76ac2e712eba1a007834015b89274110022d0bc880aed006f7a36e44ac9ccff",
+      "historicalPairLocaleDigests": [
+        "7dae8eda74c3f302995abb410ba30717f8294c340dff437dae8ec4b491331096",
+        "febf29ea4757717ea257c3bf1182abea88120865be1343e65a92926a85433699"
+      ],
+      "hypotheticalReviewKey": "3f44b774b042b14f2907377412294a1995fd09962ae58c65b0700b2de4ace475",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "11e4de7b37458a1dafc560da5998d4b8c6d5c5880e7ba7ae759ee8cb04e7735f",
+      "selectedPairLocaleDigests": [
+        "08ea47a927c6511853c35917e65558e97633d5632d3136674f6f4475df676e97",
+        "0181563456dab7761837b3afb4f44f3cdcd499d9756b070490d77aff5fd582f8"
+      ],
+      "sourceBlob": "31c5727bc40d8d905849c02c3c4c1974d1020b62",
+      "sourceCommit": "15be06949bcd100aa0c591ccf5f64989d3a43084",
+      "sourceId": "rrb:level1-cbt-m02-r04",
+      "sourceLang": "hi",
+      "sourceLocaleSha256": "7dae8eda74c3f302995abb410ba30717f8294c340dff437dae8ec4b491331096",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-mock02-reasoning.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-r-bilingual-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-r04",
+      "candidateLang": "en",
+      "candidateLocaleSha256": "08ea47a927c6511853c35917e65558e97633d5632d3136674f6f4475df676e97",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "11e4de7b37458a1dafc560da5998d4b8c6d5c5880e7ba7ae759ee8cb04e7735f",
+      "historicalPairLocaleDigests": [
+        "0181563456dab7761837b3afb4f44f3cdcd499d9756b070490d77aff5fd582f8",
+        "08ea47a927c6511853c35917e65558e97633d5632d3136674f6f4475df676e97"
+      ],
+      "hypotheticalReviewKey": "38b81b46156e049101099589aace781be7d12356c5f3abde8846c2b1228aadf2",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "11e4de7b37458a1dafc560da5998d4b8c6d5c5880e7ba7ae759ee8cb04e7735f",
+      "selectedPairLocaleDigests": [
+        "08ea47a927c6511853c35917e65558e97633d5632d3136674f6f4475df676e97",
+        "0181563456dab7761837b3afb4f44f3cdcd499d9756b070490d77aff5fd582f8"
+      ],
+      "sourceBlob": "5c3aaf6a2e64536782283b130875c216c0dd87c9",
+      "sourceCommit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "sourceId": "rrb:level1-cbt-m02-r04",
+      "sourceLang": "hi",
+      "sourceLocaleSha256": "0181563456dab7761837b3afb4f44f3cdcd499d9756b070490d77aff5fd582f8",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/reasoning.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-reviewed-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-r04",
+      "candidateLang": "hi",
+      "candidateLocaleSha256": "0181563456dab7761837b3afb4f44f3cdcd499d9756b070490d77aff5fd582f8",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "a76ac2e712eba1a007834015b89274110022d0bc880aed006f7a36e44ac9ccff",
+      "historicalPairLocaleDigests": [
+        "febf29ea4757717ea257c3bf1182abea88120865be1343e65a92926a85433699",
+        "7dae8eda74c3f302995abb410ba30717f8294c340dff437dae8ec4b491331096"
+      ],
+      "hypotheticalReviewKey": "3f44b774b042b14f2907377412294a1995fd09962ae58c65b0700b2de4ace475",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "11e4de7b37458a1dafc560da5998d4b8c6d5c5880e7ba7ae759ee8cb04e7735f",
+      "selectedPairLocaleDigests": [
+        "0181563456dab7761837b3afb4f44f3cdcd499d9756b070490d77aff5fd582f8",
+        "08ea47a927c6511853c35917e65558e97633d5632d3136674f6f4475df676e97"
+      ],
+      "sourceBlob": "31c5727bc40d8d905849c02c3c4c1974d1020b62",
+      "sourceCommit": "15be06949bcd100aa0c591ccf5f64989d3a43084",
+      "sourceId": "rrb:level1-cbt-m02-r04",
+      "sourceLang": "en",
+      "sourceLocaleSha256": "febf29ea4757717ea257c3bf1182abea88120865be1343e65a92926a85433699",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-mock02-reasoning.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-r-bilingual-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-r04",
+      "candidateLang": "hi",
+      "candidateLocaleSha256": "0181563456dab7761837b3afb4f44f3cdcd499d9756b070490d77aff5fd582f8",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "11e4de7b37458a1dafc560da5998d4b8c6d5c5880e7ba7ae759ee8cb04e7735f",
+      "historicalPairLocaleDigests": [
+        "08ea47a927c6511853c35917e65558e97633d5632d3136674f6f4475df676e97",
+        "0181563456dab7761837b3afb4f44f3cdcd499d9756b070490d77aff5fd582f8"
+      ],
+      "hypotheticalReviewKey": "38b81b46156e049101099589aace781be7d12356c5f3abde8846c2b1228aadf2",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "11e4de7b37458a1dafc560da5998d4b8c6d5c5880e7ba7ae759ee8cb04e7735f",
+      "selectedPairLocaleDigests": [
+        "0181563456dab7761837b3afb4f44f3cdcd499d9756b070490d77aff5fd582f8",
+        "08ea47a927c6511853c35917e65558e97633d5632d3136674f6f4475df676e97"
+      ],
+      "sourceBlob": "5c3aaf6a2e64536782283b130875c216c0dd87c9",
+      "sourceCommit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "sourceId": "rrb:level1-cbt-m02-r04",
+      "sourceLang": "en",
+      "sourceLocaleSha256": "08ea47a927c6511853c35917e65558e97633d5632d3136674f6f4475df676e97",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/reasoning.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-reviewed-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-r23",
+      "candidateLang": "en",
+      "candidateLocaleSha256": "4a0cf1c75459f3ce829d459ca3911b1e173b2a90679d3e9a5d0d423aa6cfbafb",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "cd9d236b775d629bde8f61c2ac04c42d689d1c8616f33f357293bbe137b66a65",
+      "historicalPairLocaleDigests": [
+        "3c73ff2fc1f9787e13e2808588920271e2636d5f229bc4b068ec6a4164cb99e4",
+        "94c5daca88f8605e83a1cfe89f4ce5d6c9105e4dc3247354ce0c15df232d06c7"
+      ],
+      "hypotheticalReviewKey": "0aca25c990ed8f8fb7bc69abd52755d9eba6fcb7de9d4f8892a759b206eae466",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "b7afca53ec72690e272589810884784a940557c4c86284284084cfae3d102560",
+      "selectedPairLocaleDigests": [
+        "4a0cf1c75459f3ce829d459ca3911b1e173b2a90679d3e9a5d0d423aa6cfbafb",
+        "c1a01571eb53a07d5032eecc48f416416ac058430a7e29210e9493e990b682e3"
+      ],
+      "sourceBlob": "31c5727bc40d8d905849c02c3c4c1974d1020b62",
+      "sourceCommit": "15be06949bcd100aa0c591ccf5f64989d3a43084",
+      "sourceId": "rrb:level1-cbt-m02-r23",
+      "sourceLang": "hi",
+      "sourceLocaleSha256": "3c73ff2fc1f9787e13e2808588920271e2636d5f229bc4b068ec6a4164cb99e4",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-mock02-reasoning.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-r-bilingual-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-r23",
+      "candidateLang": "en",
+      "candidateLocaleSha256": "4a0cf1c75459f3ce829d459ca3911b1e173b2a90679d3e9a5d0d423aa6cfbafb",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "b7afca53ec72690e272589810884784a940557c4c86284284084cfae3d102560",
+      "historicalPairLocaleDigests": [
+        "c1a01571eb53a07d5032eecc48f416416ac058430a7e29210e9493e990b682e3",
+        "4a0cf1c75459f3ce829d459ca3911b1e173b2a90679d3e9a5d0d423aa6cfbafb"
+      ],
+      "hypotheticalReviewKey": "0374d006dd9b512a628ce5d0d06376dacd4ec5fa56ac2f8563330677a7d56c9d",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "b7afca53ec72690e272589810884784a940557c4c86284284084cfae3d102560",
+      "selectedPairLocaleDigests": [
+        "4a0cf1c75459f3ce829d459ca3911b1e173b2a90679d3e9a5d0d423aa6cfbafb",
+        "c1a01571eb53a07d5032eecc48f416416ac058430a7e29210e9493e990b682e3"
+      ],
+      "sourceBlob": "5c3aaf6a2e64536782283b130875c216c0dd87c9",
+      "sourceCommit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "sourceId": "rrb:level1-cbt-m02-r23",
+      "sourceLang": "hi",
+      "sourceLocaleSha256": "c1a01571eb53a07d5032eecc48f416416ac058430a7e29210e9493e990b682e3",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/reasoning.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-reviewed-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-r23",
+      "candidateLang": "hi",
+      "candidateLocaleSha256": "c1a01571eb53a07d5032eecc48f416416ac058430a7e29210e9493e990b682e3",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "cd9d236b775d629bde8f61c2ac04c42d689d1c8616f33f357293bbe137b66a65",
+      "historicalPairLocaleDigests": [
+        "94c5daca88f8605e83a1cfe89f4ce5d6c9105e4dc3247354ce0c15df232d06c7",
+        "3c73ff2fc1f9787e13e2808588920271e2636d5f229bc4b068ec6a4164cb99e4"
+      ],
+      "hypotheticalReviewKey": "0aca25c990ed8f8fb7bc69abd52755d9eba6fcb7de9d4f8892a759b206eae466",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "b7afca53ec72690e272589810884784a940557c4c86284284084cfae3d102560",
+      "selectedPairLocaleDigests": [
+        "c1a01571eb53a07d5032eecc48f416416ac058430a7e29210e9493e990b682e3",
+        "4a0cf1c75459f3ce829d459ca3911b1e173b2a90679d3e9a5d0d423aa6cfbafb"
+      ],
+      "sourceBlob": "31c5727bc40d8d905849c02c3c4c1974d1020b62",
+      "sourceCommit": "15be06949bcd100aa0c591ccf5f64989d3a43084",
+      "sourceId": "rrb:level1-cbt-m02-r23",
+      "sourceLang": "en",
+      "sourceLocaleSha256": "94c5daca88f8605e83a1cfe89f4ce5d6c9105e4dc3247354ce0c15df232d06c7",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-mock02-reasoning.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-r-bilingual-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-r23",
+      "candidateLang": "hi",
+      "candidateLocaleSha256": "c1a01571eb53a07d5032eecc48f416416ac058430a7e29210e9493e990b682e3",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "b7afca53ec72690e272589810884784a940557c4c86284284084cfae3d102560",
+      "historicalPairLocaleDigests": [
+        "4a0cf1c75459f3ce829d459ca3911b1e173b2a90679d3e9a5d0d423aa6cfbafb",
+        "c1a01571eb53a07d5032eecc48f416416ac058430a7e29210e9493e990b682e3"
+      ],
+      "hypotheticalReviewKey": "0374d006dd9b512a628ce5d0d06376dacd4ec5fa56ac2f8563330677a7d56c9d",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "b7afca53ec72690e272589810884784a940557c4c86284284084cfae3d102560",
+      "selectedPairLocaleDigests": [
+        "c1a01571eb53a07d5032eecc48f416416ac058430a7e29210e9493e990b682e3",
+        "4a0cf1c75459f3ce829d459ca3911b1e173b2a90679d3e9a5d0d423aa6cfbafb"
+      ],
+      "sourceBlob": "5c3aaf6a2e64536782283b130875c216c0dd87c9",
+      "sourceCommit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "sourceId": "rrb:level1-cbt-m02-r23",
+      "sourceLang": "en",
+      "sourceLocaleSha256": "4a0cf1c75459f3ce829d459ca3911b1e173b2a90679d3e9a5d0d423aa6cfbafb",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/reasoning.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-reviewed-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-s18",
+      "candidateLang": "en",
+      "candidateLocaleSha256": "472978c61b2f366180ea69229ae00b76c6fa93b7b4a49a0776d991dd1106bf6f",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "3a2ba124a869615ea4b9b7ef5a68f46bb04ace510a6da74c8cadc9ee0a79101e",
+      "historicalPairLocaleDigests": [
+        "61b1ef7f70e6463a2037da0655e633022fc157952a8e4d7f82b1f2c3219a3baa",
+        "265d60fa7c16fa34552313d36a2f59243c47b47c7895a238a78886730d331a96"
+      ],
+      "hypotheticalReviewKey": "551c9c637d87ccb930100ab5a9824fcfae0793086befa32825b102019bb6bc2f",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "e2e372de7efb2740e50183c7a9104e67489e9a00a960fd3e6a45b4f171d7f52e",
+      "selectedPairLocaleDigests": [
+        "472978c61b2f366180ea69229ae00b76c6fa93b7b4a49a0776d991dd1106bf6f",
+        "89c77e2dc55cd0728d3a1c4dcb2e7e4c9db6123a8b233343f644ed5db213b494"
+      ],
+      "sourceBlob": "eb6e1f847fa84522a956ec578b72f7aa8841e956",
+      "sourceCommit": "04035a8a4e0784540eaf8ccb441b042b9afee0c5",
+      "sourceId": "rrb:level1-cbt-m02-s18",
+      "sourceLang": "hi",
+      "sourceLocaleSha256": "61b1ef7f70e6463a2037da0655e633022fc157952a8e4d7f82b1f2c3219a3baa",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-mock02-science.json",
+      "sourceRef": "refs/heads/evidence/rrb-m02-science-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-s18",
+      "candidateLang": "en",
+      "candidateLocaleSha256": "472978c61b2f366180ea69229ae00b76c6fa93b7b4a49a0776d991dd1106bf6f",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "e2e372de7efb2740e50183c7a9104e67489e9a00a960fd3e6a45b4f171d7f52e",
+      "historicalPairLocaleDigests": [
+        "89c77e2dc55cd0728d3a1c4dcb2e7e4c9db6123a8b233343f644ed5db213b494",
+        "472978c61b2f366180ea69229ae00b76c6fa93b7b4a49a0776d991dd1106bf6f"
+      ],
+      "hypotheticalReviewKey": "f6e798698ce8d2c0b65b821ff598edf32c220c1d92c26e53de1f50dbfc8e7d63",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "e2e372de7efb2740e50183c7a9104e67489e9a00a960fd3e6a45b4f171d7f52e",
+      "selectedPairLocaleDigests": [
+        "472978c61b2f366180ea69229ae00b76c6fa93b7b4a49a0776d991dd1106bf6f",
+        "89c77e2dc55cd0728d3a1c4dcb2e7e4c9db6123a8b233343f644ed5db213b494"
+      ],
+      "sourceBlob": "93c443716c801820fa2a4f4aa7e9bdf2507c8325",
+      "sourceCommit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "sourceId": "rrb:level1-cbt-m02-s18",
+      "sourceLang": "hi",
+      "sourceLocaleSha256": "89c77e2dc55cd0728d3a1c4dcb2e7e4c9db6123a8b233343f644ed5db213b494",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/science.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-reviewed-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-s18",
+      "candidateLang": "hi",
+      "candidateLocaleSha256": "89c77e2dc55cd0728d3a1c4dcb2e7e4c9db6123a8b233343f644ed5db213b494",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "3a2ba124a869615ea4b9b7ef5a68f46bb04ace510a6da74c8cadc9ee0a79101e",
+      "historicalPairLocaleDigests": [
+        "265d60fa7c16fa34552313d36a2f59243c47b47c7895a238a78886730d331a96",
+        "61b1ef7f70e6463a2037da0655e633022fc157952a8e4d7f82b1f2c3219a3baa"
+      ],
+      "hypotheticalReviewKey": "551c9c637d87ccb930100ab5a9824fcfae0793086befa32825b102019bb6bc2f",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "e2e372de7efb2740e50183c7a9104e67489e9a00a960fd3e6a45b4f171d7f52e",
+      "selectedPairLocaleDigests": [
+        "89c77e2dc55cd0728d3a1c4dcb2e7e4c9db6123a8b233343f644ed5db213b494",
+        "472978c61b2f366180ea69229ae00b76c6fa93b7b4a49a0776d991dd1106bf6f"
+      ],
+      "sourceBlob": "eb6e1f847fa84522a956ec578b72f7aa8841e956",
+      "sourceCommit": "04035a8a4e0784540eaf8ccb441b042b9afee0c5",
+      "sourceId": "rrb:level1-cbt-m02-s18",
+      "sourceLang": "en",
+      "sourceLocaleSha256": "265d60fa7c16fa34552313d36a2f59243c47b47c7895a238a78886730d331a96",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-mock02-science.json",
+      "sourceRef": "refs/heads/evidence/rrb-m02-science-20261230",
+      "strictDefault": "disabled-strict-default"
+    },
+    {
+      "authorized": false,
+      "candidateId": "rrb:level1-cbt-m02-s18",
+      "candidateLang": "hi",
+      "candidateLocaleSha256": "89c77e2dc55cd0728d3a1c4dcb2e7e4c9db6123a8b233343f644ed5db213b494",
+      "decision": "blocked_distinct_or_cross_locale",
+      "historicalFullRowDigest": "e2e372de7efb2740e50183c7a9104e67489e9a00a960fd3e6a45b4f171d7f52e",
+      "historicalPairLocaleDigests": [
+        "472978c61b2f366180ea69229ae00b76c6fa93b7b4a49a0776d991dd1106bf6f",
+        "89c77e2dc55cd0728d3a1c4dcb2e7e4c9db6123a8b233343f644ed5db213b494"
+      ],
+      "hypotheticalReviewKey": "f6e798698ce8d2c0b65b821ff598edf32c220c1d92c26e53de1f50dbfc8e7d63",
+      "independentAdmissionReceipt": null,
+      "kind": "options",
+      "mechanicallyEligibleIfIndependentlyApproved": true,
+      "selectedFullRowDigest": "e2e372de7efb2740e50183c7a9104e67489e9a00a960fd3e6a45b4f171d7f52e",
+      "selectedPairLocaleDigests": [
+        "89c77e2dc55cd0728d3a1c4dcb2e7e4c9db6123a8b233343f644ed5db213b494",
+        "472978c61b2f366180ea69229ae00b76c6fa93b7b4a49a0776d991dd1106bf6f"
+      ],
+      "sourceBlob": "93c443716c801820fa2a4f4aa7e9bdf2507c8325",
+      "sourceCommit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "sourceId": "rrb:level1-cbt-m02-s18",
+      "sourceLang": "en",
+      "sourceLocaleSha256": "472978c61b2f366180ea69229ae00b76c6fa93b7b4a49a0776d991dd1106bf6f",
+      "sourcePath": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/science.json",
+      "sourceRef": "refs/heads/evidence/rrb-level1-m02-reviewed-20261230",
+      "strictDefault": "disabled-strict-default"
+    }
+  ],
+  "candidate": {
+    "aliases": [
+      "refs/heads/railway/rrb-m02-reviewed-held-20270102",
+      "refs/pull/1140/head"
+    ],
+    "files": [
+      {
+        "blob": "eec62d7f0628e4aa642e70a3019011bb77bfb71e",
+        "bytes": 110585,
+        "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/general-awareness.json",
+        "rawSha256": "7ef9ad5f6e185eb9212bd6c4c44e1ff22b5c30c729304fe2f341021df3c56516"
+      },
+      {
+        "blob": "cf8141816210673c6b5d8a0d57363a3c0a5dde7a",
+        "bytes": 3777,
+        "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/manifest.json",
+        "rawSha256": "f9fb55cadb26bcac0616be1c2aba80a52cbb5368db6a14cd1450fa70b27bbba4"
+      },
+      {
+        "blob": "1a7d050c189c74c2b74d1ea00d3d4b71e9a808f3",
+        "bytes": 1956,
+        "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/profile.json",
+        "rawSha256": "04c699c08ca0d29895a0d1caaf861b20bc0723753221f7af7ecddbb1bde4db41"
+      },
+      {
+        "blob": "9d90ff474a640e72b60cfe8ca47a47cfb87f4401",
+        "bytes": 92352,
+        "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/quant.json",
+        "rawSha256": "24fe3393c9f1d36537b95c5dbfd2eadc1a0057f2b8b8acd392e92df4f7106a34"
+      },
+      {
+        "blob": "3c7f9ca969fe592b71caaa03c544512ccd290394",
+        "bytes": 116760,
+        "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/reasoning.json",
+        "rawSha256": "100cdd202a0b83715fa4a19be6090b709f8ec73ba378853f69ab339d9b9a4a03"
+      },
+      {
+        "blob": "db069991a8cfdff99beec68e52b7b599044baee0",
+        "bytes": 124462,
+        "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/science.json",
+        "rawSha256": "5b0877bc509a5827fa2b229d37915fac7ef39cbf81957467298fe6b9e26d49d8"
+      }
+    ],
+    "head": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+    "heldLocaleRows": 34,
+    "localeRows": 200,
+    "rowManifestSha256": "c6a62a243d6d6d8e835822067f4044afecb33afb7d03f3339054c8c666ce378d"
+  },
+  "canonicalGateStatus": "RED (unchanged)",
+  "everyScopedOccurrence": [
+    {
+      "blob": "eb6e1f847fa84522a956ec578b72f7aa8841e956",
+      "commit": "04035a8a4e0784540eaf8ccb441b042b9afee0c5",
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-mock02-science.json",
+      "rawSha256": "c93988854baefe39ee70216d9d9adb96e507539ff73653a3f357883ae7cf081f",
+      "ref": "refs/heads/evidence/rrb-m02-science-20261230",
+      "status": "historical-exact-pin-review-candidate"
+    },
+    {
+      "blob": "31c5727bc40d8d905849c02c3c4c1974d1020b62",
+      "commit": "15be06949bcd100aa0c591ccf5f64989d3a43084",
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-mock02-reasoning.json",
+      "rawSha256": "30db53a79b23d62134decd315734d7ab48aade7b88a163ddbe87b4c4b052527c",
+      "ref": "refs/heads/evidence/rrb-level1-m02-r-bilingual-20261230",
+      "status": "historical-exact-pin-review-candidate"
+    },
+    {
+      "blob": "eec62d7f0628e4aa642e70a3019011bb77bfb71e",
+      "commit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+      "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/general-awareness.json",
+      "rawSha256": "7ef9ad5f6e185eb9212bd6c4c44e1ff22b5c30c729304fe2f341021df3c56516",
+      "ref": "refs/heads/railway/rrb-m02-reviewed-held-20270102",
+      "status": "selected-exact-alias"
+    },
+    {
+      "blob": "eec62d7f0628e4aa642e70a3019011bb77bfb71e",
+      "commit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+      "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/general-awareness.json",
+      "rawSha256": "7ef9ad5f6e185eb9212bd6c4c44e1ff22b5c30c729304fe2f341021df3c56516",
+      "ref": "refs/pull/1140/head",
+      "status": "selected-exact-alias"
+    },
+    {
+      "blob": "cf8141816210673c6b5d8a0d57363a3c0a5dde7a",
+      "commit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+      "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/manifest.json",
+      "rawSha256": "f9fb55cadb26bcac0616be1c2aba80a52cbb5368db6a14cd1450fa70b27bbba4",
+      "ref": "refs/heads/railway/rrb-m02-reviewed-held-20270102",
+      "status": "selected-exact-alias"
+    },
+    {
+      "blob": "cf8141816210673c6b5d8a0d57363a3c0a5dde7a",
+      "commit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+      "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/manifest.json",
+      "rawSha256": "f9fb55cadb26bcac0616be1c2aba80a52cbb5368db6a14cd1450fa70b27bbba4",
+      "ref": "refs/pull/1140/head",
+      "status": "selected-exact-alias"
+    },
+    {
+      "blob": "1a7d050c189c74c2b74d1ea00d3d4b71e9a808f3",
+      "commit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+      "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/profile.json",
+      "rawSha256": "04c699c08ca0d29895a0d1caaf861b20bc0723753221f7af7ecddbb1bde4db41",
+      "ref": "refs/heads/railway/rrb-m02-reviewed-held-20270102",
+      "status": "selected-exact-alias"
+    },
+    {
+      "blob": "1a7d050c189c74c2b74d1ea00d3d4b71e9a808f3",
+      "commit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+      "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/profile.json",
+      "rawSha256": "04c699c08ca0d29895a0d1caaf861b20bc0723753221f7af7ecddbb1bde4db41",
+      "ref": "refs/pull/1140/head",
+      "status": "selected-exact-alias"
+    },
+    {
+      "blob": "9d90ff474a640e72b60cfe8ca47a47cfb87f4401",
+      "commit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+      "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/quant.json",
+      "rawSha256": "24fe3393c9f1d36537b95c5dbfd2eadc1a0057f2b8b8acd392e92df4f7106a34",
+      "ref": "refs/heads/railway/rrb-m02-reviewed-held-20270102",
+      "status": "selected-exact-alias"
+    },
+    {
+      "blob": "9d90ff474a640e72b60cfe8ca47a47cfb87f4401",
+      "commit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+      "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/quant.json",
+      "rawSha256": "24fe3393c9f1d36537b95c5dbfd2eadc1a0057f2b8b8acd392e92df4f7106a34",
+      "ref": "refs/pull/1140/head",
+      "status": "selected-exact-alias"
+    },
+    {
+      "blob": "3c7f9ca969fe592b71caaa03c544512ccd290394",
+      "commit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+      "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/reasoning.json",
+      "rawSha256": "100cdd202a0b83715fa4a19be6090b709f8ec73ba378853f69ab339d9b9a4a03",
+      "ref": "refs/heads/railway/rrb-m02-reviewed-held-20270102",
+      "status": "selected-exact-alias"
+    },
+    {
+      "blob": "3c7f9ca969fe592b71caaa03c544512ccd290394",
+      "commit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+      "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/reasoning.json",
+      "rawSha256": "100cdd202a0b83715fa4a19be6090b709f8ec73ba378853f69ab339d9b9a4a03",
+      "ref": "refs/pull/1140/head",
+      "status": "selected-exact-alias"
+    },
+    {
+      "blob": "db069991a8cfdff99beec68e52b7b599044baee0",
+      "commit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+      "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/science.json",
+      "rawSha256": "5b0877bc509a5827fa2b229d37915fac7ef39cbf81957467298fe6b9e26d49d8",
+      "ref": "refs/heads/railway/rrb-m02-reviewed-held-20270102",
+      "status": "selected-exact-alias"
+    },
+    {
+      "blob": "db069991a8cfdff99beec68e52b7b599044baee0",
+      "commit": "3d5ead22c8aa4e13cf6e908aad86f06c3a8c9bfb",
+      "path": "Drafts/Exam-Intake/Railway/rrb-level1-cbt-m02-reviewed-candidate-20270102/science.json",
+      "rawSha256": "5b0877bc509a5827fa2b229d37915fac7ef39cbf81957467298fe6b9e26d49d8",
+      "ref": "refs/pull/1140/head",
+      "status": "selected-exact-alias"
+    },
+    {
+      "blob": "abb2d310c304114e8de7b677ce4cb2bfd6a4c131",
+      "commit": "4a01eed97dc5693f87269e2d338d26265fbd39ac",
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-quant.json",
+      "rawSha256": "b3e76299f3c6687ded25567356d25628f8da5f3614304f9adc217b0da9986a6c",
+      "ref": "refs/heads/evidence/rrb-level1-m02-quant-20261230",
+      "status": "historical-exact-pin-review-candidate"
+    },
+    {
+      "blob": "e636c3df6152b17bbb8f393981686563296f9902",
+      "commit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/general-awareness.json",
+      "rawSha256": "07cac1e676cad938dfd79294806e5ae28a32bf730a72b3da7ca4a9ef1b17a92c",
+      "ref": "refs/heads/evidence/rrb-level1-m02-reviewed-20261230",
+      "status": "historical-exact-pin-review-candidate"
+    },
+    {
+      "blob": "64d912d31d0ebcf79eb162420af71bb39eacd658",
+      "commit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/quant.json",
+      "rawSha256": "3e908927c58256eb8a1459ac45fba3473e6edc1f90f05fca5761eee7ca4835c8",
+      "ref": "refs/heads/evidence/rrb-level1-m02-reviewed-20261230",
+      "status": "historical-exact-pin-review-candidate"
+    },
+    {
+      "blob": "5c3aaf6a2e64536782283b130875c216c0dd87c9",
+      "commit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/reasoning.json",
+      "rawSha256": "0e72e27ba66d1e0aad82cfd715b510883832221f6fc2fff7e35ef70f9f926e5e",
+      "ref": "refs/heads/evidence/rrb-level1-m02-reviewed-20261230",
+      "status": "historical-exact-pin-review-candidate"
+    },
+    {
+      "blob": "93c443716c801820fa2a4f4aa7e9bdf2507c8325",
+      "commit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/science.json",
+      "rawSha256": "a486ed57d262ca5e81d46404bdd608ddcfbc892d400c9902e00fd6164b122944",
+      "ref": "refs/heads/evidence/rrb-level1-m02-reviewed-20261230",
+      "status": "historical-exact-pin-review-candidate"
+    },
+    {
+      "blob": "6a3242b7da8e71dd9cf769def845ac4868c9c48d",
+      "commit": "d01c387bfbc2f9342f2d1e43d81a574ef10fc673",
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-mock02-general-awareness.json",
+      "rawSha256": "4fd2cc021dce3399f51a187aab4228a0e27ab73e054080ff152d858bb52d39a8",
+      "ref": "refs/heads/dot/evidence-rrb-level1-m02-ga-20261230",
+      "status": "historical-exact-pin-review-candidate"
+    }
+  ],
+  "historicalFiles": [
+    {
+      "blob": "abb2d310c304114e8de7b677ce4cb2bfd6a4c131",
+      "commit": "4a01eed97dc5693f87269e2d338d26265fbd39ac",
+      "localeRows": 50,
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-quant.json",
+      "rawSha256": "b3e76299f3c6687ded25567356d25628f8da5f3614304f9adc217b0da9986a6c",
+      "rowManifestSha256": "e20ac82fc5891a87b120dd539876d0b830693fd7f309ea0bd33d7f0011907065"
+    },
+    {
+      "blob": "e636c3df6152b17bbb8f393981686563296f9902",
+      "commit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "localeRows": 40,
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/general-awareness.json",
+      "rawSha256": "07cac1e676cad938dfd79294806e5ae28a32bf730a72b3da7ca4a9ef1b17a92c",
+      "rowManifestSha256": "bfbf8994a8c7f7528f42d9852062ce200ef5eac02907337fe17f2c4af5453536"
+    },
+    {
+      "blob": "64d912d31d0ebcf79eb162420af71bb39eacd658",
+      "commit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "localeRows": 50,
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/quant.json",
+      "rawSha256": "3e908927c58256eb8a1459ac45fba3473e6edc1f90f05fca5761eee7ca4835c8",
+      "rowManifestSha256": "57d29ab675ca693ee3cb5c34367250aa0ea1079dc43d25620811eefffb2644d7"
+    },
+    {
+      "blob": "5c3aaf6a2e64536782283b130875c216c0dd87c9",
+      "commit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "localeRows": 60,
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/reasoning.json",
+      "rawSha256": "0e72e27ba66d1e0aad82cfd715b510883832221f6fc2fff7e35ef70f9f926e5e",
+      "rowManifestSha256": "f562947aeb275a8a08d1ecdd26e8c877aa1d0eebcec8bc0f0b32d4e259ed806c"
+    },
+    {
+      "blob": "93c443716c801820fa2a4f4aa7e9bdf2507c8325",
+      "commit": "9211bc900e3e90a6bf8954713064fedca09746a8",
+      "localeRows": 50,
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-m02-reviewed/science.json",
+      "rawSha256": "a486ed57d262ca5e81d46404bdd608ddcfbc892d400c9902e00fd6164b122944",
+      "rowManifestSha256": "c8baa63d0a30db0fd3237e68cea5a2b96a921636d8db5e10f35715be83ab9cf7"
+    },
+    {
+      "blob": "6a3242b7da8e71dd9cf769def845ac4868c9c48d",
+      "commit": "d01c387bfbc2f9342f2d1e43d81a574ef10fc673",
+      "localeRows": 40,
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-mock02-general-awareness.json",
+      "rawSha256": "4fd2cc021dce3399f51a187aab4228a0e27ab73e054080ff152d858bb52d39a8",
+      "rowManifestSha256": "c5a77b41c71ed4805ca87393003dfe43f35bcfef5b3074b4fa88b62a1d7a49ee"
+    },
+    {
+      "blob": "31c5727bc40d8d905849c02c3c4c1974d1020b62",
+      "commit": "15be06949bcd100aa0c591ccf5f64989d3a43084",
+      "localeRows": 60,
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-mock02-reasoning.json",
+      "rawSha256": "30db53a79b23d62134decd315734d7ab48aade7b88a163ddbe87b4c4b052527c",
+      "rowManifestSha256": "ab6907fca611321b3215a2281d1c895e04f0eae5fe643a8be521a7a69bd1a74b"
+    },
+    {
+      "blob": "eb6e1f847fa84522a956ec578b72f7aa8841e956",
+      "commit": "04035a8a4e0784540eaf8ccb441b042b9afee0c5",
+      "localeRows": 50,
+      "path": "evidence/railway/2026-12-30/rrb-level1-cbt-mock02-science.json",
+      "rawSha256": "c93988854baefe39ee70216d9d9adb96e507539ff73653a3f357883ae7cf081f",
+      "rowManifestSha256": "cf80f04a75b2ca35913c74245b0cb867f2a245b9695a77721c459d92ca0511b2"
+    }
+  ],
+  "independentAdmissionApprovedCount": 0,
+  "matchCounts": {
+    "blocked_distinct_or_cross_locale": 16,
+    "historical_same_language_review_candidate_NOT_AUTHORIZED": 800,
+    "selected_exact_self_alias": 1010,
+    "selected_paired_options_alias": 20
+  },
+  "mechanicalShapeEligibleCount": 16,
+  "rawDiagnosticContentSeal": "13ce425adc629c6163db3a8979f97672912599027b67c9a4018ae16d0f7f357d",
+  "rawReceiptFileSha256": "eae9ee3baef510be4561de67ac5a661fd3b117b59ecab857d9c7f448d880c89a",
+  "refs": 2555,
+  "remainingGates": [
+    "Full public reference corpus raw authenticated acquisition and parser coverage; scoped path inventory does not prove no unscoped alias or distinct duplicate.",
+    "Owner-reviewed, independently authenticated immutable raw source/locale pair registry and optional policy decision; no receipt provided.",
+    "Canonical production integration with independent review; no release authorization."
+  ],
+  "scope": "All advertised ref SHAs before/after, raw authenticated selected M02 files and eight exact old evidence paths only; NOT full corpus enumeration or owner approval",
+  "snapshotSha256": "7f2d15710eb0a6e4f523480bbaee132510c7fbe39fb66ca80bdf8f36e55ea019",
+  "status": "HELD_NOT_RELEASE",
+  "strictDefault": "all historical opposite-locale matches block; no optional policy enabled",
+  "summarySha256": "dcb03454070978ddd60fb150cda0c1b121e9e5d969ee2b45077bc7bc84862ff2"
+}
