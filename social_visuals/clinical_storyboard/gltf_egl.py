@@ -75,18 +75,24 @@ out vec3 vN,vW;out vec2 vUV;out vec4 vShadow;
 void main(){vec4 p=uModel*vec4(in_pos,1);vN=normalize(transpose(inverse(mat3(uModel)))*in_norm);vW=p.xyz;vUV=in_uv;vShadow=uLightP*p;gl_Position=uVP*p;}'''
 FS='''#version 330
 in vec3 vN,vW;in vec2 vUV;in vec4 vShadow;
-uniform sampler2D uTex;uniform sampler2DShadow uShadow;uniform vec4 uBase;uniform vec3 uEye,uL;uniform float uRough;uniform int uAlpha;
+uniform sampler2D uTex,uNormal;uniform int uHasNormal;uniform sampler2DShadow uShadow;uniform vec4 uBase;uniform vec3 uEye,uL;uniform float uRough;uniform int uAlpha;
 out vec4 frag;
 void main(){vec4 tx=texture(uTex,vUV);float alpha=tx.a*uBase.a;if(uAlpha==1&&alpha<.30)discard;
  vec3 albedo=pow(max(tx.rgb,vec3(.0001)),vec3(2.2))*uBase.rgb;
- vec3 N=normalize(vN),L=normalize(uL);float dif=max(dot(N,L),0),fill=max(dot(N,normalize(vec3(.65,.45,-.5))),0);
+ vec3 N=normalize(vN),L=normalize(uL);
+ if(uHasNormal==1){
+ vec3 Q1=dFdx(vW),Q2=dFdy(vW);vec2 st1=dFdx(vUV),st2=dFdy(vUV);
+ vec3 T=Q1*st2.y-Q2*st1.y;vec3 B=-Q1*st2.x+Q2*st1.x;
+ if(length(T)>.00001&&length(B)>.00001){T=normalize(T);B=normalize(B);vec3 n=texture(uNormal,vUV).xyz*2.-1.;N=normalize(mat3(T,B,N)*n);}
+ }
+ float dif=max(dot(N,L),0),fill=max(dot(N,normalize(vec3(.65,.45,-.5))),0);
  vec3 sh=vShadow.xyz/vShadow.w*.5+.5;float shadow=1.;
  if(sh.x>0&&sh.x<1&&sh.y>0&&sh.y<1&&sh.z>0&&sh.z<1){
   shadow=0.;for(int i=-1;i<=1;i++)for(int j=-1;j<=1;j++)
    shadow+=texture(uShadow,vec3(sh.xy+vec2(i,j)/1024.,sh.z-.0025))/9.;
  }
  vec3 H=normalize(L+normalize(uEye-vW));float spec=pow(max(dot(N,H),0),mix(60.,9.,uRough))*.11*shadow;
- vec3 lin=albedo*(.24+.79*dif*(.20+.80*shadow)+.18*fill)+vec3(spec);
+ vec3 lin=albedo*(.18+.83*dif*(.17+.83*shadow)+.22*fill)+vec3(spec);
  frag=vec4(pow(clamp(lin,0.,1.),vec3(1./2.2)),uAlpha==1?clamp(alpha,0.,1.):1.);
 }'''
 DEPTH_VS='''#version 330
@@ -116,8 +122,8 @@ class Raster:
     idx=model.access(p['indices']).ravel().astype(np.int32);vbo=ctx.buffer(np.ascontiguousarray(np.column_stack([pos,norm,uv]),np.float32).tobytes(),dynamic=j is not None)
     ibo=ctx.buffer(idx.tobytes());vao=ctx.vertex_array(self.prog,[(vbo,'3f 3f 2f','in_pos','in_norm','in_uv')],ibo,index_element_size=4)
     dvao=ctx.vertex_array(self.dep,[(vbo,'3f 12x 2f','in_pos','in_uv')],ibo,index_element_size=4)
-    mat=model.d['materials'][p['material']] if 'material'in p else {};pbr=mat.get('pbrMetallicRoughness',{});tid=pbr.get('baseColorTexture',{}).get('index')
-    self.items.append(dict(node=node_id,skin=n.get('skin'),pos=pos,norm=norm,uv=uv,j=j,weights=weights,vbo=vbo,vao=vao,dvao=dvao,tex=self.textures[tid] if tid is not None else self.white,base=pbr.get('baseColorFactor',[1,1,1,1]),alpha=1 if mat.get('alphaMode')in ('BLEND','MASK') else 0,rough=pbr.get('roughnessFactor',.5)))
+    mat=model.d['materials'][p['material']] if 'material'in p else {};pbr=mat.get('pbrMetallicRoughness',{});tid=pbr.get('baseColorTexture',{}).get('index');nt=mat.get('normalTexture',{}).get('index')
+    self.items.append(dict(node=node_id,skin=n.get('skin'),pos=pos,norm=norm,uv=uv,j=j,weights=weights,vbo=vbo,vao=vao,dvao=dvao,tex=self.textures[tid] if tid is not None else self.white,normal_tex=self.textures[nt] if nt is not None else None,base=pbr.get('baseColorFactor',[1,1,1,1]),alpha=1 if mat.get('alphaMode')in ('BLEND','MASK') else 0,rough=pbr.get('roughnessFactor',.5)))
   ctx.enable(moderngl.DEPTH_TEST|moderngl.BLEND);ctx.blend_func=moderngl.SRC_ALPHA,moderngl.ONE_MINUS_SRC_ALPHA
   self.light=np.array([-2.8,4.6,3.2],np.float32);self.lightp=orthographic(3.7,.1,10)@lookat(self.light,np.array([0,1,0],np.float32))
  def render(self,t):
@@ -139,11 +145,11 @@ class Raster:
   self.fbo.use();self.ctx.viewport=(0,0,self.w,self.h);self.fbo.clear(.72,.78,.75,1,depth=1)
   self.prog['uVP'].write(mbytes(vp));self.prog['uLightP'].write(mbytes(self.lightp));self.prog['uEye'].value=tuple(cam[:3,3]);self.prog['uL'].value=tuple(unit(self.light));self.shadow.use(1);self.prog['uShadow'].value=1
   for a in sorted(self.items,key=lambda a:a['alpha']):
-   self.prog['uModel'].write(mbytes(a['M']));self.prog['uBase'].value=tuple(a['base']);self.prog['uAlpha'].value=a['alpha'];self.prog['uRough'].value=a['rough'];a['tex'].use(0);self.prog['uTex'].value=0;a['vao'].render()
+   self.prog['uModel'].write(mbytes(a['M']));self.prog['uBase'].value=tuple(a['base']);self.prog['uAlpha'].value=a['alpha'];self.prog['uRough'].value=a['rough'];a['tex'].use(0);self.prog['uTex'].value=0;self.prog['uHasNormal'].value=int(a['normal_tex'] is not None);(a['normal_tex'] if a['normal_tex'] is not None else self.white).use(2);self.prog['uNormal'].value=2;a['vao'].render()
   raw=self.fbo.read(components=3,alignment=1);return Image.frombytes('RGB',(self.w,self.h),raw).transpose(Image.Transpose.FLIP_TOP_BOTTOM)
 def main():
  asset=Path(sys.argv[1]);out=Path(sys.argv[2]);w=int(sys.argv[3]);n=int(sys.argv[4]);step=float(sys.argv[5]) if len(sys.argv)>5 else 1/24
- if w not in (360,540,720,1080) or not 2<=n<=240 or not math.isfinite(step) or not 0<step<=1:raise ValueError('bounded offline proof settings')
+ if w not in (360,540,720,1080) or not 2<=n<=360 or not math.isfinite(step) or not 0<step<=1:raise ValueError('bounded offline proof settings')
  out.mkdir(exist_ok=False,parents=True);load=time.monotonic();r=Raster(GLB(asset),w);load=time.monotonic()-load
  times=[];hashes=[]
  for i in range(n):
