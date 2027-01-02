@@ -1,20 +1,20 @@
 [
   {
     "id": "rrb:level1-cbt-m06-g01",
-    "text": "Which Article of the Constitution allows a person to move the Supreme Court directly to enforce Fundamental Rights?",
+    "text": "Article 350A of the Constitution asks states and local authorities to endeavour to provide which educational facility?",
     "options": [
-      "Article 226",
-      "Article 131",
-      "Article 143",
-      "Article 32"
+      "Free university education for everyone",
+      "Compulsory English instruction in all schools",
+      "Military training for all children",
+      "Primary-stage mother-tongue instruction for children from linguistic minorities"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. High Court writ jurisdiction.\n\nB. Incorrect. Original jurisdiction in certain disputes.\n\nC. Incorrect. Presidential reference for the Supreme Court's opinion.\n\nD. Correct. Article 32 guarantees access to the Supreme Court to enforce Fundamental Rights.",
+    "rationale": "A. Incorrect. It does not mandate free university education.\n\nB. Incorrect. It concerns mother tongues, not compulsory English.\n\nC. Incorrect. Military training is not covered by this directive.\n\nD. Correct. Article 350A concerns facilities for instruction in the mother tongue at primary stage for linguistic minorities.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
     "topicId": "polity",
-    "objective": "Which Article of the Constitution allows a person to move the Supreme Court directly to enforce Fundamental Rights?",
-    "difficulty": "easy",
+    "objective": "Identify constitutional directive on mother tongue primary instruction for minority children",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -23,30 +23,30 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=49; draft; final source and all-ref uniqueness review pending."
+      "reference": "Constitution of India, Article 350A: https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=467."
     },
     "optionRationales": [
-      "High Court writ jurisdiction.",
-      "Original jurisdiction in certain disputes.",
-      "Presidential reference for the Supreme Court's opinion.",
-      "Article 32 guarantees access to the Supreme Court to enforce Fundamental Rights."
+      "It does not mandate free university education.",
+      "It concerns mother tongues, not compulsory English.",
+      "Military training is not covered by this directive.",
+      "Article 350A concerns facilities for instruction in the mother tongue at primary stage for linguistic minorities."
     ],
     "translations": {
       "hi": {
-        "text": "मूल अधिकारों के प्रवर्तन के लिए सीधे सर्वोच्च न्यायालय जाने का अधिकार किस अनुच्छेद में है?",
+        "text": "संविधान का अनुच्छेद 350A राज्यों और स्थानीय प्राधिकारियों से किस शैक्षिक सुविधा का प्रयास करने को कहता है?",
         "options": [
-          "अनुच्छेद 226",
-          "अनुच्छेद 131",
-          "अनुच्छेद 143",
-          "अनुच्छेद 32"
+          "सभी को निःशुल्क विश्वविद्यालय शिक्षा",
+          "सभी विद्यालयों में अनिवार्य अंग्रेजी शिक्षा",
+          "सभी बच्चों को सैन्य प्रशिक्षण",
+          "भाषायी अल्पसंख्यक बच्चों को प्राथमिक स्तर पर मातृभाषा में शिक्षा"
         ],
         "optionRationales": [
-          "उच्च न्यायालय की रिट अधिकारिता।",
-          "कुछ विवादों में मूल अधिकारिता।",
-          "राष्ट्रपति द्वारा सर्वोच्च न्यायालय से परामर्श।",
-          "अनुच्छेद 32 मूल अधिकारों के प्रवर्तन के लिए सर्वोच्च न्यायालय जाने का अधिकार देता है।"
+          "यह निःशुल्क विश्वविद्यालय शिक्षा अनिवार्य नहीं करता।",
+          "यह मातृभाषाओं से संबंधित है, अनिवार्य अंग्रेजी से नहीं।",
+          "इस निर्देश में सैन्य प्रशिक्षण नहीं है।",
+          "अनुच्छेद 350A भाषायी अल्पसंख्यकों के बच्चों को प्राथमिक स्तर पर मातृभाषा में शिक्षा की सुविधा से संबंधित है।"
         ],
-        "rationale": "A. गलत। उच्च न्यायालय की रिट अधिकारिता।\n\nB. गलत। कुछ विवादों में मूल अधिकारिता।\n\nC. गलत। राष्ट्रपति द्वारा सर्वोच्च न्यायालय से परामर्श।\n\nD. सही। अनुच्छेद 32 मूल अधिकारों के प्रवर्तन के लिए सर्वोच्च न्यायालय जाने का अधिकार देता है।"
+        "rationale": "A. गलत। यह निःशुल्क विश्वविद्यालय शिक्षा अनिवार्य नहीं करता।\n\nB. गलत। यह मातृभाषाओं से संबंधित है, अनिवार्य अंग्रेजी से नहीं।\n\nC. गलत। इस निर्देश में सैन्य प्रशिक्षण नहीं है।\n\nD. सही। अनुच्छेद 350A भाषायी अल्पसंख्यकों के बच्चों को प्राथमिक स्तर पर मातृभाषा में शिक्षा की सुविधा से संबंधित है।"
       }
     }
   },
@@ -154,20 +154,20 @@
   },
   {
     "id": "rrb:level1-cbt-m06-g04",
-    "text": "The Fundamental Duties were inserted into the Constitution by which amendment?",
+    "text": "Under Article 243J, which body may make a law providing for maintenance and auditing of Panchayat accounts?",
     "options": [
-      "44th",
-      "42nd",
-      "61st",
-      "86th"
+      "Election Commission of India",
+      "State Legislature",
+      "Union Public Service Commission",
+      "Supreme Court"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Later constitutional changes.\n\nB. Correct. The 42nd Amendment Act, 1976 inserted Part IVA.\n\nC. Incorrect. Lowered the voting age.\n\nD. Incorrect. Later added a duty relating to children's education.",
+    "rationale": "A. Incorrect. The Election Commission does not enact such state laws.\n\nB. Correct. Article 243J explicitly assigns this lawmaking power to the State Legislature.\n\nC. Incorrect. UPSC concerns recruitment and related matters.\n\nD. Incorrect. The Supreme Court is a judicial body; the article names the state legislature.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
     "topicId": "polity",
-    "objective": "The Fundamental Duties were inserted into the Constitution by which amendment?",
-    "difficulty": "easy",
+    "objective": "Identify state legislature's constitutional role in Panchayat account audit",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -176,49 +176,49 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf Part IVA amendment footnote; draft; final source and all-ref uniqueness review pending."
+      "reference": "Constitution of India, Article 243J: https://www.legislative.gov.in/static/uploads/2025/07/88cca69e868e50b217f855be2fb8bdba.pdf#page=155."
     },
     "optionRationales": [
-      "Later constitutional changes.",
-      "The 42nd Amendment Act, 1976 inserted Part IVA.",
-      "Lowered the voting age.",
-      "Later added a duty relating to children's education."
+      "The Election Commission does not enact such state laws.",
+      "Article 243J explicitly assigns this lawmaking power to the State Legislature.",
+      "UPSC concerns recruitment and related matters.",
+      "The Supreme Court is a judicial body; the article names the state legislature."
     ],
     "translations": {
       "hi": {
-        "text": "संविधान में मूल कर्तव्य किस संशोधन द्वारा जोड़े गए?",
+        "text": "अनुच्छेद 243J के अनुसार पंचायतों के लेखों के रखरखाव और उनकी लेखापरीक्षा के लिए कौन-सा निकाय विधि बना सकता है?",
         "options": [
-          "44वाँ",
-          "42वाँ",
-          "61वाँ",
-          "86वाँ"
+          "भारत निर्वाचन आयोग",
+          "राज्य विधानमंडल",
+          "संघ लोक सेवा आयोग",
+          "उच्चतम न्यायालय"
         ],
         "optionRationales": [
-          "बाद के संवैधानिक परिवर्तन।",
-          "42वें संशोधन अधिनियम, 1976 द्वारा भाग IVA जोड़ा गया।",
-          "मतदान की आयु कम की।",
-          "बाद में बच्चों की शिक्षा संबंधी कर्तव्य जोड़ा।"
+          "निर्वाचन आयोग ऐसी राज्य विधियाँ नहीं बनाता।",
+          "अनुच्छेद 243J स्पष्ट रूप से राज्य विधानमंडल को यह विधि बनाने की शक्ति देता है।",
+          "UPSC भर्ती और संबंधित विषयों से जुड़ा है।",
+          "उच्चतम न्यायालय न्यायिक निकाय है; अनुच्छेद में राज्य विधानमंडल का उल्लेख है।"
         ],
-        "rationale": "A. गलत। बाद के संवैधानिक परिवर्तन।\n\nB. सही। 42वें संशोधन अधिनियम, 1976 द्वारा भाग IVA जोड़ा गया।\n\nC. गलत। मतदान की आयु कम की।\n\nD. गलत। बाद में बच्चों की शिक्षा संबंधी कर्तव्य जोड़ा।"
+        "rationale": "A. गलत। निर्वाचन आयोग ऐसी राज्य विधियाँ नहीं बनाता।\n\nB. सही। अनुच्छेद 243J स्पष्ट रूप से राज्य विधानमंडल को यह विधि बनाने की शक्ति देता है।\n\nC. गलत। UPSC भर्ती और संबंधित विषयों से जुड़ा है।\n\nD. गलत। उच्चतम न्यायालय न्यायिक निकाय है; अनुच्छेद में राज्य विधानमंडल का उल्लेख है।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-g05",
-    "text": "Who founded the Brahmo Samaj in 1828?",
+    "text": "UNESCO's description of Nalanda Mahavihara identifies viharas among the surviving structures. What function did these buildings serve in this institution?",
     "options": [
-      "Raja Ram Mohan Roy",
-      "Dayananda Saraswati",
-      "Swami Vivekananda",
-      "Jyotirao Phule"
+      "Residential and educational facilities",
+      "Military fortifications",
+      "Sea-port warehouses",
+      "Industrial smelting furnaces"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Founded Brahmo Samaj in 1828.\n\nB. Incorrect. Founded Arya Samaj.\n\nC. Incorrect. Founded Ramakrishna Mission.\n\nD. Incorrect. Founded Satyashodhak Samaj.",
+    "rationale": "A. Correct. The site is a monastic and scholastic establishment, with viharas used for residence and education.\n\nB. Incorrect. Its viharas were not military fortifications.\n\nC. Incorrect. Nalanda was inland and the buildings were not port warehouses.\n\nD. Incorrect. These structures were not furnaces.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
-    "topicId": "modern-history",
-    "objective": "Who founded the Brahmo Samaj in 1828?",
-    "difficulty": "easy",
+    "topicId": "history",
+    "objective": "Interpret archaeological educational function of viharas at Nalanda Mahavihara",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -227,49 +227,49 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "https://www.indianembassyrome.gov.in/page/know-your-india/; draft; final source and all-ref uniqueness review pending."
+      "reference": "UNESCO World Heritage Centre, Archaeological Site of Nalanda Mahavihara: https://whc.unesco.org/en/list/1502/."
     },
     "optionRationales": [
-      "Founded Brahmo Samaj in 1828.",
-      "Founded Arya Samaj.",
-      "Founded Ramakrishna Mission.",
-      "Founded Satyashodhak Samaj."
+      "The site is a monastic and scholastic establishment, with viharas used for residence and education.",
+      "Its viharas were not military fortifications.",
+      "Nalanda was inland and the buildings were not port warehouses.",
+      "These structures were not furnaces."
     ],
     "translations": {
       "hi": {
-        "text": "1828 में ब्रह्म समाज की स्थापना किसने की?",
+        "text": "UNESCO के नालंदा महाविहार के विवरण में शेष संरचनाओं में विहारों का उल्लेख है। इस संस्थान में इनका क्या कार्य था?",
         "options": [
-          "राजा राममोहन राय",
-          "दयानंद सरस्वती",
-          "स्वामी विवेकानंद",
-          "ज्योतिराव फुले"
+          "आवासीय और शैक्षिक सुविधाएँ",
+          "सैन्य किलेबंदी",
+          "समुद्री बंदरगाह के गोदाम",
+          "औद्योगिक धातु गलाने की भट्टियाँ"
         ],
         "optionRationales": [
-          "1828 में ब्रह्म समाज की स्थापना की।",
-          "आर्य समाज की स्थापना की।",
-          "रामकृष्ण मिशन की स्थापना की।",
-          "सत्यशोधक समाज की स्थापना की।"
+          "यह मठवासी और शैक्षिक संस्थान था; विहार आवास और शिक्षा के लिए उपयोग होते थे।",
+          "इसके विहार सैन्य किलेबंदी नहीं थे।",
+          "नालंदा अंतर्देशीय था और ये बंदरगाह के गोदाम नहीं थे।",
+          "ये संरचनाएँ भट्टियाँ नहीं थीं।"
         ],
-        "rationale": "A. सही। 1828 में ब्रह्म समाज की स्थापना की।\n\nB. गलत। आर्य समाज की स्थापना की।\n\nC. गलत। रामकृष्ण मिशन की स्थापना की।\n\nD. गलत। सत्यशोधक समाज की स्थापना की।"
+        "rationale": "A. सही। यह मठवासी और शैक्षिक संस्थान था; विहार आवास और शिक्षा के लिए उपयोग होते थे।\n\nB. गलत। इसके विहार सैन्य किलेबंदी नहीं थे।\n\nC. गलत। नालंदा अंतर्देशीय था और ये बंदरगाह के गोदाम नहीं थे।\n\nD. गलत। ये संरचनाएँ भट्टियाँ नहीं थीं।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-g06",
-    "text": "The Jallianwala Bagh massacre took place in which city?",
+    "text": "The Ancient Buddhist Site of Sarnath, inscribed on the World Heritage List in 2026, consists of the archaeological remains and which separately named stupa component?",
     "options": [
-      "Lahore",
-      "Ludhiana",
-      "Delhi",
-      "Amritsar"
+      "Shanti Stupa at Leh",
+      "Sanchi Great Stupa",
+      "Amaravati Stupa",
+      "Chaukhandi Stupa"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Lahore is not the location.\n\nB. Incorrect. Ludhiana is not the location.\n\nC. Incorrect. Delhi is not the location.\n\nD. Correct. The memorial is located in Amritsar, Punjab.",
+    "rationale": "A. Incorrect. The Leh stupa is elsewhere.\n\nB. Incorrect. Sanchi is a separate heritage site.\n\nC. Incorrect. Amaravati is not one of the two components.\n\nD. Correct. UNESCO identifies Chaukhandi Stupa and the Archaeological Remains of Sarnath as the two parts of the serial property.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
-    "topicId": "modern-history",
-    "objective": "The Jallianwala Bagh massacre took place in which city?",
-    "difficulty": "easy",
+    "topicId": "current-affairs-culture",
+    "objective": "Identify component of Sarnath UNESCO property inscribed in 2026",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -278,49 +278,49 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "https://amritsar.nic.in/tourist-place/jallian-wala-bagh/; draft; final source and all-ref uniqueness review pending."
+      "reference": "UNESCO Ancient Buddhist Site of Sarnath: https://whc.unesco.org/en/list/927/; Ministry of Culture Year End Review 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351088&lang=1&reg=48."
     },
     "optionRationales": [
-      "Lahore is not the location.",
-      "Ludhiana is not the location.",
-      "Delhi is not the location.",
-      "The memorial is located in Amritsar, Punjab."
+      "The Leh stupa is elsewhere.",
+      "Sanchi is a separate heritage site.",
+      "Amaravati is not one of the two components.",
+      "UNESCO identifies Chaukhandi Stupa and the Archaeological Remains of Sarnath as the two parts of the serial property."
     ],
     "translations": {
       "hi": {
-        "text": "जलियाँवाला बाग हत्याकांड किस शहर में हुआ था?",
+        "text": "2026 में विश्व धरोहर सूची में शामिल प्राचीन बौद्ध स्थल सारनाथ में पुरातात्विक अवशेषों के साथ अलग से नामित कौन-सा स्तूप घटक है?",
         "options": [
-          "लाहौर",
-          "लुधियाना",
-          "दिल्ली",
-          "अमृतसर"
+          "लेह का शांति स्तूप",
+          "साँची का महान स्तूप",
+          "अमरावती स्तूप",
+          "चौखंडी स्तूप"
         ],
         "optionRationales": [
-          "लाहौर में नहीं।",
-          "लुधियाना में नहीं।",
-          "दिल्ली में नहीं।",
-          "स्मारक पंजाब के अमृतसर में है।"
+          "लेह का स्तूप अलग स्थान पर है।",
+          "साँची अलग धरोहर स्थल है।",
+          "अमरावती इन दोनों घटकों में नहीं है।",
+          "UNESCO के अनुसार चौखंडी स्तूप और सारनाथ के पुरातात्विक अवशेष इस क्रमिक संपत्ति के दो भाग हैं।"
         ],
-        "rationale": "A. गलत। लाहौर में नहीं।\n\nB. गलत। लुधियाना में नहीं।\n\nC. गलत। दिल्ली में नहीं।\n\nD. सही। स्मारक पंजाब के अमृतसर में है।"
+        "rationale": "A. गलत। लेह का स्तूप अलग स्थान पर है।\n\nB. गलत। साँची अलग धरोहर स्थल है।\n\nC. गलत। अमरावती इन दोनों घटकों में नहीं है।\n\nD. सही। UNESCO के अनुसार चौखंडी स्तूप और सारनाथ के पुरातात्विक अवशेष इस क्रमिक संपत्ति के दो भाग हैं।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-g07",
-    "text": "Which Gupta ruler is associated with the Allahabad Pillar inscription composed by Harishena?",
+    "text": "The Culture Ministry's 2026 review mentions a planned museum and protective shed under the DESH scheme at which archaeological site?",
     "options": [
-      "Chandragupta I",
-      "Skandagupta",
-      "Samudragupta",
-      "Kumaragupta"
+      "Sanchi",
+      "Sarnath",
+      "Lothal",
+      "Hampi"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Preceded Samudragupta.\n\nB. Incorrect. A later Gupta ruler.\n\nC. Correct. The inscription praises Samudragupta.\n\nD. Incorrect. A later Gupta ruler.",
+    "rationale": "A. Incorrect. Sanchi is not the site specified for this project.\n\nB. Incorrect. Sarnath's World Heritage inscription is a separate initiative.\n\nC. Correct. The review describes contractor selection for Lothal, including museum and protective shed.\n\nD. Incorrect. Hampi is mentioned separately for CSR-backed conservation.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
-    "topicId": "ancient-history",
-    "objective": "Which Gupta ruler is associated with the Allahabad Pillar inscription composed by Harishena?",
-    "difficulty": "easy",
+    "topicId": "current-affairs-culture",
+    "objective": "Recognise heritage conservation project selection under DESH scheme",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -329,48 +329,48 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "https://bharatshri.asi.gov.in/gallery?lang=en; draft; final source and all-ref uniqueness review pending."
+      "reference": "PIB Ministry of Culture Year End Review 2026, DESH Scheme & Monument Conservation: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351088&lang=1&reg=48."
     },
     "optionRationales": [
-      "Preceded Samudragupta.",
-      "A later Gupta ruler.",
-      "The inscription praises Samudragupta.",
-      "A later Gupta ruler."
+      "Sanchi is not the site specified for this project.",
+      "Sarnath's World Heritage inscription is a separate initiative.",
+      "The review describes contractor selection for Lothal, including museum and protective shed.",
+      "Hampi is mentioned separately for CSR-backed conservation."
     ],
     "translations": {
       "hi": {
-        "text": "हरिषेण द्वारा रचित प्रयाग स्तंभ अभिलेख किस गुप्त शासक से संबंधित है?",
+        "text": "संस्कृति मंत्रालय की 2026 समीक्षा में DESH योजना के तहत किस पुरातात्विक स्थल पर प्रस्तावित संग्रहालय और सुरक्षात्मक शेड का उल्लेख है?",
         "options": [
-          "चंद्रगुप्त प्रथम",
-          "स्कंदगुप्त",
-          "समुद्रगुप्त",
-          "कुमारगुप्त"
+          "साँची",
+          "सारनाथ",
+          "लोथल",
+          "हम्पी"
         ],
         "optionRationales": [
-          "समुद्रगुप्त से पहले हुए।",
-          "बाद के गुप्त शासक।",
-          "अभिलेख समुद्रगुप्त की प्रशस्ति करता है।",
-          "बाद के गुप्त शासक।"
+          "साँची इस परियोजना के लिए निर्दिष्ट स्थल नहीं है।",
+          "सारनाथ की विश्व धरोहर सूची में प्रविष्टि एक अलग पहल है।",
+          "समीक्षा में लोथल के संग्रहालय और सुरक्षात्मक शेड सहित ठेकेदार चयन का उल्लेख है।",
+          "हम्पी का उल्लेख अलग CSR समर्थित संरक्षण के लिए है।"
         ],
-        "rationale": "A. गलत। समुद्रगुप्त से पहले हुए।\n\nB. गलत। बाद के गुप्त शासक।\n\nC. सही। अभिलेख समुद्रगुप्त की प्रशस्ति करता है।\n\nD. गलत। बाद के गुप्त शासक।"
+        "rationale": "A. गलत। साँची इस परियोजना के लिए निर्दिष्ट स्थल नहीं है।\n\nB. गलत। सारनाथ की विश्व धरोहर सूची में प्रविष्टि एक अलग पहल है।\n\nC. सही। समीक्षा में लोथल के संग्रहालय और सुरक्षात्मक शेड सहित ठेकेदार चयन का उल्लेख है।\n\nD. गलत। हम्पी का उल्लेख अलग CSR समर्थित संरक्षण के लिए है।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-g08",
-    "text": "Which is India's longest peninsular river?",
+    "text": "In a December 2026 parliamentary reply, Nagar Van Yojana was described as supporting what kind of projects?",
     "options": [
-      "Krishna",
-      "Narmada",
-      "Godavari",
-      "Kaveri"
+      "New deep-sea fishing harbours",
+      "Rural railway freight terminals",
+      "Green spaces and biodiversity in urban and peri-urban areas",
+      "Desert oil exploration wells"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Shorter than the Godavari.\n\nB. Incorrect. Shorter than the Godavari.\n\nC. Correct. The Godavari, about 1,465 km, is the longest peninsular river.\n\nD. Incorrect. Shorter than the Godavari.",
+    "rationale": "A. Incorrect. Fishing harbours are not the scheme's objective.\n\nB. Incorrect. Freight terminals fall outside its environmental purpose.\n\nC. Correct. The scheme aims to create urban green spaces, conserve local biodiversity and improve recreational access.\n\nD. Incorrect. Oil exploration is unrelated to Nagar Van.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
-    "topicId": "geography",
-    "objective": "Which is the largest of India's peninsular rivers by length?",
+    "topicId": "current-affairs-environment",
+    "objective": "Identify main intervention of Nagar Van Yojana in urban areas",
     "difficulty": "easy",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
@@ -380,30 +380,30 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "https://cwc.gov.in/sites/default/files/hydrological-data-unclassified-book-2021.pdf#page=66; draft; final source and all-ref uniqueness review pending."
+      "reference": "PIB MoEFCC parliamentary reply, 28 Dec 2026, Nagar Van Yojana: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355877&lang=1&reg=3."
     },
     "optionRationales": [
-      "Shorter than the Godavari.",
-      "Shorter than the Godavari.",
-      "The Godavari, about 1,465 km, is the longest peninsular river.",
-      "Shorter than the Godavari."
+      "Fishing harbours are not the scheme's objective.",
+      "Freight terminals fall outside its environmental purpose.",
+      "The scheme aims to create urban green spaces, conserve local biodiversity and improve recreational access.",
+      "Oil exploration is unrelated to Nagar Van."
     ],
     "translations": {
       "hi": {
-        "text": "भारत की सबसे लंबी प्रायद्वीपीय नदी कौन-सी है?",
+        "text": "दिसंबर 2026 के एक संसदीय उत्तर में नगर वन योजना को किस प्रकार की परियोजनाओं का समर्थन करने वाला बताया गया?",
         "options": [
-          "कृष्णा",
-          "नर्मदा",
-          "गोदावरी",
-          "कावेरी"
+          "नए गहरे समुद्र के मछली बंदरगाह",
+          "ग्रामीण रेलवे माल टर्मिनल",
+          "शहरी और शहर के आसपास के क्षेत्रों में हरित स्थान और जैव विविधता",
+          "मरुस्थल के तेल अन्वेषण कुएँ"
         ],
         "optionRationales": [
-          "गोदावरी से छोटी है।",
-          "गोदावरी से छोटी है।",
-          "लगभग 1,465 किमी लंबी गोदावरी सबसे लंबी प्रायद्वीपीय नदी है।",
-          "गोदावरी से छोटी है।"
+          "मछली बंदरगाह योजना का उद्देश्य नहीं हैं।",
+          "माल टर्मिनल इसके पर्यावरणीय उद्देश्य से बाहर हैं।",
+          "योजना का उद्देश्य शहरी हरित क्षेत्र बनाना, स्थानीय जैव विविधता का संरक्षण और मनोरंजन सुविधाएँ बढ़ाना है।",
+          "तेल अन्वेषण नगर वन से संबंधित नहीं है।"
         ],
-        "rationale": "A. गलत। गोदावरी से छोटी है।\n\nB. गलत। गोदावरी से छोटी है।\n\nC. सही। लगभग 1,465 किमी लंबी गोदावरी सबसे लंबी प्रायद्वीपीय नदी है।\n\nD. गलत। गोदावरी से छोटी है।"
+        "rationale": "A. गलत। मछली बंदरगाह योजना का उद्देश्य नहीं हैं।\n\nB. गलत। माल टर्मिनल इसके पर्यावरणीय उद्देश्य से बाहर हैं।\n\nC. सही। योजना का उद्देश्य शहरी हरित क्षेत्र बनाना, स्थानीय जैव विविधता का संरक्षण और मनोरंजन सुविधाएँ बढ़ाना है।\n\nD. गलत। तेल अन्वेषण नगर वन से संबंधित नहीं है।"
       }
     }
   },
@@ -613,20 +613,20 @@
   },
   {
     "id": "rrb:level1-cbt-m06-g13",
-    "text": "Which body in India issues most currency notes?",
+    "text": "Which initiative was reported to have sanctioned loans worth ₹1.05 lakh crore in the Ministry of Agriculture's 2026 review, exceeding its ₹1 lakh crore target?",
     "options": [
-      "State Bank of India",
-      "Ministry of Commerce",
-      "Reserve Bank of India",
-      "NITI Aayog"
+      "PM-KISAN",
+      "Mission for Aatmanirbharta in Pulses",
+      "Agriculture Infrastructure Fund",
+      "National Clean Air Programme"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. A commercial bank, not the note-issuing authority.\n\nB. Incorrect. Not responsible for issuing banknotes.\n\nC. Correct. RBI issues banknotes; one-rupee notes are issued by the government.\n\nD. Incorrect. A policy institution, not a note issuer.",
+    "rationale": "A. Incorrect. PM-KISAN is an income support programme, not the named loan milestone.\n\nB. Incorrect. The pulses mission is associated with area, output and productivity targets.\n\nC. Correct. The review attributes the loan sanction achievement to the Agriculture Infrastructure Fund.\n\nD. Incorrect. NCAP concerns air pollution.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
-    "topicId": "economy",
-    "objective": "Which body in India issues most currency notes?",
-    "difficulty": "easy",
+    "topicId": "current-affairs-economy",
+    "objective": "Identify infrastructure financing milestone from 2026 agriculture review",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -635,49 +635,49 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "https://www.rbi.org.in/commonperson/English/Scripts/FAQs.aspx?Id=3158; https://www.rbi.org.in/ScriptS/PublicationsView.aspx?id=23794; draft; final source and all-ref uniqueness review pending."
+      "reference": "PIB Department of Agriculture & Farmers Welfare year-end review 2026: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357872&lang=1&reg=1."
     },
     "optionRationales": [
-      "A commercial bank, not the note-issuing authority.",
-      "Not responsible for issuing banknotes.",
-      "RBI issues banknotes; one-rupee notes are issued by the government.",
-      "A policy institution, not a note issuer."
+      "PM-KISAN is an income support programme, not the named loan milestone.",
+      "The pulses mission is associated with area, output and productivity targets.",
+      "The review attributes the loan sanction achievement to the Agriculture Infrastructure Fund.",
+      "NCAP concerns air pollution."
     ],
     "translations": {
       "hi": {
-        "text": "भारत में अधिकांश मुद्रा नोट कौन जारी करता है?",
+        "text": "कृषि मंत्रालय की 2026 समीक्षा में किस पहल के अंतर्गत ₹1.05 लाख करोड़ के ऋण स्वीकृत होने की बात कही गई, जो ₹1 लाख करोड़ के लक्ष्य से अधिक था?",
         "options": [
-          "भारतीय स्टेट बैंक",
-          "वाणिज्य मंत्रालय",
-          "भारतीय रिजर्व बैंक",
-          "नीति आयोग"
+          "पीएम-किसान",
+          "दलहन आत्मनिर्भरता मिशन",
+          "कृषि अवसंरचना कोष",
+          "राष्ट्रीय स्वच्छ वायु कार्यक्रम"
         ],
         "optionRationales": [
-          "वाणिज्यिक बैंक, नोट जारी करने वाला प्राधिकारी नहीं।",
-          "बैंक नोट जारी नहीं करता।",
-          "RBI बैंक नोट जारी करता है; एक रुपये के नोट सरकार जारी करती है।",
-          "नीति संस्था, नोट जारी नहीं करती।"
+          "पीएम-किसान आय सहायता कार्यक्रम है, बताया गया ऋण लक्ष्य नहीं।",
+          "दलहन मिशन क्षेत्रफल, उत्पादन और उत्पादकता लक्ष्यों से जुड़ा है।",
+          "समीक्षा के अनुसार ऋण स्वीकृति की उपलब्धि कृषि अवसंरचना कोष की है।",
+          "NCAP वायु प्रदूषण से संबंधित है।"
         ],
-        "rationale": "A. गलत। वाणिज्यिक बैंक, नोट जारी करने वाला प्राधिकारी नहीं।\n\nB. गलत। बैंक नोट जारी नहीं करता।\n\nC. सही। RBI बैंक नोट जारी करता है; एक रुपये के नोट सरकार जारी करती है।\n\nD. गलत। नीति संस्था, नोट जारी नहीं करती।"
+        "rationale": "A. गलत। पीएम-किसान आय सहायता कार्यक्रम है, बताया गया ऋण लक्ष्य नहीं।\n\nB. गलत। दलहन मिशन क्षेत्रफल, उत्पादन और उत्पादकता लक्ष्यों से जुड़ा है।\n\nC. सही। समीक्षा के अनुसार ऋण स्वीकृति की उपलब्धि कृषि अवसंरचना कोष की है।\n\nD. गलत। NCAP वायु प्रदूषण से संबंधित है।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-g14",
-    "text": "NITI Aayog replaced which earlier body in 2015?",
+    "text": "According to the Department of Drinking Water and Sanitation's year-end review posted on 1 January 2027, Jal Jeevan Mission 2.0 extends the mission until when?",
     "options": [
-      "Finance Commission",
-      "Planning Commission",
-      "Election Commission",
-      "Law Commission"
+      "March 2027",
+      "December 2028",
+      "December 2030",
+      "March 2035"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Has a separate constitutional role.\n\nB. Correct. NITI Aayog replaced the Planning Commission in January 2015.\n\nC. Incorrect. Administers elections.\n\nD. Incorrect. Advises on legal reforms.",
+    "rationale": "A. Incorrect. March 2027 is not the stated endpoint.\n\nB. Correct. The review states that the extended mission runs through December 2028.\n\nC. Incorrect. December 2030 is not the reported extension.\n\nD. Incorrect. March 2035 is beyond the stated period.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
-    "topicId": "economy",
-    "objective": "NITI Aayog replaced which earlier body in 2015?",
-    "difficulty": "easy",
+    "topicId": "current-affairs-economy",
+    "objective": "Identify extended deadline under Jal Jeevan Mission 2.0 per year-end review",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -686,30 +686,30 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "https://www.niti.gov.in/sites/default/files/2018-12/Niti_annual_report-2014-15.pdf#page=8; draft; final source and all-ref uniqueness review pending."
+      "reference": "PIB Department of Drinking Water and Sanitation year-end review, posted 1 Jan 2027: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358332&lang=2&reg=48."
     },
     "optionRationales": [
-      "Has a separate constitutional role.",
-      "NITI Aayog replaced the Planning Commission in January 2015.",
-      "Administers elections.",
-      "Advises on legal reforms."
+      "March 2027 is not the stated endpoint.",
+      "The review states that the extended mission runs through December 2028.",
+      "December 2030 is not the reported extension.",
+      "March 2035 is beyond the stated period."
     ],
     "translations": {
       "hi": {
-        "text": "2015 में नीति आयोग ने किस पूर्व संस्था का स्थान लिया?",
+        "text": "1 जनवरी 2027 को प्रकाशित पेयजल एवं स्वच्छता विभाग की वार्षिक समीक्षा के अनुसार जल जीवन मिशन 2.0 में मिशन को कब तक बढ़ाया गया है?",
         "options": [
-          "वित्त आयोग",
-          "योजना आयोग",
-          "निर्वाचन आयोग",
-          "विधि आयोग"
+          "मार्च 2027",
+          "दिसंबर 2028",
+          "दिसंबर 2030",
+          "मार्च 2035"
         ],
         "optionRationales": [
-          "अलग संवैधानिक भूमिका।",
-          "जनवरी 2015 में नीति आयोग ने योजना आयोग का स्थान लिया।",
-          "चुनाव कराता है।",
-          "कानून सुधार पर सलाह देता है।"
+          "मार्च 2027 बताया गया अंत नहीं है।",
+          "समीक्षा के अनुसार विस्तारित मिशन दिसंबर 2028 तक है।",
+          "दिसंबर 2030 सूचित विस्तार नहीं है।",
+          "मार्च 2035 बताई गई अवधि से आगे है।"
         ],
-        "rationale": "A. गलत। अलग संवैधानिक भूमिका।\n\nB. सही। जनवरी 2015 में नीति आयोग ने योजना आयोग का स्थान लिया।\n\nC. गलत। चुनाव कराता है।\n\nD. गलत। कानून सुधार पर सलाह देता है।"
+        "rationale": "A. गलत। मार्च 2027 बताया गया अंत नहीं है।\n\nB. सही। समीक्षा के अनुसार विस्तारित मिशन दिसंबर 2028 तक है।\n\nC. गलत। दिसंबर 2030 सूचित विस्तार नहीं है।\n\nD. गलत। मार्च 2035 बताई गई अवधि से आगे है।"
       }
     }
   },
@@ -766,20 +766,20 @@
   },
   {
     "id": "rrb:level1-cbt-m06-g16",
-    "text": "The Konkan Railway mainly links Maharashtra with Goa and which other state?",
+    "text": "The Ministry of Railways' 2026 year-end review mentions a newly announced freight corridor connecting Dankuni with which city in Gujarat?",
     "options": [
-      "Karnataka",
-      "Gujarat",
-      "Telangana",
-      "Tamil Nadu"
+      "Surat",
+      "Rajkot",
+      "Bhuj",
+      "Jamnagar"
     ],
     "answer": 0,
-    "rationale": "A. Correct. The corridor connects Maharashtra, Goa and Karnataka.\n\nB. Incorrect. Not among the three states on the line.\n\nC. Incorrect. Not on the corridor.\n\nD. Incorrect. Not among the three states on the line.",
+    "rationale": "A. Correct. The review names the Dankuni–Surat freight corridor.\n\nB. Incorrect. Rajkot is not its named western endpoint.\n\nC. Incorrect. Bhuj is not the announced endpoint.\n\nD. Incorrect. Jamnagar is not the stated endpoint.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
-    "topicId": "railway-static",
-    "objective": "The Konkan Railway mainly links Maharashtra with Goa and which other state?",
-    "difficulty": "easy",
+    "topicId": "current-affairs-rail",
+    "objective": "Identify endpoints of freight corridor announced in 2026",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -788,49 +788,49 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "https://konkanrailway.com/en/introduction; draft; final source and all-ref uniqueness review pending."
+      "reference": "PIB Ministry of Railways Year End Review 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355519&lang=1&reg=3."
     },
     "optionRationales": [
-      "The corridor connects Maharashtra, Goa and Karnataka.",
-      "Not among the three states on the line.",
-      "Not on the corridor.",
-      "Not among the three states on the line."
+      "The review names the Dankuni–Surat freight corridor.",
+      "Rajkot is not its named western endpoint.",
+      "Bhuj is not the announced endpoint.",
+      "Jamnagar is not the stated endpoint."
     ],
     "translations": {
       "hi": {
-        "text": "कोंकण रेलवे महाराष्ट्र और गोवा को किस अन्य राज्य से जोड़ती है?",
+        "text": "रेल मंत्रालय की 2026 वार्षिक समीक्षा में दानकुनी को गुजरात के किस शहर से जोड़ने वाले नए घोषित माल गलियारे का उल्लेख है?",
         "options": [
-          "कर्नाटक",
-          "गुजरात",
-          "तेलंगाना",
-          "तमिलनाडु"
+          "सूरत",
+          "राजकोट",
+          "भुज",
+          "जामनगर"
         ],
         "optionRationales": [
-          "गलियारा महाराष्ट्र, गोवा और कर्नाटक को जोड़ता है।",
-          "लाइन के तीन राज्यों में नहीं।",
-          "गलियारे पर नहीं।",
-          "लाइन के तीन राज्यों में नहीं।"
+          "समीक्षा में दानकुनी–सूरत माल गलियारे का नाम है।",
+          "राजकोट इसका नामित पश्चिमी छोर नहीं है।",
+          "भुज घोषित छोर नहीं है।",
+          "जामनगर बताया गया छोर नहीं है।"
         ],
-        "rationale": "A. सही। गलियारा महाराष्ट्र, गोवा और कर्नाटक को जोड़ता है।\n\nB. गलत। लाइन के तीन राज्यों में नहीं।\n\nC. गलत। गलियारे पर नहीं।\n\nD. गलत। लाइन के तीन राज्यों में नहीं।"
+        "rationale": "A. सही। समीक्षा में दानकुनी–सूरत माल गलियारे का नाम है।\n\nB. गलत। राजकोट इसका नामित पश्चिमी छोर नहीं है।\n\nC. गलत। भुज घोषित छोर नहीं है।\n\nD. गलत। जामनगर बताया गया छोर नहीं है।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-g17",
-    "text": "Mohiniyattam is a classical dance of which state?",
+    "text": "In October 2026, the National Culture Fund and Archaeological Survey of India signed a tripartite agreement with which organisation for CSR-supported conservation at Hampi, Taj Mahal and Bekal Fort?",
     "options": [
-      "Manipur",
-      "Odisha",
-      "Assam",
-      "Kerala"
+      "National Highways Authority of India",
+      "Indian Space Research Organisation",
+      "Food Corporation of India",
+      "Hindustan Aeronautics Limited"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Associated with Manipuri.\n\nB. Incorrect. Associated with Odissi.\n\nC. Incorrect. Associated with Sattriya.\n\nD. Correct. Mohiniyattam developed in Kerala.",
+    "rationale": "A. Incorrect. NHAI is not the organisation named.\n\nB. Incorrect. ISRO is not the party listed in this agreement.\n\nC. Incorrect. FCI is not the party listed.\n\nD. Correct. The ministry's review identifies HAL as the third party.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
-    "topicId": "culture",
-    "objective": "Mohiniyattam is a classical dance of which state?",
-    "difficulty": "easy",
+    "topicId": "current-affairs-culture",
+    "objective": "Identify organisation participating in 2026 heritage conservation agreement",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -839,30 +839,30 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "https://fsi.mea.gov.in/images/pdf/India-ChinaEncyclopedia_Vol-2.pdf#page=139; draft; final source and all-ref uniqueness review pending."
+      "reference": "PIB Ministry of Culture Year End Review 2026, Public-Private Partnerships and Visitor Amenities: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351088&lang=1&reg=48."
     },
     "optionRationales": [
-      "Associated with Manipuri.",
-      "Associated with Odissi.",
-      "Associated with Sattriya.",
-      "Mohiniyattam developed in Kerala."
+      "NHAI is not the organisation named.",
+      "ISRO is not the party listed in this agreement.",
+      "FCI is not the party listed.",
+      "The ministry's review identifies HAL as the third party."
     ],
     "translations": {
       "hi": {
-        "text": "मोहिनीअट्टम किस राज्य का शास्त्रीय नृत्य है?",
+        "text": "अक्टूबर 2026 में राष्ट्रीय संस्कृति निधि और भारतीय पुरातत्व सर्वेक्षण ने हम्पी, ताजमहल और बेकल किले में CSR समर्थित संरक्षण के लिए किस संस्था के साथ त्रिपक्षीय समझौता किया?",
         "options": [
-          "मणिपुर",
-          "ओडिशा",
-          "असम",
-          "केरल"
+          "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण",
+          "भारतीय अंतरिक्ष अनुसंधान संगठन",
+          "भारतीय खाद्य निगम",
+          "हिंदुस्तान एयरोनॉटिक्स लिमिटेड"
         ],
         "optionRationales": [
-          "मणिपुरी नृत्य से जुड़ा।",
-          "ओडिसी से जुड़ा।",
-          "सत्त्रिया से जुड़ा।",
-          "मोहिनीअट्टम केरल में विकसित हुआ।"
+          "NHAI नामित संस्था नहीं है।",
+          "ISRO इस समझौते में सूचीबद्ध संस्था नहीं है।",
+          "FCI सूचीबद्ध संस्था नहीं है।",
+          "मंत्रालय की समीक्षा में HAL को तीसरी संस्था बताया गया है।"
         ],
-        "rationale": "A. गलत। मणिपुरी नृत्य से जुड़ा।\n\nB. गलत। ओडिसी से जुड़ा।\n\nC. गलत। सत्त्रिया से जुड़ा।\n\nD. सही। मोहिनीअट्टम केरल में विकसित हुआ।"
+        "rationale": "A. गलत। NHAI नामित संस्था नहीं है।\n\nB. गलत। ISRO इस समझौते में सूचीबद्ध संस्था नहीं है।\n\nC. गलत। FCI सूचीबद्ध संस्था नहीं है।\n\nD. सही। मंत्रालय की समीक्षा में HAL को तीसरी संस्था बताया गया है।"
       }
     }
   },
@@ -919,20 +919,20 @@
   },
   {
     "id": "rrb:level1-cbt-m06-g19",
-    "text": "The Dronacharya Award in India honours excellence in",
+    "text": "At the 46th FIDE Chess Olympiad in Samarkand in 2026, what medal did India win in the women's team event according to the year-end sports review?",
     "options": [
-      "literature",
-      "sports coaching",
-      "gallantry",
-      "science"
+      "Gold",
+      "Bronze",
+      "Silver",
+      "No medal"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Not a literature award.\n\nB. Correct. Recognises excellence in coaching athletes.\n\nC. Incorrect. Not a gallantry award.\n\nD. Incorrect. Not a science award.",
+    "rationale": "A. Incorrect. Gold was not the reported women's result.\n\nB. Correct. The review records a bronze in the women's event.\n\nC. Incorrect. Silver was the reported open section result.\n\nD. Incorrect. India did earn a women's team medal.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
-    "topicId": "sports",
-    "objective": "The Dronacharya Award in India honours excellence in",
-    "difficulty": "easy",
+    "topicId": "current-affairs-sports",
+    "objective": "Identify Indian women's section medal at 2026 FIDE Chess Olympiad",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -941,49 +941,49 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "https://yas.nic.in/sites/default/files/Revised%20Scheme%20of%20Dronacharya%20Award%20%28amended%20as%20on%207.9.2018%29_0.pdf#page=12; draft; final source and all-ref uniqueness review pending."
+      "reference": "PIB Youth and Sports 2026 Review, international events: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1."
     },
     "optionRationales": [
-      "Not a literature award.",
-      "Recognises excellence in coaching athletes.",
-      "Not a gallantry award.",
-      "Not a science award."
+      "Gold was not the reported women's result.",
+      "The review records a bronze in the women's event.",
+      "Silver was the reported open section result.",
+      "India did earn a women's team medal."
     ],
     "translations": {
       "hi": {
-        "text": "भारत में द्रोणाचार्य पुरस्कार किस क्षेत्र में उत्कृष्टता के लिए दिया जाता है?",
+        "text": "2026 में समरकंद के 46वें FIDE शतरंज ओलंपियाड में वर्षांत खेल समीक्षा के अनुसार भारत ने महिला टीम वर्ग में कौन-सा पदक जीता?",
         "options": [
-          "साहित्य",
-          "खेल प्रशिक्षण",
-          "वीरता",
-          "विज्ञान"
+          "स्वर्ण",
+          "कांस्य",
+          "रजत",
+          "कोई पदक नहीं"
         ],
         "optionRationales": [
-          "साहित्य पुरस्कार नहीं।",
-          "खिलाड़ियों के उत्कृष्ट प्रशिक्षण के लिए।",
-          "वीरता पुरस्कार नहीं।",
-          "विज्ञान पुरस्कार नहीं।"
+          "महिला वर्ग में स्वर्ण सूचित नहीं है।",
+          "समीक्षा में महिला वर्ग में कांस्य दर्ज है।",
+          "रजत ओपन वर्ग का सूचित परिणाम था।",
+          "भारत ने महिला टीम पदक जीता था।"
         ],
-        "rationale": "A. गलत। साहित्य पुरस्कार नहीं।\n\nB. सही। खिलाड़ियों के उत्कृष्ट प्रशिक्षण के लिए।\n\nC. गलत। वीरता पुरस्कार नहीं।\n\nD. गलत। विज्ञान पुरस्कार नहीं।"
+        "rationale": "A. गलत। महिला वर्ग में स्वर्ण सूचित नहीं है।\n\nB. सही। समीक्षा में महिला वर्ग में कांस्य दर्ज है।\n\nC. गलत। रजत ओपन वर्ग का सूचित परिणाम था।\n\nD. गलत। भारत ने महिला टीम पदक जीता था।"
       }
     }
   },
   {
     "id": "rrb:level1-cbt-m06-g20",
-    "text": "International Day of Yoga is observed on",
+    "text": "The Department of Space's 2026 review describes MISSION MITRA at Leh. What was its focus?",
     "options": [
-      "5 June",
-      "21 June",
-      "21 March",
-      "2 October"
+      "Mapping India's coastal fisheries",
+      "Studying astronaut-like crew performance and teamwork in analogous conditions",
+      "Measuring rainfall in coastal districts",
+      "Testing agricultural market prices"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. World Environment Day.\n\nB. Correct. The UN designated 21 June as the International Day of Yoga.\n\nC. Incorrect. Not the designated date.\n\nD. Incorrect. Not the designated date.",
+    "rationale": "A. Incorrect. Coastal fisheries are not its research objective.\n\nB. Correct. The review identifies crew performance, teamwork and human factors in spaceflight-like conditions.\n\nC. Incorrect. Coastal rainfall is unrelated to the crew study.\n\nD. Incorrect. Market prices are unrelated to mission MITRA.",
     "section": "general-awareness",
     "chapterId": "general-awareness",
-    "topicId": "international-days",
-    "objective": "International Day of Yoga is observed on",
-    "difficulty": "easy",
+    "topicId": "current-affairs-space",
+    "objective": "Identify human-spaceflight research purpose of Mission MITRA in Ladakh",
+    "difficulty": "medium",
     "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -992,30 +992,30 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "https://www.un.org/en/observances/yoga-day/; draft; final source and all-ref uniqueness review pending."
+      "reference": "PIB Department of Space Year-End Review 2026, Gaganyaan/human spaceflight programme: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350944&lang=2&reg=48."
     },
     "optionRationales": [
-      "World Environment Day.",
-      "The UN designated 21 June as the International Day of Yoga.",
-      "Not the designated date.",
-      "Not the designated date."
+      "Coastal fisheries are not its research objective.",
+      "The review identifies crew performance, teamwork and human factors in spaceflight-like conditions.",
+      "Coastal rainfall is unrelated to the crew study.",
+      "Market prices are unrelated to mission MITRA."
     ],
     "translations": {
       "hi": {
-        "text": "अंतरराष्ट्रीय योग दिवस कब मनाया जाता है?",
+        "text": "अंतरिक्ष विभाग की 2026 समीक्षा में लेह में MISSION MITRA का वर्णन है। इसका मुख्य उद्देश्य क्या था?",
         "options": [
-          "5 जून",
-          "21 जून",
-          "21 मार्च",
-          "2 अक्टूबर"
+          "भारत के तटीय मत्स्य क्षेत्रों का मानचित्रण",
+          "मानव अंतरिक्ष उड़ान जैसी परिस्थितियों में दल के प्रदर्शन और टीमवर्क का अध्ययन",
+          "तटीय जिलों की वर्षा मापना",
+          "कृषि बाजार कीमतों का परीक्षण"
         ],
         "optionRationales": [
-          "विश्व पर्यावरण दिवस।",
-          "संयुक्त राष्ट्र ने 21 जून को अंतरराष्ट्रीय योग दिवस घोषित किया।",
-          "निर्धारित तारीख नहीं।",
-          "निर्धारित तारीख नहीं।"
+          "तटीय मत्स्य अध्ययन इसका शोध उद्देश्य नहीं है।",
+          "समीक्षा में अंतरिक्ष उड़ान जैसी परिस्थितियों में दल का प्रदर्शन, टीमवर्क और मानव कारकों का अध्ययन बताया गया है।",
+          "तटीय वर्षा दल अध्ययन से संबंधित नहीं है।",
+          "बाजार कीमतें मिशन MITRA से संबंधित नहीं हैं।"
         ],
-        "rationale": "A. गलत। विश्व पर्यावरण दिवस।\n\nB. सही। संयुक्त राष्ट्र ने 21 जून को अंतरराष्ट्रीय योग दिवस घोषित किया।\n\nC. गलत। निर्धारित तारीख नहीं।\n\nD. गलत। निर्धारित तारीख नहीं।"
+        "rationale": "A. गलत। तटीय मत्स्य अध्ययन इसका शोध उद्देश्य नहीं है।\n\nB. सही। समीक्षा में अंतरिक्ष उड़ान जैसी परिस्थितियों में दल का प्रदर्शन, टीमवर्क और मानव कारकों का अध्ययन बताया गया है।\n\nC. गलत। तटीय वर्षा दल अध्ययन से संबंधित नहीं है।\n\nD. गलत। बाजार कीमतें मिशन MITRA से संबंधित नहीं हैं।"
       }
     }
   }

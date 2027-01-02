@@ -1,0 +1,28 @@
+{
+  "status": "held-not-for-release",
+  "priorHead": "cb6fafaabe32ec1edca3df88a74c25ad62ec2826",
+  "strictScanJob": 165025384177,
+  "refs": 2690,
+  "existingStems": 94757,
+  "localeCandidates": 200,
+  "exactHits": 1,
+  "samePaperArchiveMatches": 197,
+  "unreadableJson": 0,
+  "semanticReviewJob": 165025384015,
+  "semanticRecords": 200,
+  "revisedGAIds": [
+    "g01",
+    "g04",
+    "g05",
+    "g06",
+    "g07",
+    "g08",
+    "g13",
+    "g14",
+    "g16",
+    "g17",
+    "g19",
+    "g20"
+  ],
+  "notes": "Twelve source-backed GA replacements; strict same-options hit g05 removed. Further science, quantitative and reasoning substantive replacements and Hindi source review required. Existing held original preserved."
+}
