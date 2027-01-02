@@ -204,16 +204,16 @@
         "section": "reasoning",
         "rows": 25,
         "sourceBlob": "a39d0d7d1f4627645acee1ed49cec86c9aaec46a",
-        "translationBlob": "7a9e6910e4a5dbd270f749c970c14ff27efab543",
-        "independentAIReview": "Prior unchanged rows independently AI reviewed; six new replacement rows require review. No native-human review.",
+        "translationBlob": "ff24a748df7ef6a3df52cd966ab4e7a9258a411b",
+        "independentAIReview": "Independent new six-item review PASS, two Hindi wording-only polish rows pending corrected readback. No native-human review.",
         "nativeHumanReview": false
       },
       {
         "section": "general-awareness",
         "rows": 25,
         "sourceBlob": "27060a8e8b7a6f8ad319dd17e152ec618e0f0924",
-        "translationBlob": "0eee9b843bb2e307e13dab22e59369def0ee1c9c",
-        "independentAIReview": "Prior unchanged rows independently AI reviewed; six new replacement rows require review. No native-human review.",
+        "translationBlob": "62f3fe93d667e938c5406ec516056b507b9fe199",
+        "independentAIReview": "Independent new six-item review PASS, two Hindi wording-only polish rows pending corrected readback. No native-human review.",
         "nativeHumanReview": false
       },
       {
@@ -221,15 +221,15 @@
         "rows": 25,
         "sourceBlob": "1c2999242c7cf46bd5a84b5185840ff7f51cfe7d",
         "translationBlob": "f75ceae419bd66186ee1e4a67be4d84bb8e99377",
-        "independentAIReview": "Previous exact Q09/Q15 corrected-row peer PASS; bytes unchanged. No native-human review.",
+        "independentAIReview": "Prior independent corrected-row PASS; bytes unchanged. No native-human review.",
         "nativeHumanReview": false
       }
     ],
     "correctionsValidatedAt": "eae09d05ba8113b9742a239fcbde7ac6d1e323de",
     "note": "Both peer agents manually reviewed English-Hindi meaning and option rationales at earlier head 68f00a7e; corrected specific issues and read back current 75 exact IDs, answer indices, option/rationale structures. All locale reviewed:false; corrected rows await independent readback and native human QA. English fixed language, manifest unchanged.",
-    "currentUnchangedRowsReviewedByAI": 69,
-    "newReplacementRowsAwaitingAIReview": 6,
-    "correctedRowsAwaitingExactReadback": 0
+    "currentUnchangedRowsReviewedByAI": 73,
+    "newReplacementRowsAwaitingAIReview": 0,
+    "correctedRowsAwaitingExactReadback": 2
   },
   "sixLevelCalibration": "pending",
   "crossRepositoryNursingAndUnindexedHeldDrafts": "incomplete; no universal uniqueness claim",
@@ -292,7 +292,7 @@
     "R09 calendar month-length classification vs arithmetic-expression/turn-direction classifications; distinct topic."
   ],
   "unresolved": [
-    "Current six replacement EN/HI rows independent AI review; native-human Hindi review all 75; fresh all-ref semantic and full paper release checks.",
+    "Final corrected-row peer readback R14/G05; native-human Hindi review all 75, full paper factual/source/difficulty and semantic release gates.",
     "Complete all-ref semantic adjudication or rewrite of remaining flagged IDs, including legacy GovPrep intake and corpus not covered by JSON/Markdown/TXT parser; refresh current remote ref SHA snapshot after any change",
     "Full independent factual/distractor and CGL exam-relative six-level difficulty/section timing review; source additions are direct key evidence, not a claim all distractors independently validated",
     "Never activate/source-index/schedule/release until all admission gates pass"
@@ -844,7 +844,72 @@
     "sourceVerification": {
       "G05": "Official ISRO RISAT-1 page read directly, lines2–5 confirms day/night imaging and flood disaster mapping; ISRO SpaceIndia Jan–March 2012 PDF viewer page22 corresponding indexed P21, own emitted radar signals and imaging without sunlight; direct link pinned in question. Original wording, no reproduced source question."
     },
-    "independentAIReview": "Pending",
-    "nativeHumanReview": false
+    "independentAIReview": {
+      "head": "d633809cd4377ae1309e2a032ab02dd01d152312",
+      "keys": 6,
+      "optionRationales": 48,
+      "result": "PASS all keys and rationale meanings; two Hindi wording-only polish suggestions",
+      "nativeHuman": false,
+      "corrections": [
+        "R14 distractor D makes explicit 5×3 + 2×2 = 19 rather than suggesting five alone hold 19",
+        "G05 natural Hindi wording for return echoes and streetlight, navigation-data rationale"
+      ],
+      "G05Source": "Independent reviewer directly verified both primary ISRO source links."
+    },
+    "nativeHumanReview": false,
+    "freshAllRef": {
+      "head": "d633809cd4377ae1309e2a032ab02dd01d152312",
+      "mainAtSnapshot": "182d91e536529768d75105771961476c460df850",
+      "candidateLocaleRows": 175,
+      "refs": 2555,
+      "uniqueHeads": 1429,
+      "blobs": 8336,
+      "parsedRows": 157165,
+      "unreadable": 0,
+      "distinctComparatorRows": 108261,
+      "allRawMatches": 592,
+      "unrelatedOrUnresolved": 18,
+      "rawUnresolvedKinds": {
+        "exact": 0,
+        "masked": 0,
+        "option": 18
+      },
+      "newSixUnresolved": 0,
+      "remainingOptionMatchesById": {
+        "R01": 7,
+        "R17": 7,
+        "G07": 1,
+        "G13": 1,
+        "G14": 1,
+        "G19": 1
+      },
+      "internalOptionOnly": [
+        "r01",
+        "r17"
+      ],
+      "lexicalThresholds": {
+        ".50": {
+          "localeRows": 61,
+          "ids": 50,
+          "excludingNew": 48
+        },
+        ".60": {
+          "localeRows": 36,
+          "ids": 33,
+          "excludingNew": 32
+        },
+        ".70": {
+          "localeRows": 26,
+          "ids": 25,
+          "excludingNew": 25
+        }
+      },
+      "newSixMaxNearest": 0.62,
+      "rawProvenanceSHA256": "1c553722e765e17c448cbab289b944305182ab62dca7c5ef4d4b1eee60424077",
+      "corpusSHA256": "89773b79f1693f5dc216edeb5ddf622674dffd2f29223c4502c1856566194866",
+      "semanticSHA256": "76b8bb81613709f668eb85e936270ac30b60ca37f0fca10a192ed2ed9227a356",
+      "postPolish": "No stem changed; R14 rationale-only; G05 revised Hindi option-key independently compared to fresh 108261 comparator rows with zero matches. Source and answers unchanged.",
+      "scope": "Exact predecessor remote SHA snapshot, targeted final option wording. Zero unresolved exact/masked stems, NOT full semantic clearance."
+    }
   }
 }
