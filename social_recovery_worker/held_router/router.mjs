@@ -38,7 +38,9 @@ function boundState(s,account,c){
  for(const [key,r] of Object.entries(s.records)){
   const slot=slotOk(key,account,c);
   if(!slot||slot.nominal>=s.cursor||!obj(r)||r.key!==key||!phases.has(r.phase)||!Number.isSafeInteger(r.attempts)||r.attempts<0||r.attempts>MAX_ATTEMPTS||!Array.isArray(r.history)||r.history.length!==Math.max(0,r.attempts-1)||r.history.some((x,i)=>!obj(x)||x.attempt!==i+1||!requestId(x.requestId)||x.provenNoSend!==true))return false;
-  if(["sending","accepted","uncertain","retry-wait"].includes(r.phase)&&(!obj(r.intent)||r.intent.slotKey!==key||r.intent.attempt!==r.attempts||!requestId(r.intent.requestId)||r.intent.head!==c.head||r.intent.contractDigest!==c.contractDigest||r.intent.scheduleDigest!==c.scheduleDigest))return false;
+  if(r.attempts>0&&(!obj(r.intent)||r.intent.slotKey!==key||r.intent.account!==account||r.intent.issueNumber!==slot.route.issue||r.intent.issueId!==c.issueIds[account]||r.intent.attempt!==r.attempts||!requestId(r.intent.requestId)||r.intent.head!==c.head||r.intent.contractDigest!==c.contractDigest||r.intent.scheduleDigest!==c.scheduleDigest))return false;
+  if(r.attempts===0&&r.intent!==undefined)return false;
+  if(["sending","accepted","uncertain","retry-wait"].includes(r.phase)&&r.attempts===0)return false;
   if(r.phase==="accepted"&&!receiptOk(r.receipt,r.intent,c))return false;
   if(r.phase==="retry-wait"&&(!integer(r.retryAt)||r.provenNoSend!==true))return false;
  }
@@ -50,10 +52,10 @@ function boundState(s,account,c){
  return true;
 }
 function receiptOk(receipt,intent,c){
- return obj(receipt)&&receipt.status==="accepted"&&receipt.repoId===REPO_ID&&receipt.ownerId===OWNER_ID&&receipt.issueId===c.issueIds[intent.account]&&receipt.issueNumber===intent.issueNumber&&receipt.slotKey===intent.slotKey&&receipt.account===intent.account&&receipt.head===c.head&&receipt.contractDigest===c.contractDigest&&receipt.scheduleDigest===c.scheduleDigest&&receipt.requestId===intent.requestId&&integer(receipt.commentId)&&(!Object.hasOwn(receipt,"runId")||integer(receipt.runId));
+ return obj(receipt)&&receipt.status==="accepted"&&receipt.repoId===REPO_ID&&receipt.ownerId===OWNER_ID&&receipt.issueId===c.issueIds[intent.account]&&receipt.issueId===intent.issueId&&receipt.issueNumber===intent.issueNumber&&receipt.slotKey===intent.slotKey&&receipt.account===intent.account&&receipt.head===c.head&&receipt.contractDigest===c.contractDigest&&receipt.scheduleDigest===c.scheduleDigest&&receipt.requestId===intent.requestId&&integer(receipt.commentId)&&(!Object.hasOwn(receipt,"runId")||integer(receipt.runId));
 }
 function evidenceOk(e,slot,c){
- return obj(e)&&e.complete===true&&e.repoId===REPO_ID&&e.ownerId===OWNER_ID&&e.issueId===c.issueIds[slot.route.account]&&e.issueNumber===slot.route.issue&&e.account===slot.route.account&&e.slotKey===slot.recoveryKey&&e.head===c.head&&e.contractDigest===c.contractDigest&&e.scheduleDigest===c.scheduleDigest&&typeof e.queueIdle==="boolean"&&typeof e.accountClean==="boolean"&&obj(e.ledger)&&Number.isSafeInteger(e.exactCommandCount)&&e.exactCommandCount>=0;
+ return obj(e)&&e.complete===true&&e.authoritativeLedger===true&&e.repoId===REPO_ID&&e.ownerId===OWNER_ID&&e.issueId===c.issueIds[slot.route.account]&&e.issueNumber===slot.route.issue&&e.account===slot.route.account&&e.slotKey===slot.recoveryKey&&e.head===c.head&&e.contractDigest===c.contractDigest&&e.scheduleDigest===c.scheduleDigest&&typeof e.queueIdle==="boolean"&&typeof e.accountClean==="boolean"&&obj(e.ledger)&&Number.isSafeInteger(e.exactCommandCount)&&e.exactCommandCount>=0;
 }
 function intentFor(slot,contract,attempt,id){
  if(!requestId(id)||!integer(attempt)||attempt>MAX_ATTEMPTS)throw Error("fixture-intent-invalid");
@@ -165,7 +167,7 @@ export async function tick({account,contract,storage,adapter,clock=Date.now,make
    }
    // Even terminal generation failure/retry/complete cannot launch another
    // GitHub command; the stage machine owns retry and ledger is sole proof.
-   if(s.flight||!e.queueIdle||!e.accountClean||["slot-occupied","unresolved-ledger","ledger-invalid"].includes(ledger))return noSend("account-reconciliation-held",{slot:key});
+   if(s.flight||!e.queueIdle||!e.accountClean||e.exactCommandCount>1||p&&["pending","running","retry"].includes(p.state)||["slot-occupied","unresolved-ledger","ledger-invalid"].includes(ledger))return noSend("account-reconciliation-held",{slot:key});
    parked=true;continue;
   }
   if(r.phase==="held"){parked=true;continue;}

@@ -23,7 +23,7 @@ function fixture(){
   async read(query,b){
    const n=(readCounts.get(query.slotKey)??0)+1;readCounts.set(query.slotKey,n);
    const s=slotFromKey(query.slotKey),p=accepted.get(query.slotKey);
-   const e={complete:true,checked:true,repoId:REPO_ID,ownerId:ctx.ownerId,issueId:C.issueIds[query.account],issueNumber:s.route.issue,account:query.account,slotKey:query.slotKey,head:C.head,contractDigest:C.contractDigest,scheduleDigest:C.scheduleDigest,queueIdle:ctx.queueIdle,accountClean:ctx.accountClean,ledger:ctx.ledger,exactCommandCount:ctx.exactCount??(p?1:0),...(p?{runtime:{state:ctx.runtimeState,receipt:p}}:{})};
+   const e={complete:true,authoritativeLedger:true,checked:true,repoId:REPO_ID,ownerId:ctx.ownerId,issueId:C.issueIds[query.account],issueNumber:s.route.issue,account:query.account,slotKey:query.slotKey,head:C.head,contractDigest:C.contractDigest,scheduleDigest:C.scheduleDigest,queueIdle:ctx.queueIdle,accountClean:ctx.accountClean,ledger:ctx.ledger,exactCommandCount:ctx.exactCount??(p?1:0),...(p?{runtime:{state:ctx.runtimeState,receipt:p}}:{})};
    return ctx.readHook?ctx.readHook(e,n,b):e;
   },
   async sendFixture(i,b){calls.push(i);const r=receipt(i);return ctx.sendHook?ctx.sendHook(i,r,b): (accepted.set(i.slotKey,r),r)}
@@ -105,4 +105,11 @@ test("source contract or schedule drift cannot reinterpret existing state",async
 test("quality hold refuses current Reel even synthetic fixture",async()=>{
  let f=fixture();let day2="2027-01-02";let newC={...C,releaseAt:Date.parse(day2+"T06:00:00+05:30")};f.setNow(Date.parse(day2+"T06:12:00+05:30"));
  await f.run({contract:newC});assert.equal(f.calls.length,0);
+});
+test("accepted live stage blocks a distinct later slot even if queue snapshot says idle",async()=>{
+ const f=fixture();await f.run();f.setNow(at(10,20));for(const state of ["pending","running","retry"]){f.ctx.runtimeState=state;assert.equal((await f.run()).status,"account-reconciliation-held");assert.equal(f.calls.length,1)}
+});
+test("corrupt durable intent or unproven ledger cannot authorize dispatch",async()=>{
+ const f=fixture();await f.run();const s=await f.state();s.records[FIRST].intent.issueId=999;await f.storage.put(key,s);assert.equal((await f.run()).status,"durable-state-held");assert.equal(f.calls.length,1);
+ const g=fixture();g.ctx.readHook=e=>({...e,authoritativeLedger:false});assert.equal((await g.run()).status,"owner-or-contract-held");assert.equal(g.calls.length,0);
 });
