@@ -60,7 +60,7 @@
   const levels=['all',...Object.keys(MOCK_LEVELS),'pending'];
   for(const level of levels){const count=records.filter(r=>mockDifficultyMatches(r,level)).length,option=node('option',(level==='all'?'All difficulties':mockDifficultyLabel(level))+' ('+count+')');option.value=level;select.append(option)}
   label.append(select);controls.append(label,status);
-  const report=()=>{const count=records.filter(r=>mockDifficultyMatches(r,select.value||'all')).length;status.textContent=count+' of '+records.length+' mock tests'};
+  const report=()=>{const count=records.filter(r=>mockDifficultyMatches(r,select.value||'all')).length;status.textContent=count+' of '+records.length+(records.length===1?' mock test':' mock tests')};
   select.value='all';report();select.addEventListener('change',()=>{const selected=levels.includes(select.value)?select.value:'all';onChange(selected);report()});
   return controls;
  }

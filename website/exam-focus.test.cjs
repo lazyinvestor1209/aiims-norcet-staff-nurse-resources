@@ -164,6 +164,7 @@ test('unwindowed exam uses real admitted rows, exposes filter feedback and resto
  assert.equal(card.attrs['aria-label'],'Full mock');
  assert.equal(card.children[0].children[0].tag,'h3');
  assert.equal(toolbar.children.length,1);
+ assert.equal(find(toolbar,'mock-difficulty-count').textContent,'1 of 1 mock test');
  const select=nodes.find(node=>node.tag==='select');
  assert.equal(select.attrs['aria-label'],'Mock difficulty');
  for(const [level,hidden] of [['L6',true],['L2',false],['pending',true],['all',false]]){

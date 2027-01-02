@@ -201,7 +201,7 @@
     body.append(item,meter,n('small',percent+'% checked','muted'));
     if(summary.mockTotal)body.append(n('small',number(summary.mockComplete)+' / '+number(summary.mockTotal)+' chapter mock banks complete','muted'));
     body.append(link('Open Nursing progress ›',E.href(row.f.id,'progress'),'studio-action'));
-   }else if(row.f.id==='railway'&&row.loaded&&window.JustMockAIRailwayData){const D=window.JustMockAIRailwayData,attempts=D.load(localStorage),completed=new Set(attempts.filter(a=>a.completedAt!==null&&row.catalog.mocks.some(m=>m.id===a.mockId)).map(a=>a.mockId));body.append(n('strong',number(completed.size)+' / '+number(row.mocks)+' full mocks completed'),link('Open Railway mock series ›',E.href('railway','mocks'),'studio-action'));
+   }else if(row.f.id==='railway'&&row.loaded&&window.JustMockAIRailwayData){const D=window.JustMockAIRailwayData,attempts=D.load(localStorage),completed=new Set(attempts.filter(a=>a.completedAt!==null&&row.catalog.mocks.some(m=>m.id===a.mockId)).map(a=>a.mockId));body.append(n('strong',number(completed.size)+' / '+number(row.mocks)+(row.mocks===1?' full mock completed':' full mocks completed')),link('Open Railway mock series ›',E.href('railway','mocks'),'studio-action'));
    }else if(row.upcoming){body.append(label('Coming soon'),empty('No published study resources yet.'))}
    else body.append(empty(row.loaded?'Progress will appear when study records are available.':'Progress unavailable. Your saved activity is unchanged.'));
    article.append(body);grid.append(article)
@@ -345,7 +345,7 @@
   const study=n('nav','','master-chapter-actions');study.setAttribute('aria-label','Your Railway study tools');
   const progress=link('',E.href('railway','progress'),'master-chapter-action series-tool-practice'),resume=link('',E.href('railway','resume'),'master-chapter-action');
   const complete=new Set(saved.filter(a=>a.completedAt!==null&&tests.some(m=>m.id===a.mockId)).map(a=>a.mockId)).size;
-  progress.append(n('strong','My Progress'),n('small',readable.parseError?'History unavailable':complete+' of '+tests.length+' full mocks completed'));resume.append(n('strong','Resume study'),n('small','Your saved attempts'));study.append(progress,resume);
+  progress.append(n('strong','My Progress'),n('small',readable.parseError?'History unavailable':complete+' of '+tests.length+(tests.length===1?' full mock completed':' full mocks completed')));resume.append(n('strong','Resume study'),n('small','Your saved attempts'));study.append(progress,resume);
   const rules=n('details','','series-rules compact-series-rules');rules.append(n('summary','Exam rules & your progress'),n('p','Practice follows the earlier CEN 09/2025 CBT pattern, not a confirmed 2027 exam notice. 100 questions in 90 minutes; +1 correct, −⅓ incorrect, zero for unanswered. One overall timer. The published subject distribution is indicative. English and Hindi practice; check the official notice for accommodations and the latest rules.','muted'),stats([['Published full mocks',number(tests.length)],[readable.unreadable>0?'Readable attempts':'Tests attempted',readable.parseError?'Unavailable':number(saved.length)],['Completed mocks',readable.parseError?'Unavailable':number(complete)]]));
   host.append(shared.seriesTools(rules,study),panel('Mock test history',historyList([row],'resume',10)));
   surface.replaceChildren(host);
