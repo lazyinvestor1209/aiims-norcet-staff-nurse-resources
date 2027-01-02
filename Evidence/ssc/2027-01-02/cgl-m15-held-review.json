@@ -205,7 +205,7 @@
         "rows": 25,
         "sourceBlob": "f9b35e05e27d103119ad6fc59584ee49c44315f0",
         "translationBlob": "51ee8a5d75a034a698391eb6c9b96e8a89593f4c",
-        "independentAIReview": "Six newly replaced R/Q rows require current independent review; earlier unchanged rows had AI review. No human review.",
+        "independentAIReview": "All prior rows reviewed earlier, new seven peer-key/rationale PASS at 0fcd27be; two corrected Q09/Q15 wording fields wait final readback. No human review.",
         "nativeHumanReview": false
       },
       {
@@ -213,23 +213,23 @@
         "rows": 25,
         "sourceBlob": "cd4145be668f9be8e3efc601a87826fe6563b426",
         "translationBlob": "5ee2f584f1d4206684b9360c10784891a2b74e14",
-        "independentAIReview": "Prior corrected G18 readback PASS at b5852441; GA bytes unchanged. No human review.",
+        "independentAIReview": "All prior rows reviewed earlier, new seven peer-key/rationale PASS at 0fcd27be; two corrected Q09/Q15 wording fields wait final readback. No human review.",
         "nativeHumanReview": false
       },
       {
         "section": "quant",
         "rows": 25,
-        "sourceBlob": "b06fc0717fb7e86669247b11b41432b718a01f98",
-        "translationBlob": "e22221a8f56eceaa2fcbb6d8bff8b0d5601fb537",
-        "independentAIReview": "Six newly replaced R/Q rows require current independent review; earlier unchanged rows had AI review. No human review.",
+        "sourceBlob": "1c2999242c7cf46bd5a84b5185840ff7f51cfe7d",
+        "translationBlob": "f75ceae419bd66186ee1e4a67be4d84bb8e99377",
+        "independentAIReview": "All prior rows reviewed earlier, new seven peer-key/rationale PASS at 0fcd27be; two corrected Q09/Q15 wording fields wait final readback. No human review.",
         "nativeHumanReview": false
       }
     ],
     "correctionsValidatedAt": "eae09d05ba8113b9742a239fcbde7ac6d1e323de",
     "note": "Both peer agents manually reviewed English-Hindi meaning and option rationales at earlier head 68f00a7e; corrected specific issues and read back current 75 exact IDs, answer indices, option/rationale structures. All locale reviewed:false; corrected rows await independent readback and native human QA. English fixed language, manifest unchanged.",
-    "currentUnchangedRowsReviewedByAI": 69,
-    "newReplacementRowsAwaitingAIReview": 6,
-    "correctedRowsAwaitingExactReadback": 0
+    "currentUnchangedRowsReviewedByAI": 73,
+    "newReplacementRowsAwaitingAIReview": 0,
+    "correctedRowsAwaitingExactReadback": 2
   },
   "sixLevelCalibration": "pending",
   "crossRepositoryNursingAndUnindexedHeldDrafts": "incomplete; no universal uniqueness claim",
@@ -292,7 +292,7 @@
     "R09 calendar month-length classification vs arithmetic-expression/turn-direction classifications; distinct topic."
   ],
   "unresolved": [
-    "Current seven replacement EN/HI rows independent AI review, native-human Hindi review all 75, source/difficulty/full-paper admission still held.",
+    "Final exact independent peer readback of Q09/Q15 wording, native-human Hindi review of all 75, full-paper independent factual/difficulty/source review and current all-ref gate.",
     "Complete all-ref semantic adjudication or rewrite of remaining flagged IDs, including legacy GovPrep intake and corpus not covered by JSON/Markdown/TXT parser; refresh current remote ref SHA snapshot after any change",
     "Full independent factual/distractor and CGL exam-relative six-level difficulty/section timing review; source additions are direct key evidence, not a claim all distractors independently validated",
     "Never activate/source-index/schedule/release until all admission gates pass"
@@ -686,7 +686,65 @@
       },
       "status": "Targeted preflight against previously verified corpus only. Fresh new ref snapshot and exact current candidate audit pending."
     },
-    "independentAIReview": "Pending",
-    "nativeHumanReview": false
+    "independentAIReview": {
+      "head": "0fcd27be73a1621d2801e78054d9c965b238e680",
+      "keysSolved": 7,
+      "optionRationales": 52,
+      "result": "PASS all solved and aligned; two precision changes requested",
+      "nativeHuman": false,
+      "corrections": [
+        "Q09 rationale explicitly 0 ≤ 2r ≤ 26 in EN+HI",
+        "Q15 stem no further deposits or withdrawals in EN+HI"
+      ]
+    },
+    "nativeHumanReview": false,
+    "freshAllRef": {
+      "head": "0fcd27be73a1621d2801e78054d9c965b238e680",
+      "mainAtSnapshot": "182d91e536529768d75105771961476c460df850",
+      "candidateLocaleRows": 175,
+      "refs": 2555,
+      "uniqueHeads": 1429,
+      "blobs": 8334,
+      "parsedRows": 157160,
+      "unreadable": 0,
+      "comparatorRows": 108256,
+      "exactHitsAll": 616,
+      "unrelatedOrUnresolved": 27,
+      "rawUnresolvedKinds": {
+        "exact": 4,
+        "masked": 4,
+        "option": 19
+      },
+      "newSevenUnresolved": 0,
+      "lexicalThresholds": {
+        ".50": {
+          "localeRows": 68,
+          "ids": 54,
+          "excludingNew": 50
+        },
+        ".60": {
+          "localeRows": 42,
+          "ids": 38,
+          "excludingNew": 37
+        },
+        ".70": {
+          "localeRows": 31,
+          "ids": 30,
+          "excludingNew": 30
+        }
+      },
+      "newSevenMaxNearest": 0.6254,
+      "rawProvenanceSHA256": "23fa935f99bb53fb3701f282dcbcd9562a95648a9673cd62973b4449a991fb66",
+      "corpusSHA256": "a35b696f39653e4bdd0dc8f8c07e7792d73a6ab71606b7eccc430a7b42042870",
+      "semanticSHA256": "347a2870529b9b8d71a8a922c42d70d1046e6d00c19f33ab5f4e7c6ed96baeed",
+      "targetedClarity": {
+        "changedQ15LocaleStems": 2,
+        "exactMaskedOptionHits": 0,
+        "maxNearest": 0.4644,
+        "artifactSHA256": "46424eb8a823a8b0d781186ee2af68979a5aeea1ac2b4957e2adea24b76dbee2",
+        "Q09": "rationale-only; stems/options unchanged"
+      },
+      "scope": "Fresh predecessor snapshot exact current all-ref scan, final two fields targeted recheck. Remaining corpus semantic and official release gates unresolved."
+    }
   }
 }

@@ -269,11 +269,11 @@
       "8 or 12"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Doubling either 2 or 9 gives remainder 4, not 8, on division by 14.\n\nB. Incorrect. 4 works, but doubling 8 gives remainder 2; this pair misses another valid remainder.\n\nC. Correct. If the original remainder is r, 0 ≤ r < 14. The possible doubles in this range leaving remainder 8 are 8 and 22, so r = 4 or 11.\n\nD. Incorrect. Doubling 8 gives remainder 2, while doubling 12 gives remainder 10. Neither is valid.",
+    "rationale": "A. Incorrect. Doubling either 2 or 9 gives remainder 4, not 8, on division by 14.\n\nB. Incorrect. 4 works, but doubling 8 gives remainder 2; this pair misses another valid remainder.\n\nC. Correct. If the original remainder is r, then 0 ≤ r < 14 and 0 ≤ 2r ≤ 26. The doubles in that range leaving remainder 8 are 8 and 22, so r = 4 or 11.\n\nD. Incorrect. Doubling 8 gives remainder 2, while doubling 12 gives remainder 10. Neither is valid.",
     "optionRationales": [
       "Doubling either 2 or 9 gives remainder 4, not 8, on division by 14.",
       "4 works, but doubling 8 gives remainder 2; this pair misses another valid remainder.",
-      "If the original remainder is r, 0 ≤ r < 14. The possible doubles in this range leaving remainder 8 are 8 and 22, so r = 4 or 11.",
+      "If the original remainder is r, then 0 ≤ r < 14 and 0 ≤ 2r ≤ 26. The doubles in that range leaving remainder 8 are 8 and 22, so r = 4 or 11.",
       "Doubling 8 gives remainder 2, while doubling 12 gives remainder 10. Neither is valid."
     ],
     "reviewed": false,
@@ -453,7 +453,7 @@
     "topicId": "simple-interest",
     "objective": "Infer a simple-interest rate from the crossover of total balances of initially unequal deposits",
     "difficulty": "medium",
-    "text": "Account A begins with ₹9,000 and Account B with ₹12,000. Both grow at fixed annual simple-interest rates, with no withdrawals. B's rate is 2.5% per year. Their total balances become equal exactly five years after opening. What is A's annual rate?",
+    "text": "Account A begins with ₹9,000 and Account B with ₹12,000. Both grow at fixed annual simple-interest rates, with no further deposits or withdrawals. B's rate is 2.5% per year. Their total balances become equal exactly five years after opening. What is A's annual rate?",
     "options": [
       "10%",
       "8%",
