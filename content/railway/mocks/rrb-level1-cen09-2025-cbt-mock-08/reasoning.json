@@ -4,22 +4,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-series",
     "topicId": "series",
-    "objective": "Extend alternating arithmetic operations",
-    "difficulty": "easy",
-    "text": "Find the next number: 4, 12, 10, 30, 28, 84, ?",
+    "objective": "Infer position-dependent subtraction from sequence differences",
+    "difficulty": "medium",
+    "text": "A sequence begins at 100. Its first step subtracts 1, its next subtracts 4, then 9, then 16. If the rule continues, what is the fifth subtraction's result?",
     "options": [
-      "252",
-      "83",
-      "82",
-      "86"
+      "70",
+      "46",
+      "45",
+      "55"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 252 repeats ×3.\n\nB. Incorrect. 83 subtracts 1.\n\nC. Correct. The alternating operations are ×3 and −2; 84−2=82.\n\nD. Incorrect. 86 adds 2 instead of subtracting.",
+    "rationale": "A. Incorrect. 70 is the result after four subtractions.\n\nB. Incorrect. 46 does not subtract the full fifth square.\n\nC. Correct. The subtractions are 1²,2²,3²,4²,5². 100−(1+4+9+16+25)=45.\n\nD. Incorrect. 55 is the total subtracted, not the remainder.",
     "optionRationales": [
-      "252 repeats ×3.",
-      "83 subtracts 1.",
-      "The alternating operations are ×3 and −2; 84−2=82.",
-      "86 adds 2 instead of subtracting."
+      "70 is the result after four subtractions.",
+      "46 does not subtract the full fifth square.",
+      "The subtractions are 1²,2²,3²,4²,5². 100−(1+4+9+16+25)=45.",
+      "55 is the total subtracted, not the remainder."
     ],
     "reviewed": false,
     "source": {
@@ -33,20 +33,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "अगली संख्या ज्ञात कीजिए: 4, 12, 10, 30, 28, 84, ?",
+        "text": "एक शृंखला 100 से शुरू होती है। पहले 1, फिर 4, फिर 9, फिर 16 घटाए जाते हैं। नियम जारी रहे तो पाँचवीं बार घटाने के बाद कितना बचेगा?",
         "options": [
-          "252",
-          "83",
-          "82",
-          "86"
+          "70",
+          "46",
+          "45",
+          "55"
         ],
         "optionRationales": [
-          "252 में ×3 दोहराया गया है।",
-          "83 में 1 घटाया गया है।",
-          "बारी-बारी से ×3 और −2 होता है; 84−2=82।",
-          "86 में घटाने की बजाय 2 जोड़ा गया है।"
+          "70 चार बार घटाने के बाद बचता है।",
+          "46 में पाँचवाँ पूरा वर्ग नहीं घटाया गया है।",
+          "घटाई गई संख्याएँ 1²,2²,3²,4²,5² हैं। 100−(1+4+9+16+25)=45।",
+          "55 कुल घटाई गई राशि है, शेष नहीं।"
         ],
-        "rationale": "A. गलत। 252 में ×3 दोहराया गया है।\n\nB. गलत। 83 में 1 घटाया गया है।\n\nC. सही। बारी-बारी से ×3 और −2 होता है; 84−2=82।\n\nD. गलत। 86 में घटाने की बजाय 2 जोड़ा गया है।"
+        "rationale": "A. गलत। 70 चार बार घटाने के बाद बचता है।\n\nB. गलत। 46 में पाँचवाँ पूरा वर्ग नहीं घटाया गया है।\n\nC. सही। घटाई गई संख्याएँ 1²,2²,3²,4²,5² हैं। 100−(1+4+9+16+25)=45।\n\nD. गलत। 55 कुल घटाई गई राशि है, शेष नहीं।"
       }
     }
   },
@@ -106,22 +106,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-series",
     "topicId": "series",
-    "objective": "Continue sequence of totals increasing by even increments",
-    "difficulty": "easy",
-    "text": "Find the next number: 11, 13, 17, 23, 31, ?",
+    "objective": "Identify missing term via triad rule using products and offsets",
+    "difficulty": "medium",
+    "text": "The triples (2,5,12), (3,7,23) and (4,6,26) follow the same rule connecting their first two numbers to the third. What completes (5,9, ?)?",
     "options": [
-      "43",
-      "41",
-      "37",
-      "39"
+      "45",
+      "47",
+      "46",
+      "50"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. 43 skips difference 10.\n\nB. Correct. Differences 2,4,6,8 increase by 2, so next difference=10.\n\nC. Incorrect. 37 uses difference 6.\n\nD. Incorrect. 39 repeats difference 8.",
+    "rationale": "A. Incorrect. 45 omits the addition of 2.\n\nB. Correct. The third is the product of the first two plus 2; 5×9+2=47.\n\nC. Incorrect. 46 adds only 1.\n\nD. Incorrect. 50 does not apply the shared rule.",
     "optionRationales": [
-      "43 skips difference 10.",
-      "Differences 2,4,6,8 increase by 2, so next difference=10.",
-      "37 uses difference 6.",
-      "39 repeats difference 8."
+      "45 omits the addition of 2.",
+      "The third is the product of the first two plus 2; 5×9+2=47.",
+      "46 adds only 1.",
+      "50 does not apply the shared rule."
     ],
     "reviewed": false,
     "source": {
@@ -135,20 +135,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "अगली संख्या ज्ञात कीजिए: 11, 13, 17, 23, 31, ?",
+        "text": "त्रिक (2,5,12), (3,7,23) और (4,6,26) में पहले दो पदों से तीसरा पद समान नियम से बनता है। (5,9, ?) का तीसरा पद क्या होगा?",
         "options": [
-          "43",
-          "41",
-          "37",
-          "39"
+          "45",
+          "47",
+          "46",
+          "50"
         ],
         "optionRationales": [
-          "43 में अंतर 10 छोड़ा गया है।",
-          "अंतर 2,4,6,8 हैं और 2 से बढ़ते हैं, अतः अगला अंतर=10।",
-          "37 में अंतर 6 लिया गया है।",
-          "39 में अंतर 8 दोहराया गया है।"
+          "45 में 2 नहीं जोड़ा गया है।",
+          "तीसरा पद पहले दो का गुणनफल और 2 का योग है; 5×9+2=47।",
+          "46 में केवल 1 जोड़ा गया है।",
+          "50 समान नियम लागू नहीं करता।"
         ],
-        "rationale": "A. गलत। 43 में अंतर 10 छोड़ा गया है।\n\nB. सही। अंतर 2,4,6,8 हैं और 2 से बढ़ते हैं, अतः अगला अंतर=10।\n\nC. गलत। 37 में अंतर 6 लिया गया है।\n\nD. गलत। 39 में अंतर 8 दोहराया गया है।"
+        "rationale": "A. गलत। 45 में 2 नहीं जोड़ा गया है।\n\nB. सही। तीसरा पद पहले दो का गुणनफल और 2 का योग है; 5×9+2=47।\n\nC. गलत। 46 में केवल 1 जोड़ा गया है।\n\nD. गलत। 50 समान नियम लागू नहीं करता।"
       }
     }
   },
@@ -259,22 +259,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-coding",
     "topicId": "coding",
-    "objective": "Apply simultaneous adjacent-pair swap code",
+    "objective": "Decode endpoint swap preserving interior characters",
     "difficulty": "easy",
-    "text": "If BRIDGE is coded as RBDIEG by swapping each adjacent pair of letters, how is MARKET coded?",
+    "text": "A code writes the last character first, then the interior characters unchanged, then the first character last. Which original word would produce NARDEG?",
     "options": [
-      "TEKRAM",
-      "RAKMET",
-      "AMRKTE",
-      "AMKRTE"
+      "NARDEG",
+      "GEDRAN",
+      "GREDAN",
+      "GARDEN"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. TEKRAM reverses the whole word.\n\nB. Incorrect. RAKMET mixes positions across pairs.\n\nC. Incorrect. AMRKTE leaves the middle pair unchanged.\n\nD. Correct. Pairs MA,RK,ET become AM,KR,TE.",
+    "rationale": "A. Incorrect. NARDEG is the encoded string.\n\nB. Incorrect. GEDRAN reverses the entire string.\n\nC. Incorrect. GREDAN alters the interior order.\n\nD. Correct. Swapping the endpoints back gives GARDEN; ARDE is unchanged.",
     "optionRationales": [
-      "TEKRAM reverses the whole word.",
-      "RAKMET mixes positions across pairs.",
-      "AMRKTE leaves the middle pair unchanged.",
-      "Pairs MA,RK,ET become AM,KR,TE."
+      "NARDEG is the encoded string.",
+      "GEDRAN reverses the entire string.",
+      "GREDAN alters the interior order.",
+      "Swapping the endpoints back gives GARDEN; ARDE is unchanged."
     ],
     "reviewed": false,
     "source": {
@@ -288,20 +288,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "यदि हर आसन्न अक्षर युग्म की अदला-बदली करके BRIDGE को RBDIEG लिखा जाता है, तो MARKET कैसे लिखा जाएगा?",
+        "text": "एक कूट में अंतिम अक्षर पहले, बीच के अक्षर बिना बदले और पहला अक्षर अंत में लिखा जाता है। किस मूल शब्द से NARDEG कूट बनेगा?",
         "options": [
-          "TEKRAM",
-          "RAKMET",
-          "AMRKTE",
-          "AMKRTE"
+          "NARDEG",
+          "GEDRAN",
+          "GREDAN",
+          "GARDEN"
         ],
         "optionRationales": [
-          "TEKRAM पूरे शब्द को उलट देता है।",
-          "RAKMET में अलग-अलग युग्मों के अक्षर मिलाए गए हैं।",
-          "AMRKTE में बीच का युग्म नहीं बदला है।",
-          "युग्म MA,RK,ET बदलकर AM,KR,TE होंगे।"
+          "NARDEG कूटित शब्द है।",
+          "GEDRAN पूरी शृंखला उलटता है।",
+          "GREDAN बीच का क्रम बदलता है।",
+          "दोनों छोर वापस बदलने पर GARDEN मिलता है; ARDE अपरिवर्तित है।"
         ],
-        "rationale": "A. गलत। TEKRAM पूरे शब्द को उलट देता है।\n\nB. गलत। RAKMET में अलग-अलग युग्मों के अक्षर मिलाए गए हैं।\n\nC. गलत। AMRKTE में बीच का युग्म नहीं बदला है।\n\nD. सही। युग्म MA,RK,ET बदलकर AM,KR,TE होंगे।"
+        "rationale": "A. गलत। NARDEG कूटित शब्द है।\n\nB. गलत। GEDRAN पूरी शृंखला उलटता है।\n\nC. गलत। GREDAN बीच का क्रम बदलता है।\n\nD. सही। दोनों छोर वापस बदलने पर GARDEN मिलता है; ARDE अपरिवर्तित है।"
       }
     }
   },
@@ -361,22 +361,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-coding",
     "topicId": "coding",
-    "objective": "Decode alternating letter shifts",
+    "objective": "Decode word from letter-value frequency rule",
     "difficulty": "medium",
-    "text": "A code advances letters in odd positions by 1 and moves letters in even positions back by 1. How is COLD coded?",
+    "text": "The code for a string is the sum of alphabet positions of the letters that occur exactly once. If A=1, B=2,…, Z=26, what is the code for BALLOON?",
     "options": [
-      "BNKC",
-      "DNMC",
-      "DNME",
-      "DPME"
+      "44",
+      "17",
+      "43",
+      "14"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. BNKC moves every letter back.\n\nB. Correct. C→D, O→N, L→M, D→C.\n\nC. Incorrect. DNME incorrectly advances final letter.\n\nD. Incorrect. DPME advances every letter.",
+    "rationale": "A. Incorrect. 44 includes L and O once each.\n\nB. Correct. B, A and N occur once: 2+1+14=17. L and O occur twice.\n\nC. Incorrect. 43 includes letters that occur twice but excludes A.\n\nD. Incorrect. 14 counts only N.",
     "optionRationales": [
-      "BNKC moves every letter back.",
-      "C→D, O→N, L→M, D→C.",
-      "DNME incorrectly advances final letter.",
-      "DPME advances every letter."
+      "44 includes L and O once each.",
+      "B, A and N occur once: 2+1+14=17. L and O occur twice.",
+      "43 includes letters that occur twice but excludes A.",
+      "14 counts only N."
     ],
     "reviewed": false,
     "source": {
@@ -390,20 +390,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "एक कूट में विषम स्थान वाले अक्षर एक स्थान आगे और सम स्थान वाले अक्षर एक स्थान पीछे होते हैं। COLD कैसे लिखा जाएगा?",
+        "text": "किसी अक्षर-समूह का कूट उन अक्षरों के वर्णमाला स्थानों का योग है जो ठीक एक बार आते हैं। यदि A=1, B=2,…, Z=26 है, तो BALLOON का कूट क्या है?",
         "options": [
-          "BNKC",
-          "DNMC",
-          "DNME",
-          "DPME"
+          "44",
+          "17",
+          "43",
+          "14"
         ],
         "optionRationales": [
-          "BNKC में सभी अक्षर पीछे गए हैं।",
-          "C→D, O→N, L→M, D→C।",
-          "DNME में अंतिम अक्षर गलत ढंग से आगे गया है।",
-          "DPME में सभी अक्षर आगे गए हैं।"
+          "44 में L और O को एक-एक बार शामिल किया गया है।",
+          "B, A और N एक बार आते हैं: 2+1+14=17। L और O दो बार आते हैं।",
+          "43 में दो बार आने वाले अक्षर शामिल हैं लेकिन A नहीं।",
+          "14 में केवल N गिना गया है।"
         ],
-        "rationale": "A. गलत। BNKC में सभी अक्षर पीछे गए हैं।\n\nB. सही। C→D, O→N, L→M, D→C।\n\nC. गलत। DNME में अंतिम अक्षर गलत ढंग से आगे गया है।\n\nD. गलत। DPME में सभी अक्षर आगे गए हैं।"
+        "rationale": "A. गलत। 44 में L और O को एक-एक बार शामिल किया गया है।\n\nB. सही। B, A और N एक बार आते हैं: 2+1+14=17। L और O दो बार आते हैं।\n\nC. गलत। 43 में दो बार आने वाले अक्षर शामिल हैं लेकिन A नहीं।\n\nD. गलत। 14 में केवल N गिना गया है।"
       }
     }
   },
@@ -616,22 +616,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-family",
     "topicId": "family",
-    "objective": "Infer relation from paternal aunt's spouse",
-    "difficulty": "easy",
-    "text": "A woman's father's sister is married to Dev. What is Dev to the woman?",
+    "objective": "Count distinct family roles with overlapping identities",
+    "difficulty": "medium",
+    "text": "One couple has exactly three children, each of whom has exactly two children. There are no other descendants and all family members mentioned are distinct. How many people are either children or grandchildren of the couple?",
     "options": [
-      "Maternal grandfather",
-      "Brother",
-      "Uncle by marriage",
-      "Father-in-law"
+      "6",
+      "11",
+      "9",
+      "12"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Her maternal grandfather is her mother's father.\n\nB. Incorrect. Dev is not a sibling.\n\nC. Correct. The father's sister is a paternal aunt; her husband is an uncle by marriage.\n\nD. Incorrect. A father-in-law is a spouse's father.",
+    "rationale": "A. Incorrect. 6 counts only grandchildren.\n\nB. Incorrect. 11 also counts the couple themselves.\n\nC. Correct. There are 3 children and 3×2=6 grandchildren, totaling 9.\n\nD. Incorrect. 12 overcounts the descendants.",
     "optionRationales": [
-      "Her maternal grandfather is her mother's father.",
-      "Dev is not a sibling.",
-      "The father's sister is a paternal aunt; her husband is an uncle by marriage.",
-      "A father-in-law is a spouse's father."
+      "6 counts only grandchildren.",
+      "11 also counts the couple themselves.",
+      "There are 3 children and 3×2=6 grandchildren, totaling 9.",
+      "12 overcounts the descendants."
     ],
     "reviewed": false,
     "source": {
@@ -645,20 +645,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "एक महिला के पिता की बहन का विवाह देव से हुआ है। देव महिला के क्या लगते हैं?",
+        "text": "एक दंपति के ठीक तीन बच्चे हैं और हर बच्चे के ठीक दो बच्चे हैं। अन्य कोई वंशज नहीं है और बताए गए सभी व्यक्ति अलग-अलग हैं। दंपति के बच्चे या पोते-पोतियाँ/नाती-नातिन कुल कितने हैं?",
         "options": [
-          "नाना",
-          "भाई",
-          "फूफा",
-          "ससुर"
+          "6",
+          "11",
+          "9",
+          "12"
         ],
         "optionRationales": [
-          "नाना माँ के पिता होते हैं।",
-          "देव सहोदर नहीं हैं।",
-          "पिता की बहन बुआ हैं; उनके पति फूफा हैं।",
-          "ससुर जीवनसाथी के पिता होते हैं।"
+          "6 केवल दूसरी पीढ़ी गिनता है।",
+          "11 में स्वयं दंपति भी गिने गए हैं।",
+          "3 बच्चे और 3×2=6 पोते-पोतियाँ/नाती-नातिन हैं, कुल 9।",
+          "12 में वंशज अधिक गिने गए हैं।"
         ],
-        "rationale": "A. गलत। नाना माँ के पिता होते हैं।\n\nB. गलत। देव सहोदर नहीं हैं।\n\nC. सही। पिता की बहन बुआ हैं; उनके पति फूफा हैं।\n\nD. गलत। ससुर जीवनसाथी के पिता होते हैं।"
+        "rationale": "A. गलत। 6 केवल दूसरी पीढ़ी गिनता है।\n\nB. गलत। 11 में स्वयं दंपति भी गिने गए हैं।\n\nC. सही। 3 बच्चे और 3×2=6 पोते-पोतियाँ/नाती-नातिन हैं, कुल 9।\n\nD. गलत। 12 में वंशज अधिक गिने गए हैं।"
       }
     }
   },
@@ -769,22 +769,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-directions",
     "topicId": "directions",
-    "objective": "Determine final orientation from relative quarter turns",
+    "objective": "Determine final orientation from nested clock-direction turn description",
     "difficulty": "medium",
-    "text": "A guard faces south. She makes a 90° left turn, then a 90° right turn, then another 90° right turn. Which direction does she face?",
+    "text": "A sign has an arrow pointing northeast. It is rotated clockwise through an angle equal to the smaller angle between clock hands at 3:00. The sign is then rotated anticlockwise through half that angle. Which way does the arrow point?",
     "options": [
-      "East",
-      "South",
+      "Southeast",
       "North",
-      "West"
+      "South",
+      "East"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. East is the direction after the first turn.\n\nB. Incorrect. South is the direction after two turns.\n\nC. Incorrect. North is never reached.\n\nD. Correct. South→east→south→west.",
+    "rationale": "A. Incorrect. Southeast ignores the second turn.\n\nB. Incorrect. North uses a net anticlockwise turn.\n\nC. Incorrect. South would require 135° clockwise.\n\nD. Correct. The clock angle is 90°; net turn is 45° clockwise from northeast to east.",
     "optionRationales": [
-      "East is the direction after the first turn.",
-      "South is the direction after two turns.",
-      "North is never reached.",
-      "South→east→south→west."
+      "Southeast ignores the second turn.",
+      "North uses a net anticlockwise turn.",
+      "South would require 135° clockwise.",
+      "The clock angle is 90°; net turn is 45° clockwise from northeast to east."
     ],
     "reviewed": false,
     "source": {
@@ -798,20 +798,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "एक महिला सुरक्षाकर्मी दक्षिण की ओर मुख करके खड़ी है। वह 90° बाएँ, फिर 90° दाएँ, फिर 90° दाएँ मुड़ती है। अब उसका मुख किस दिशा में है?",
+        "text": "एक संकेतक का तीर उत्तर-पूर्व की ओर है। संकेतक को 3:00 बजे घड़ी की सुइयों के छोटे कोण के बराबर दक्षिणावर्त घुमाया जाता है। फिर उसका आधा कोण वामावर्त घुमाया जाता है। तीर अब किस दिशा में है?",
         "options": [
-          "पूर्व",
-          "दक्षिण",
+          "दक्षिण-पूर्व",
           "उत्तर",
-          "पश्चिम"
+          "दक्षिण",
+          "पूर्व"
         ],
         "optionRationales": [
-          "पूर्व पहले मोड़ के बाद की दिशा है।",
-          "दक्षिण दो मोड़ों के बाद की दिशा है।",
-          "उत्तर की दिशा कभी नहीं आती।",
-          "दक्षिण→पूर्व→दक्षिण→पश्चिम।"
+          "दक्षिण-पूर्व में दूसरा घुमाव नहीं गिना गया।",
+          "उत्तर के लिए कुल घुमाव वामावर्त माना गया है।",
+          "दक्षिण के लिए 135° दक्षिणावर्त घुमाव चाहिए।",
+          "घड़ी का कोण 90° है; कुल घुमाव 45° दक्षिणावर्त है, अतः उत्तर-पूर्व से पूर्व।"
         ],
-        "rationale": "A. गलत। पूर्व पहले मोड़ के बाद की दिशा है।\n\nB. गलत। दक्षिण दो मोड़ों के बाद की दिशा है।\n\nC. गलत। उत्तर की दिशा कभी नहीं आती।\n\nD. सही। दक्षिण→पूर्व→दक्षिण→पश्चिम।"
+        "rationale": "A. गलत। दक्षिण-पूर्व में दूसरा घुमाव नहीं गिना गया।\n\nB. गलत। उत्तर के लिए कुल घुमाव वामावर्त माना गया है।\n\nC. गलत। दक्षिण के लिए 135° दक्षिणावर्त घुमाव चाहिए।\n\nD. सही। घड़ी का कोण 90° है; कुल घुमाव 45° दक्षिणावर्त है, अतः उत्तर-पूर्व से पूर्व।"
       }
     }
   },
@@ -820,22 +820,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-ranking",
     "topicId": "ranking",
-    "objective": "Infer count strictly between people from two end ranks and total",
+    "objective": "Infer total distinct row positions from overlap of two three-position spans",
     "difficulty": "medium",
-    "text": "In a row of 32 people, A is 9th from the left and B is 12th from the right. How many stand strictly between them?",
+    "text": "Three consecutive seats numbered from the left are occupied by P, Q, R in that order. P is eighth from the left; R is sixth from the right. How many seats are in the row?",
     "options": [
       "13",
-      "10",
-      "12",
-      "11"
+      "14",
+      "16",
+      "15"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 13 includes both endpoints.\n\nB. Incorrect. 10 subtracts one too many.\n\nC. Incorrect. 12 is position difference including one endpoint.\n\nD. Correct. B is 21st from left. Between 9 and 21 are 21−9−1=11 people.",
+    "rationale": "A. Incorrect. 13 treats P as R.\n\nB. Incorrect. 14 misses one seat between P and R.\n\nC. Incorrect. 16 double-counts R.\n\nD. Correct. R is 10th from left and 6th from right, so total=10+6−1=15.",
     "optionRationales": [
-      "13 includes both endpoints.",
-      "10 subtracts one too many.",
-      "12 is position difference including one endpoint.",
-      "B is 21st from left. Between 9 and 21 are 21−9−1=11 people."
+      "13 treats P as R.",
+      "14 misses one seat between P and R.",
+      "16 double-counts R.",
+      "R is 10th from left and 6th from right, so total=10+6−1=15."
     ],
     "reviewed": false,
     "source": {
@@ -849,20 +849,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "32 लोगों की पंक्ति में A बाएँ से 9वाँ और B दाएँ से 12वाँ है। दोनों के बीच कितने लोग हैं (A और B को छोड़कर)?",
+        "text": "बाएँ से क्रमांकित तीन लगातार सीटों पर P, Q, R इसी क्रम में बैठे हैं। P बाएँ से आठवाँ और R दाएँ से छठा है। पंक्ति में कितनी सीटें हैं?",
         "options": [
           "13",
-          "10",
-          "12",
-          "11"
+          "14",
+          "16",
+          "15"
         ],
         "optionRationales": [
-          "13 में दोनों छोर भी गिने गए हैं।",
-          "10 में एक अधिक घटाया गया है।",
-          "12 स्थानों का अंतर है, जिसमें एक छोर गिना गया है।",
-          "B बाएँ से 21वाँ है। 9 और 21 के बीच 21−9−1=11 लोग हैं।"
+          "13 में P को R मान लिया गया है।",
+          "14 में P और R की दूरी में एक सीट कम ली गई है।",
+          "16 में R को दो बार गिना गया है।",
+          "R बाएँ से 10वाँ और दाएँ से 6वाँ है, इसलिए कुल=10+6−1=15।"
         ],
-        "rationale": "A. गलत। 13 में दोनों छोर भी गिने गए हैं।\n\nB. गलत। 10 में एक अधिक घटाया गया है।\n\nC. गलत। 12 स्थानों का अंतर है, जिसमें एक छोर गिना गया है।\n\nD. सही। B बाएँ से 21वाँ है। 9 और 21 के बीच 21−9−1=11 लोग हैं।"
+        "rationale": "A. गलत। 13 में P को R मान लिया गया है।\n\nB. गलत। 14 में P और R की दूरी में एक सीट कम ली गई है।\n\nC. गलत। 16 में R को दो बार गिना गया है।\n\nD. सही। R बाएँ से 10वाँ और दाएँ से 6वाँ है, इसलिए कुल=10+6−1=15।"
       }
     }
   },
@@ -973,22 +973,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-syllogism",
     "topicId": "syllogism",
-    "objective": "Deduce exclusion from universal inclusion and exclusion",
+    "objective": "Deduce guaranteed intersection using union coverage and counts",
     "difficulty": "medium",
-    "text": "All signal lamps are electrical devices. No electrical device in this set is a wooden tool. Which conclusion follows?",
+    "text": "Among 20 workers, 14 have badge X and 11 have badge Y. Every worker has at least one of the two badges. How many workers have both badges?",
     "options": [
-      "Some signal lamps are wooden tools",
-      "All wooden tools are signal lamps",
-      "No signal lamp in this set is a wooden tool",
-      "All electrical devices are signal lamps"
+      "9",
+      "6",
+      "5",
+      "3"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. It contradicts the exclusion.\n\nB. Incorrect. The reverse inclusion is unsupported.\n\nC. Correct. Signal lamps belong to the excluded electrical category, so none are wooden tools.\n\nD. Incorrect. The first statement does not allow its converse.",
+    "rationale": "A. Incorrect. 9 have only X.\n\nB. Incorrect. 6 have only Y.\n\nC. Correct. By inclusion-exclusion, |X∩Y|=14+11−20=5.\n\nD. Incorrect. 3 is the difference between the two totals.",
     "optionRationales": [
-      "It contradicts the exclusion.",
-      "The reverse inclusion is unsupported.",
-      "Signal lamps belong to the excluded electrical category, so none are wooden tools.",
-      "The first statement does not allow its converse."
+      "9 have only X.",
+      "6 have only Y.",
+      "By inclusion-exclusion, |X∩Y|=14+11−20=5.",
+      "3 is the difference between the two totals."
     ],
     "reviewed": false,
     "source": {
@@ -1002,20 +1002,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "सभी सिग्नल लैंप विद्युत उपकरण हैं। इस समुच्चय में कोई विद्युत उपकरण लकड़ी का औजार नहीं है। कौन-सा निष्कर्ष निकलता है?",
+        "text": "20 कर्मचारियों में 14 के पास बैज X और 11 के पास बैज Y है। हर कर्मचारी के पास इन दोनों में से कम-से-कम एक बैज है। दोनों बैज कितने कर्मचारियों के पास हैं?",
         "options": [
-          "कुछ सिग्नल लैंप लकड़ी के औजार हैं",
-          "सभी लकड़ी के औजार सिग्नल लैंप हैं",
-          "इस समुच्चय में कोई सिग्नल लैंप लकड़ी का औजार नहीं है",
-          "सभी विद्युत उपकरण सिग्नल लैंप हैं"
+          "9",
+          "6",
+          "5",
+          "3"
         ],
         "optionRationales": [
-          "यह निषेध के विपरीत है।",
-          "उलटा समावेशन समर्थित नहीं है।",
-          "सिग्नल लैंप निषिद्ध विद्युत श्रेणी में हैं, इसलिए कोई लकड़ी का औजार नहीं है।",
-          "पहला कथन अपना उलटा सिद्ध नहीं करता।"
+          "9 के पास केवल X है।",
+          "6 के पास केवल Y है।",
+          "समावेशन-बहिष्करण से |X∩Y|=14+11−20=5।",
+          "3 दोनों कुल संख्याओं का अंतर है।"
         ],
-        "rationale": "A. गलत। यह निषेध के विपरीत है।\n\nB. गलत। उलटा समावेशन समर्थित नहीं है।\n\nC. सही। सिग्नल लैंप निषिद्ध विद्युत श्रेणी में हैं, इसलिए कोई लकड़ी का औजार नहीं है।\n\nD. गलत। पहला कथन अपना उलटा सिद्ध नहीं करता।"
+        "rationale": "A. गलत। 9 के पास केवल X है।\n\nB. गलत। 6 के पास केवल Y है।\n\nC. सही। समावेशन-बहिष्करण से |X∩Y|=14+11−20=5।\n\nD. गलत। 3 दोनों कुल संख्याओं का अंतर है।"
       }
     }
   },
@@ -1024,22 +1024,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-syllogism",
     "topicId": "syllogism",
-    "objective": "Infer particular existential conclusion from set overlap and inclusion",
+    "objective": "Infer set relationship from a necessary condition and its contrapositive",
     "difficulty": "medium",
-    "text": "Some clerks are cyclists. Every cyclist in this group is registered. Which conclusion necessarily follows?",
+    "text": "A rule says that any valid pass must carry a red stamp or a blue stamp (or both). A particular pass has neither stamp. What can be concluded?",
     "options": [
-      "Some clerks are registered",
-      "No clerk is registered",
-      "Every registered person is a clerk",
-      "Every clerk is registered"
+      "The pass is not valid.",
+      "The pass is valid.",
+      "All red-stamped passes are valid.",
+      "No blue-stamped pass is valid."
     ],
     "answer": 0,
-    "rationale": "A. Correct. The clerks who cycle belong to the registered group.\n\nB. Incorrect. At least some clerks are registered.\n\nC. Incorrect. Registered people can include non-clerks.\n\nD. Incorrect. Other clerks may not cycle or be registered.",
+    "rationale": "A. Correct. A valid pass necessarily has at least one stamp; neither stamp rules out validity.\n\nB. Incorrect. It violates a necessary condition of validity.\n\nC. Incorrect. The rule does not say a red stamp alone is sufficient.\n\nD. Incorrect. The rule allows blue stamps on valid passes.",
     "optionRationales": [
-      "The clerks who cycle belong to the registered group.",
-      "At least some clerks are registered.",
-      "Registered people can include non-clerks.",
-      "Other clerks may not cycle or be registered."
+      "A valid pass necessarily has at least one stamp; neither stamp rules out validity.",
+      "It violates a necessary condition of validity.",
+      "The rule does not say a red stamp alone is sufficient.",
+      "The rule allows blue stamps on valid passes."
     ],
     "reviewed": false,
     "source": {
@@ -1053,20 +1053,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "कुछ लिपिक साइकिल चालक हैं। इस समूह का हर साइकिल चालक पंजीकृत है। कौन-सा निष्कर्ष अनिवार्य रूप से निकलता है?",
+        "text": "एक नियम के अनुसार किसी भी वैध पास पर लाल या नीली मुहर (या दोनों) होना अनिवार्य है। एक पास पर दोनों में से कोई भी मुहर नहीं है। क्या निष्कर्ष निकलता है?",
         "options": [
-          "कुछ लिपिक पंजीकृत हैं",
-          "कोई लिपिक पंजीकृत नहीं है",
-          "हर पंजीकृत व्यक्ति लिपिक है",
-          "हर लिपिक पंजीकृत है"
+          "पास वैध नहीं है।",
+          "पास वैध है।",
+          "सभी लाल मुहर वाले पास वैध हैं।",
+          "कोई नीली मुहर वाला पास वैध नहीं है।"
         ],
         "optionRationales": [
-          "साइकिल चलाने वाले लिपिक पंजीकृत समूह में हैं।",
-          "कम-से-कम कुछ लिपिक पंजीकृत हैं।",
-          "पंजीकृत लोगों में गैर-लिपिक भी हो सकते हैं।",
-          "अन्य लिपिक साइकिल चालक या पंजीकृत न भी हों।"
+          "वैध पास पर कम-से-कम एक मुहर आवश्यक है; दोनों का अभाव वैधता को नकारता है।",
+          "यह वैधता की आवश्यक शर्त तोड़ता है।",
+          "नियम यह नहीं कहता कि केवल लाल मुहर पर्याप्त है।",
+          "नियम वैध पास पर नीली मुहर की अनुमति देता है।"
         ],
-        "rationale": "A. सही। साइकिल चलाने वाले लिपिक पंजीकृत समूह में हैं।\n\nB. गलत। कम-से-कम कुछ लिपिक पंजीकृत हैं।\n\nC. गलत। पंजीकृत लोगों में गैर-लिपिक भी हो सकते हैं।\n\nD. गलत। अन्य लिपिक साइकिल चालक या पंजीकृत न भी हों।"
+        "rationale": "A. सही। वैध पास पर कम-से-कम एक मुहर आवश्यक है; दोनों का अभाव वैधता को नकारता है।\n\nB. गलत। यह वैधता की आवश्यक शर्त तोड़ता है।\n\nC. गलत। नियम यह नहीं कहता कि केवल लाल मुहर पर्याप्त है।\n\nD. गलत। नियम वैध पास पर नीली मुहर की अनुमति देता है।"
       }
     }
   },
@@ -1177,22 +1177,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-clock",
     "topicId": "clock",
-    "objective": "Use angular movement of minute hand for partial hour",
+    "objective": "Infer elapsed time from relative progress of hour hand",
     "difficulty": "medium",
-    "text": "Through what angle does the minute hand of a clock turn between 10:08 and 10:33?",
+    "text": "At exactly 7:00, the hour hand of a correctly running clock points to 7. After how many minutes will it first be one-third of the way from 7 to 8?",
     "options": [
-      "180°",
-      "125°",
-      "150°",
-      "25°"
+      "10",
+      "30",
+      "20",
+      "40"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 180 corresponds to 30 minutes.\n\nB. Incorrect. 125 incorrectly uses 5° per minute.\n\nC. Correct. Minute hand turns 6° per minute. 25×6=150°.\n\nD. Incorrect. 25 is elapsed minutes.",
+    "rationale": "A. Incorrect. 10 minutes is one-sixth of the interval.\n\nB. Incorrect. 30 minutes is one-half.\n\nC. Correct. The hour hand moves from 7 to 8 in 60 minutes, so one-third takes 20 minutes.\n\nD. Incorrect. 40 minutes is two-thirds.",
     "optionRationales": [
-      "180 corresponds to 30 minutes.",
-      "125 incorrectly uses 5° per minute.",
-      "Minute hand turns 6° per minute. 25×6=150°.",
-      "25 is elapsed minutes."
+      "10 minutes is one-sixth of the interval.",
+      "30 minutes is one-half.",
+      "The hour hand moves from 7 to 8 in 60 minutes, so one-third takes 20 minutes.",
+      "40 minutes is two-thirds."
     ],
     "reviewed": false,
     "source": {
@@ -1206,20 +1206,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "10:08 से 10:33 के बीच घड़ी की मिनट की सुई कितने कोण से घूमती है?",
+        "text": "ठीक 7:00 बजे सही चलती घड़ी की घंटे की सुई 7 पर है। कितने मिनट बाद वह पहली बार 7 से 8 तक की दूरी का एक-तिहाई तय करेगी?",
         "options": [
-          "180°",
-          "125°",
-          "150°",
-          "25°"
+          "10",
+          "30",
+          "20",
+          "40"
         ],
         "optionRationales": [
-          "180° के लिए 30 मिनट चाहिए।",
-          "125° में गलत 5° प्रति मिनट लिया गया है।",
-          "मिनट की सुई 6° प्रति मिनट घूमती है। 25×6=150°।",
-          "25 बीते मिनट हैं।"
+          "10 मिनट इस अंतराल का एक-छठा है।",
+          "30 मिनट आधा है।",
+          "घंटे की सुई 7 से 8 तक 60 मिनट में जाती है; एक-तिहाई में 20 मिनट लगते हैं।",
+          "40 मिनट दो-तिहाई है।"
         ],
-        "rationale": "A. गलत। 180° के लिए 30 मिनट चाहिए।\n\nB. गलत। 125° में गलत 5° प्रति मिनट लिया गया है।\n\nC. सही। मिनट की सुई 6° प्रति मिनट घूमती है। 25×6=150°।\n\nD. गलत। 25 बीते मिनट हैं।"
+        "rationale": "A. गलत। 10 मिनट इस अंतराल का एक-छठा है।\n\nB. गलत। 30 मिनट आधा है।\n\nC. सही। घंटे की सुई 7 से 8 तक 60 मिनट में जाती है; एक-तिहाई में 20 मिनट लगते हैं।\n\nD. गलत। 40 मिनट दो-तिहाई है।"
       }
     }
   },
@@ -1279,22 +1279,22 @@
     "section": "reasoning",
     "chapterId": "reasoning-words",
     "topicId": "words",
-    "objective": "Count positions occupied by the same letter after all vowels are removed from a word",
-    "difficulty": "easy",
-    "text": "Remove the vowels A, E, I, O, U from the word STATISTICS. How many T's remain?",
+    "objective": "Identify remaining occurrences after position-specific deletion",
+    "difficulty": "medium",
+    "text": "In the string ENGINEERING, delete the third and seventh characters of the original string. How many letters E remain?",
     "options": [
-      "3",
       "2",
-      "4",
-      "1"
+      "3",
+      "1",
+      "4"
     ],
     "answer": 0,
-    "rationale": "A. Correct. The consonant string is STTSTCS, which contains three T's.\n\nB. Incorrect. 2 misses one T.\n\nC. Incorrect. 4 counts an extra T.\n\nD. Incorrect. 1 misses two T's.",
+    "rationale": "A. Correct. E occurs at positions 1,6,7. Positions 3 and 7 are G and E, so two E letters remain.\n\nB. Incorrect. 3 fails to delete the E in position 7.\n\nC. Incorrect. 1 incorrectly assumes two E letters were removed.\n\nD. Incorrect. 4 exceeds the original E count.",
     "optionRationales": [
-      "The consonant string is STTSTCS, which contains three T's.",
-      "2 misses one T.",
-      "4 counts an extra T.",
-      "1 misses two T's."
+      "E occurs at positions 1,6,7. Positions 3 and 7 are G and E, so two E letters remain.",
+      "3 fails to delete the E in position 7.",
+      "1 incorrectly assumes two E letters were removed.",
+      "4 exceeds the original E count."
     ],
     "reviewed": false,
     "source": {
@@ -1308,20 +1308,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "STATISTICS शब्द से स्वर A, E, I, O, U हटा दें। कितने T शेष हैं?",
+        "text": "ENGINEERING अक्षर-समूह के मूल क्रम से तीसरा और सातवाँ अक्षर हटाएँ। कितने E शेष हैं?",
         "options": [
-          "3",
           "2",
-          "4",
-          "1"
+          "3",
+          "1",
+          "4"
         ],
         "optionRationales": [
-          "व्यंजन शृंखला STTSTCS में तीन T हैं।",
-          "2 में एक T छूटता है।",
-          "4 में एक अतिरिक्त T गिना गया है।",
-          "1 में दो T छूटते हैं।"
+          "E स्थान 1,6,7 पर है। स्थान 3 और 7 पर G और E हैं, इसलिए दो E शेष हैं।",
+          "3 में सातवें स्थान का E नहीं हटाया गया है।",
+          "1 में दो E हटाए गए मान लिए गए हैं।",
+          "4 मूल E की संख्या से अधिक है।"
         ],
-        "rationale": "A. सही। व्यंजन शृंखला STTSTCS में तीन T हैं।\n\nB. गलत। 2 में एक T छूटता है।\n\nC. गलत। 4 में एक अतिरिक्त T गिना गया है।\n\nD. गलत। 1 में दो T छूटते हैं।"
+        "rationale": "A. सही। E स्थान 1,6,7 पर है। स्थान 3 और 7 पर G और E हैं, इसलिए दो E शेष हैं।\n\nB. गलत। 3 में सातवें स्थान का E नहीं हटाया गया है।\n\nC. गलत। 1 में दो E हटाए गए मान लिए गए हैं।\n\nD. गलत। 4 मूल E की संख्या से अधिक है।"
       }
     }
   },

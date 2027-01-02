@@ -53,29 +53,29 @@
   {
     "id": "rrb:level1-cbt-m08-g02",
     "section": "general-awareness",
-    "chapterId": "current-affairs-sports",
-    "topicId": "current-affairs-sports",
-    "objective": "Identify the production focus of the October 2026 Khelo India sports manufacturing scheme",
+    "chapterId": "current-affairs-health",
+    "topicId": "current-affairs-health",
+    "objective": "Identify composition of JOSH youth teams announced in October 2026",
     "difficulty": "medium",
-    "text": "In October 2026 the Union Cabinet approved a new manufacturing-focused programme under Khelo India. Which sector is it intended to strengthen?",
+    "text": "Under the JOSH youth initiative against tuberculosis launched in October 2026, the teams draw their ten young participants from which two groups?",
     "options": [
-      "Sports broadcasting services",
-      "Sports equipment and goods manufacturing",
-      "Athlete health insurance",
-      "Construction of metro rail coaches"
+      "Scouts and Guides only",
+      "MY Bharat volunteers and NCC cadets",
+      "National Sports Federations and railway trainees",
+      "ASHA workers and district judges"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. The programme is not aimed primarily at broadcasting rights or services.\n\nB. Correct. The Khelo India Sports Goods Manufacturing Scheme was approved on 28 October 2026 to expand domestic sports goods production and investment.\n\nC. Incorrect. Insurance coverage is not the stated manufacturing focus.\n\nD. Incorrect. Metro coach manufacturing is unrelated to this sports-sector programme.",
+    "rationale": "A. Incorrect. Scouts and Guides are not the stated constituent groups.\n\nB. Correct. PIB reports five MY Bharat volunteers and five National Cadet Corps cadets per team.\n\nC. Incorrect. Sports federations and railway trainees are unrelated to this team composition.\n\nD. Incorrect. These are not the two youth groups in the stated design.",
     "optionRationales": [
-      "The programme is not aimed primarily at broadcasting rights or services.",
-      "The Khelo India Sports Goods Manufacturing Scheme was approved on 28 October 2026 to expand domestic sports goods production and investment.",
-      "Insurance coverage is not the stated manufacturing focus.",
-      "Metro coach manufacturing is unrelated to this sports-sector programme."
+      "Scouts and Guides are not the stated constituent groups.",
+      "PIB reports five MY Bharat volunteers and five National Cadet Corps cadets per team.",
+      "Sports federations and railway trainees are unrelated to this team composition.",
+      "These are not the two youth groups in the stated design."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original current-affairs application. PIB ministry year-end review 2026, Khelo India Sports Goods Manufacturing Scheme: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1. Independent editorial review pending."
+      "reference": "PIB 2026 youth and sports review, Youth Action against Tuberculosis, JOSH team composition: https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=5."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -84,20 +84,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "अक्टूबर 2026 में केंद्रीय मंत्रिमंडल ने खेलो इंडिया के अंतर्गत विनिर्माण पर केंद्रित एक नया कार्यक्रम मंजूर किया। इसका उद्देश्य किस क्षेत्र को मजबूत करना है?",
+        "text": "अक्टूबर 2026 में शुरू हुई तपेदिक विरुद्ध युवा पहल JOSH की टीमों के दस युवा सदस्य किन दो समूहों से आते हैं?",
         "options": [
-          "खेल प्रसारण सेवाएँ",
-          "खेल उपकरण और सामग्री का विनिर्माण",
-          "खिलाड़ियों का स्वास्थ्य बीमा",
-          "मेट्रो रेल कोचों का निर्माण"
+          "केवल स्काउट और गाइड",
+          "MY Bharat स्वयंसेवक और NCC कैडेट",
+          "राष्ट्रीय खेल महासंघ और रेलवे प्रशिक्षु",
+          "आशा कार्यकर्ता और जिला न्यायाधीश"
         ],
         "optionRationales": [
-          "यह कार्यक्रम मुख्य रूप से प्रसारण अधिकार या सेवाओं के लिए नहीं है।",
-          "28 अक्टूबर 2026 को खेलो इंडिया खेल सामग्री विनिर्माण योजना को घरेलू उत्पादन और निवेश बढ़ाने के लिए मंजूरी दी गई।",
-          "बीमा कवरेज इस विनिर्माण कार्यक्रम का घोषित उद्देश्य नहीं है।",
-          "मेट्रो कोच निर्माण इस खेल क्षेत्र के कार्यक्रम से संबंधित नहीं है।"
+          "स्काउट और गाइड बताए गए घटक समूह नहीं हैं।",
+          "PIB के अनुसार हर टीम में पाँच MY Bharat स्वयंसेवक और पाँच राष्ट्रीय कैडेट कोर कैडेट हैं।",
+          "खेल महासंघ और रेलवे प्रशिक्षु इस टीम गठन से संबंधित नहीं हैं।",
+          "ये बताए गए दोनों युवा समूह नहीं हैं।"
         ],
-        "rationale": "A. गलत। यह कार्यक्रम मुख्य रूप से प्रसारण अधिकार या सेवाओं के लिए नहीं है।\n\nB. सही। 28 अक्टूबर 2026 को खेलो इंडिया खेल सामग्री विनिर्माण योजना को घरेलू उत्पादन और निवेश बढ़ाने के लिए मंजूरी दी गई।\n\nC. गलत। बीमा कवरेज इस विनिर्माण कार्यक्रम का घोषित उद्देश्य नहीं है।\n\nD. गलत। मेट्रो कोच निर्माण इस खेल क्षेत्र के कार्यक्रम से संबंधित नहीं है।"
+        "rationale": "A. गलत। स्काउट और गाइड बताए गए घटक समूह नहीं हैं।\n\nB. सही। PIB के अनुसार हर टीम में पाँच MY Bharat स्वयंसेवक और पाँच राष्ट्रीय कैडेट कोर कैडेट हैं।\n\nC. गलत। खेल महासंघ और रेलवे प्रशिक्षु इस टीम गठन से संबंधित नहीं हैं।\n\nD. गलत। ये बताए गए दोनों युवा समूह नहीं हैं।"
       }
     }
   },
@@ -463,27 +463,27 @@
     "section": "general-awareness",
     "chapterId": "polity",
     "topicId": "polity",
-    "objective": "Identify constitutional property right provision",
+    "objective": "Identify destination of Finance Commission recommendations under Article 281",
     "difficulty": "medium",
-    "text": "Which constitutional article protects a person from being deprived of property except under authority of law?",
+    "text": "Under Article 281 of the Indian Constitution, before whom must the President cause the Finance Commission's recommendations and an explanatory memorandum on action taken to be laid?",
     "options": [
-      "Article 300A",
-      "Article 21A",
-      "Article 51A",
-      "Article 280"
+      "Each House of Parliament",
+      "Only the Lok Sabha",
+      "Only the Supreme Court",
+      "The Election Commission"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Article 300A addresses deprivation of property.\n\nB. Incorrect. Article 21A addresses children's education.\n\nC. Incorrect. Article 51A lists fundamental duties.\n\nD. Incorrect. Article 280 concerns the Finance Commission.",
+    "rationale": "A. Correct. Article 281 requires presentation to both Houses of Parliament.\n\nB. Incorrect. The requirement is not limited to Lok Sabha.\n\nC. Incorrect. The Supreme Court is not the specified recipient.\n\nD. Incorrect. The Election Commission does not receive these recommendations under Article 281.",
     "optionRationales": [
-      "Article 300A addresses deprivation of property.",
-      "Article 21A addresses children's education.",
-      "Article 51A lists fundamental duties.",
-      "Article 280 concerns the Finance Commission."
+      "Article 281 requires presentation to both Houses of Parliament.",
+      "The requirement is not limited to Lok Sabha.",
+      "The Supreme Court is not the specified recipient.",
+      "The Election Commission does not receive these recommendations under Article 281."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Constitution of India, Article 300A, p.170: https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=200"
+      "reference": "Constitution of India, Article 281, Part XII, p.163 (PDF p.193): https://www.legislative.gov.in/static/uploads/2025/07/a9a17323c7cf9baa66a29fa8887e5c3e.pdf#page=193."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -492,20 +492,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "कौन-सा संवैधानिक अनुच्छेद विधि के प्राधिकार के बिना किसी व्यक्ति को उसकी संपत्ति से वंचित किए जाने से सुरक्षा देता है?",
+        "text": "भारतीय संविधान के अनुच्छेद 281 के अनुसार राष्ट्रपति वित्त आयोग की सिफारिशें और उन पर की गई कार्रवाई का स्पष्टीकरण ज्ञापन किसके समक्ष रखवाते हैं?",
         "options": [
-          "अनुच्छेद 300A",
-          "अनुच्छेद 21A",
-          "अनुच्छेद 51A",
-          "अनुच्छेद 280"
+          "संसद के प्रत्येक सदन",
+          "केवल लोकसभा",
+          "केवल उच्चतम न्यायालय",
+          "निर्वाचन आयोग"
         ],
         "optionRationales": [
-          "अनुच्छेद 300A संपत्ति से वंचित किए जाने के बारे में है।",
-          "अनुच्छेद 21A बच्चों की शिक्षा पर है।",
-          "अनुच्छेद 51A मूल कर्तव्य सूचीबद्ध करता है।",
-          "अनुच्छेद 280 वित्त आयोग से संबंधित है।"
+          "अनुच्छेद 281 के अनुसार यह संसद के दोनों सदनों में रखा जाना आवश्यक है।",
+          "आवश्यकता केवल लोकसभा तक सीमित नहीं है।",
+          "उच्चतम न्यायालय निर्दिष्ट प्राप्तकर्ता नहीं है।",
+          "अनुच्छेद 281 के अनुसार निर्वाचन आयोग को ये सिफारिशें नहीं भेजी जातीं।"
         ],
-        "rationale": "A. सही। अनुच्छेद 300A संपत्ति से वंचित किए जाने के बारे में है।\n\nB. गलत। अनुच्छेद 21A बच्चों की शिक्षा पर है।\n\nC. गलत। अनुच्छेद 51A मूल कर्तव्य सूचीबद्ध करता है।\n\nD. गलत। अनुच्छेद 280 वित्त आयोग से संबंधित है।"
+        "rationale": "A. सही। अनुच्छेद 281 के अनुसार यह संसद के दोनों सदनों में रखा जाना आवश्यक है।\n\nB. गलत। आवश्यकता केवल लोकसभा तक सीमित नहीं है।\n\nC. गलत। उच्चतम न्यायालय निर्दिष्ट प्राप्तकर्ता नहीं है।\n\nD. गलत। अनुच्छेद 281 के अनुसार निर्वाचन आयोग को ये सिफारिशें नहीं भेजी जातीं।"
       }
     }
   },
@@ -565,27 +565,27 @@
     "section": "general-awareness",
     "chapterId": "history",
     "topicId": "history",
-    "objective": "Recognise ancient city by water management and location",
+    "objective": "Identify Sultan associated with Champaner as a capital",
     "difficulty": "medium",
-    "text": "Which Harappan city on Khadir island is particularly noted for its sophisticated ancient water management system?",
+    "text": "Which Gujarat Sultan made Champaner his capital after the conquest of the Pavagadh hill-fort in 1484?",
     "options": [
-      "Dholavira",
-      "Lothal",
-      "Rakhigarhi",
-      "Kalibangan"
+      "Mahmud Begada",
+      "Iltutmish",
+      "Muhammad bin Tughlaq",
+      "Alauddin Khalji"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Dholavira, in Gujarat's Khadir island, is noted for water management.\n\nB. Incorrect. Lothal is another Harappan site but not on Khadir island.\n\nC. Incorrect. Rakhigarhi is in Haryana.\n\nD. Incorrect. Kalibangan is in Rajasthan.",
+    "rationale": "A. Correct. UNESCO's description identifies Sultan Mahmud Begada's decision to establish the capital there.\n\nB. Incorrect. Iltutmish ruled Delhi in the thirteenth century.\n\nC. Incorrect. Muhammad bin Tughlaq ruled Delhi in the fourteenth century.\n\nD. Incorrect. Alauddin Khalji preceded the 1484 event.",
     "optionRationales": [
-      "Dholavira, in Gujarat's Khadir island, is noted for water management.",
-      "Lothal is another Harappan site but not on Khadir island.",
-      "Rakhigarhi is in Haryana.",
-      "Kalibangan is in Rajasthan."
+      "UNESCO's description identifies Sultan Mahmud Begada's decision to establish the capital there.",
+      "Iltutmish ruled Delhi in the thirteenth century.",
+      "Muhammad bin Tughlaq ruled Delhi in the fourteenth century.",
+      "Alauddin Khalji preceded the 1484 event."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "UNESCO Dholavira: https://whc.unesco.org/en/list/1645"
+      "reference": "UNESCO World Heritage Centre, Champaner-Pavagadh Archaeological Park, historical description: https://whc.unesco.org/en/list/1101/."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -594,20 +594,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "खदिर द्वीप पर स्थित कौन-सा हड़प्पा नगर विशेष रूप से अपनी उन्नत प्राचीन जल प्रबंधन व्यवस्था के लिए प्रसिद्ध है?",
+        "text": "1484 में पावागढ़ पहाड़ी किले की विजय के बाद किस गुजरात सुल्तान ने चंपानेर को अपनी राजधानी बनाया?",
         "options": [
-          "धोलावीरा",
-          "लोथल",
-          "राखीगढ़ी",
-          "कालीबंगा"
+          "महमूद बेगड़ा",
+          "इल्तुतमिश",
+          "मुहम्मद बिन तुगलक",
+          "अलाउद्दीन खिलजी"
         ],
         "optionRationales": [
-          "गुजरात के खदिर द्वीप पर धोलावीरा जल प्रबंधन के लिए प्रसिद्ध है।",
-          "लोथल एक अन्य हड़प्पा स्थल है पर खदिर द्वीप पर नहीं।",
-          "राखीगढ़ी हरियाणा में है।",
-          "कालीबंगा राजस्थान में है।"
+          "UNESCO का विवरण सुल्तान महमूद बेगड़ा द्वारा वहाँ राजधानी स्थापित करने के निर्णय का उल्लेख करता है।",
+          "इल्तुतमिश तेरहवीं शताब्दी में दिल्ली के शासक थे।",
+          "मुहम्मद बिन तुगलक चौदहवीं शताब्दी में दिल्ली के शासक थे।",
+          "अलाउद्दीन खिलजी 1484 की घटना से पहले के शासक थे।"
         ],
-        "rationale": "A. सही। गुजरात के खदिर द्वीप पर धोलावीरा जल प्रबंधन के लिए प्रसिद्ध है।\n\nB. गलत। लोथल एक अन्य हड़प्पा स्थल है पर खदिर द्वीप पर नहीं।\n\nC. गलत। राखीगढ़ी हरियाणा में है।\n\nD. गलत। कालीबंगा राजस्थान में है।"
+        "rationale": "A. सही। UNESCO का विवरण सुल्तान महमूद बेगड़ा द्वारा वहाँ राजधानी स्थापित करने के निर्णय का उल्लेख करता है।\n\nB. गलत। इल्तुतमिश तेरहवीं शताब्दी में दिल्ली के शासक थे।\n\nC. गलत। मुहम्मद बिन तुगलक चौदहवीं शताब्दी में दिल्ली के शासक थे।\n\nD. गलत। अलाउद्दीन खिलजी 1484 की घटना से पहले के शासक थे।"
       }
     }
   },
@@ -716,29 +716,29 @@
   {
     "id": "rrb:level1-cbt-m08-g15",
     "section": "general-awareness",
-    "chapterId": "culture",
-    "topicId": "culture",
-    "objective": "Identify temple represented as Surya's chariot",
+    "chapterId": "current-affairs-culture",
+    "topicId": "current-affairs-culture",
+    "objective": "Identify purpose of the Gyan Bharatam National Digital Repository",
     "difficulty": "easy",
-    "text": "Which Indian temple is famous for its architectural representation of the sun god Surya's chariot with carved wheels?",
+    "text": "The Ministry of Culture's 2026 review describes the National Digital Repository under Gyan Bharatam Mission. What type of cultural material is central to this repository?",
     "options": [
-      "Golden Temple",
-      "Sun Temple, Konark",
-      "Kedarnath Temple",
-      "Meenakshi Temple"
+      "Railway reservation records",
+      "Digitised manuscripts",
+      "Satellite weather images",
+      "Sports equipment catalogues"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Golden Temple is a Sikh gurdwara.\n\nB. Correct. Konark's Sun Temple represents Surya's chariot.\n\nC. Incorrect. Kedarnath is a Shiva temple.\n\nD. Incorrect. Meenakshi Temple is dedicated to Meenakshi and Sundareshwarar.",
+    "rationale": "A. Incorrect. Train booking records are not its cultural focus.\n\nB. Correct. The mission surveys, conserves and digitises manuscripts for the repository.\n\nC. Incorrect. Weather images are not the purpose of this repository.\n\nD. Incorrect. Sports equipment catalogues are unrelated to manuscript preservation.",
     "optionRationales": [
-      "Golden Temple is a Sikh gurdwara.",
-      "Konark's Sun Temple represents Surya's chariot.",
-      "Kedarnath is a Shiva temple.",
-      "Meenakshi Temple is dedicated to Meenakshi and Sundareshwarar."
+      "Train booking records are not its cultural focus.",
+      "The mission surveys, conserves and digitises manuscripts for the repository.",
+      "Weather images are not the purpose of this repository.",
+      "Sports equipment catalogues are unrelated to manuscript preservation."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "UNESCO Sun Temple Konarak: https://whc.unesco.org/en/list/246/"
+      "reference": "PIB Ministry of Culture Year End Review 2026, Gyan Bharatam Mission National Digital Repository: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351088&lang=1&reg=48."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -747,20 +747,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "कौन-सा भारतीय मंदिर नक्काशीदार पहियों वाले सूर्य देव के रथ के वास्तुशिल्पीय रूप के लिए प्रसिद्ध है?",
+        "text": "संस्कृति मंत्रालय की 2026 समीक्षा ज्ञान भारतम् मिशन के अंतर्गत राष्ट्रीय डिजिटल भंडार का वर्णन करती है। इस भंडार में मुख्यतः किस प्रकार की सांस्कृतिक सामग्री रखी जाती है?",
         "options": [
-          "स्वर्ण मंदिर",
-          "कोणार्क का सूर्य मंदिर",
-          "केदारनाथ मंदिर",
-          "मीनाक्षी मंदिर"
+          "रेलवे आरक्षण अभिलेख",
+          "डिजिटीकृत पांडुलिपियाँ",
+          "उपग्रह मौसम चित्र",
+          "खेल उपकरण सूचियाँ"
         ],
         "optionRationales": [
-          "स्वर्ण मंदिर एक सिख गुरुद्वारा है।",
-          "कोणार्क सूर्य मंदिर सूर्य के रथ को दर्शाता है।",
-          "केदारनाथ शिव मंदिर है।",
-          "मीनाक्षी मंदिर मीनाक्षी और सुंदरेश्वर को समर्पित है।"
+          "रेल आरक्षण अभिलेख इसका सांस्कृतिक केंद्र नहीं हैं।",
+          "मिशन पांडुलिपियों का सर्वेक्षण, संरक्षण और भंडार के लिए डिजिटलीकरण करता है।",
+          "मौसम चित्र इस भंडार का उद्देश्य नहीं हैं।",
+          "खेल उपकरण सूचियाँ पांडुलिपि संरक्षण से संबंधित नहीं हैं।"
         ],
-        "rationale": "A. गलत। स्वर्ण मंदिर एक सिख गुरुद्वारा है।\n\nB. सही। कोणार्क सूर्य मंदिर सूर्य के रथ को दर्शाता है।\n\nC. गलत। केदारनाथ शिव मंदिर है।\n\nD. गलत। मीनाक्षी मंदिर मीनाक्षी और सुंदरेश्वर को समर्पित है।"
+        "rationale": "A. गलत। रेल आरक्षण अभिलेख इसका सांस्कृतिक केंद्र नहीं हैं।\n\nB. सही। मिशन पांडुलिपियों का सर्वेक्षण, संरक्षण और भंडार के लिए डिजिटलीकरण करता है।\n\nC. गलत। मौसम चित्र इस भंडार का उद्देश्य नहीं हैं।\n\nD. गलत। खेल उपकरण सूचियाँ पांडुलिपि संरक्षण से संबंधित नहीं हैं।"
       }
     }
   },
@@ -820,27 +820,27 @@
     "section": "general-awareness",
     "chapterId": "geography",
     "topicId": "geography",
-    "objective": "Explain Western Ghats influence on monsoon",
+    "objective": "Recognise Keoladeo wetland management in semi-arid landscape",
     "difficulty": "medium",
-    "text": "Why do the western slopes of the Western Ghats generally receive abundant southwest monsoon rainfall?",
+    "text": "According to UNESCO monitoring documentation, which feature helps sustain Keoladeo National Park's freshwater wetland ecosystem in a semi-arid setting?",
     "options": [
-      "The slopes are entirely below sea level",
-      "The region has no seasonal winds",
-      "Moist winds rise against the mountains and cool",
-      "The mountains repel moist air completely"
+      "Permanent ocean tides",
+      "Glacial ice throughout the year",
+      "Managed seasonal water regime",
+      "Coastal coral reef growth"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Mountain slopes lie above sea level.\n\nB. Incorrect. Seasonal southwest monsoon winds are significant.\n\nC. Correct. The Ghats intercept moist monsoon winds and force air upward, favouring rainfall.\n\nD. Incorrect. The winds rise rather than being completely repelled.",
+    "rationale": "A. Incorrect. It is not a tidal ocean wetland.\n\nB. Incorrect. It is not sustained by year-round glacier ice.\n\nC. Correct. The park is a managed seasonal freshwater wetland, supported by hydrological processes.\n\nD. Incorrect. Coral reef growth is a marine process.",
     "optionRationales": [
-      "Mountain slopes lie above sea level.",
-      "Seasonal southwest monsoon winds are significant.",
-      "The Ghats intercept moist monsoon winds and force air upward, favouring rainfall.",
-      "The winds rise rather than being completely repelled."
+      "It is not a tidal ocean wetland.",
+      "It is not sustained by year-round glacier ice.",
+      "The park is a managed seasonal freshwater wetland, supported by hydrological processes.",
+      "Coral reef growth is a marine process."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "UNESCO Western Ghats: https://whc.unesco.org/en/list/1342/"
+      "reference": "UNESCO Keoladeo National Park conservation documentation, para 6(a) attributes of Outstanding Universal Value, PDF page 5: https://whc.unesco.org/document/228192#page=5."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -849,20 +849,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "पश्चिमी घाट की पश्चिमी ढलानों पर सामान्यतः दक्षिण-पश्चिम मानसून से अधिक वर्षा क्यों होती है?",
+        "text": "UNESCO की निगरानी संबंधी जानकारी के अनुसार अर्ध-शुष्क परिवेश में केवलादेव राष्ट्रीय उद्यान की मीठे पानी की आर्द्रभूमि को बनाए रखने में क्या सहायक है?",
         "options": [
-          "ढलानें पूरी तरह समुद्र तल से नीचे हैं",
-          "क्षेत्र में मौसमी हवाएँ नहीं हैं",
-          "नम हवाएँ पर्वतों से ऊपर उठकर ठंडी होती हैं",
-          "पर्वत नम वायु को पूरी तरह लौटा देते हैं"
+          "स्थायी समुद्री ज्वार",
+          "पूरे वर्ष हिमानी बर्फ",
+          "प्रबंधित मौसमी जल व्यवस्था",
+          "तटीय प्रवाल भित्ति की वृद्धि"
         ],
         "optionRationales": [
-          "पर्वतीय ढलानें समुद्र तल से ऊपर हैं।",
-          "मौसमी दक्षिण-पश्चिम मानसूनी हवाएँ महत्त्वपूर्ण हैं।",
-          "घाट नम मानसूनी हवाओं को रोककर ऊपर उठने को बाध्य करते हैं, जिससे वर्षा होती है।",
-          "हवाएँ पूरी तरह लौटने की बजाय ऊपर उठती हैं।"
+          "यह समुद्री ज्वारीय आर्द्रभूमि नहीं है।",
+          "यह सालभर हिमानी बर्फ से संचालित नहीं होता।",
+          "उद्यान एक प्रबंधित मौसमी मीठे पानी की आर्द्रभूमि है, जिसे जल संबंधी प्रक्रियाएँ सहारा देती हैं।",
+          "प्रवाल भित्ति की वृद्धि समुद्री प्रक्रिया है।"
         ],
-        "rationale": "A. गलत। पर्वतीय ढलानें समुद्र तल से ऊपर हैं।\n\nB. गलत। मौसमी दक्षिण-पश्चिम मानसूनी हवाएँ महत्त्वपूर्ण हैं।\n\nC. सही। घाट नम मानसूनी हवाओं को रोककर ऊपर उठने को बाध्य करते हैं, जिससे वर्षा होती है।\n\nD. गलत। हवाएँ पूरी तरह लौटने की बजाय ऊपर उठती हैं।"
+        "rationale": "A. गलत। यह समुद्री ज्वारीय आर्द्रभूमि नहीं है।\n\nB. गलत। यह सालभर हिमानी बर्फ से संचालित नहीं होता।\n\nC. सही। उद्यान एक प्रबंधित मौसमी मीठे पानी की आर्द्रभूमि है, जिसे जल संबंधी प्रक्रियाएँ सहारा देती हैं।\n\nD. गलत। प्रवाल भित्ति की वृद्धि समुद्री प्रक्रिया है।"
       }
     }
   },
@@ -871,27 +871,27 @@
     "section": "general-awareness",
     "chapterId": "economy",
     "topicId": "economy",
-    "objective": "Identify index used in Indian inflation targeting framework",
-    "difficulty": "easy",
-    "text": "India's flexible inflation targeting framework defines the inflation target in terms of which measure?",
+    "objective": "Distinguish CBDC value storage and UPI payment mechanism",
+    "difficulty": "medium",
+    "text": "As explained in the Reserve Bank of India's October 2026 Digital Rupee FAQ, what distinguishes e₹ from UPI?",
     "options": [
-      "Index of Industrial Production",
-      "Consumer Price Index",
-      "Stock market index",
-      "Wholesale export tonnage"
+      "UPI issues legal-tender notes; e₹ is only a banking message.",
+      "e₹ is digital currency that can itself be held; UPI is a payment mechanism.",
+      "e₹ is a private cryptocurrency; UPI is legal tender.",
+      "Both are privately issued digital currencies."
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Industrial production measures output rather than consumer prices.\n\nB. Correct. The RBI Act framework uses CPI inflation.\n\nC. Incorrect. Stock market indices track securities prices.\n\nD. Incorrect. Export tonnage measures trade quantities, not general inflation.",
+    "rationale": "A. Incorrect. UPI is not the issuer of currency notes.\n\nB. Correct. RBI explains e₹ can serve as a store of value, while UPI is a means of payment.\n\nC. Incorrect. e₹ is central-bank money and UPI is not itself legal tender.\n\nD. Incorrect. e₹ is issued by RBI, and UPI is a payment mechanism.",
     "optionRationales": [
-      "Industrial production measures output rather than consumer prices.",
-      "The RBI Act framework uses CPI inflation.",
-      "Stock market indices track securities prices.",
-      "Export tonnage measures trade quantities, not general inflation."
+      "UPI is not the issuer of currency notes.",
+      "RBI explains e₹ can serve as a store of value, while UPI is a means of payment.",
+      "e₹ is central-bank money and UPI is not itself legal tender.",
+      "e₹ is issued by RBI, and UPI is a payment mechanism."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "RBI Monetary Policy Overview: https://rbi.org.in/functions/monetary-policy/overview"
+      "reference": "Reserve Bank of India, Digital Rupee (e₹) FAQ updated October 1, 2026, Q18–19: https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/DIGITALRUPEE09012025.pdf#page=4."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -900,20 +900,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "भारत के लचीले मुद्रास्फीति लक्ष्य निर्धारण ढाँचे में मुद्रास्फीति का लक्ष्य किस माप के आधार पर तय होता है?",
+        "text": "भारतीय रिज़र्व बैंक के अक्टूबर 2026 के डिजिटल रुपया FAQ के अनुसार e₹, UPI से किस प्रकार अलग है?",
         "options": [
-          "औद्योगिक उत्पादन सूचकांक",
-          "उपभोक्ता मूल्य सूचकांक",
-          "शेयर बाजार सूचकांक",
-          "थोक निर्यात की मात्रा"
+          "UPI वैध मुद्रा नोट जारी करता है; e₹ केवल बैंकिंग संदेश है।",
+          "e₹ स्वयं धारित की जा सकने वाली डिजिटल मुद्रा है; UPI भुगतान का माध्यम है।",
+          "e₹ निजी क्रिप्टोकरेंसी है; UPI वैध मुद्रा है।",
+          "दोनों निजी रूप से जारी डिजिटल मुद्राएँ हैं।"
         ],
         "optionRationales": [
-          "औद्योगिक उत्पादन उपभोक्ता मूल्यों के बजाय उत्पादन मापता है।",
-          "आरबीआई अधिनियम का ढाँचा CPI मुद्रास्फीति का उपयोग करता है।",
-          "शेयर बाजार सूचकांक प्रतिभूतियों के मूल्य मापते हैं।",
-          "निर्यात मात्रा व्यापार की मात्रा है, सामान्य मुद्रास्फीति नहीं।"
+          "UPI मुद्रा नोट जारी करने वाला निकाय नहीं है।",
+          "RBI के अनुसार e₹ मूल्य संचय का साधन हो सकता है, जबकि UPI भुगतान का माध्यम है।",
+          "e₹ केंद्रीय बैंक की मुद्रा है और UPI स्वयं वैध मुद्रा नहीं है।",
+          "e₹ RBI जारी करता है और UPI भुगतान का माध्यम है।"
         ],
-        "rationale": "A. गलत। औद्योगिक उत्पादन उपभोक्ता मूल्यों के बजाय उत्पादन मापता है।\n\nB. सही। आरबीआई अधिनियम का ढाँचा CPI मुद्रास्फीति का उपयोग करता है।\n\nC. गलत। शेयर बाजार सूचकांक प्रतिभूतियों के मूल्य मापते हैं।\n\nD. गलत। निर्यात मात्रा व्यापार की मात्रा है, सामान्य मुद्रास्फीति नहीं।"
+        "rationale": "A. गलत। UPI मुद्रा नोट जारी करने वाला निकाय नहीं है।\n\nB. सही। RBI के अनुसार e₹ मूल्य संचय का साधन हो सकता है, जबकि UPI भुगतान का माध्यम है।\n\nC. गलत। e₹ केंद्रीय बैंक की मुद्रा है और UPI स्वयं वैध मुद्रा नहीं है।\n\nD. गलत। e₹ RBI जारी करता है और UPI भुगतान का माध्यम है।"
       }
     }
   },

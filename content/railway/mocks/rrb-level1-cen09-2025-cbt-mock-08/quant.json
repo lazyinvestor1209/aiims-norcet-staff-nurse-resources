@@ -4,22 +4,22 @@
     "section": "quant",
     "chapterId": "quant-number-system",
     "topicId": "number-system",
-    "objective": "Find the least positive integer leave remainder 2 on division by both 5 and 9 but be divisible by 7",
+    "objective": "Determine integer count between consecutive squares",
     "difficulty": "medium",
-    "text": "An integer leaves remainder 2 when divided by 5 and by 9. What is the least positive such integer divisible by 7?",
+    "text": "How many integers strictly between 19² and 20² are divisible by 4?",
     "options": [
-      "92",
-      "47",
-      "182",
-      "137"
+      "10",
+      "8",
+      "9",
+      "19"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 92 has remainder 1 when divided by 7.\n\nB. Incorrect. 47 has remainder 5 when divided by 7.\n\nC. Correct. Numbers are 45k+2. The first positive multiple of 7 in this progression is 182 = 7×26.\n\nD. Incorrect. 137 has remainder 4 when divided by 7.",
+    "rationale": "A. Incorrect. 10 includes 400, an excluded endpoint.\n\nB. Incorrect. 8 omits one valid multiple.\n\nC. Correct. 361<n<400; the multiples of 4 are 364,368,…,396, giving (396−364)/4+1=9.\n\nD. Incorrect. 19 is not the count of multiples of 4.",
     "optionRationales": [
-      "92 has remainder 1 when divided by 7.",
-      "47 has remainder 5 when divided by 7.",
-      "Numbers are 45k+2. The first positive multiple of 7 in this progression is 182 = 7×26.",
-      "137 has remainder 4 when divided by 7."
+      "10 includes 400, an excluded endpoint.",
+      "8 omits one valid multiple.",
+      "361<n<400; the multiples of 4 are 364,368,…,396, giving (396−364)/4+1=9.",
+      "19 is not the count of multiples of 4."
     ],
     "reviewed": false,
     "source": {
@@ -33,20 +33,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "एक पूर्णांक को 5 और 9 दोनों से भाग देने पर शेष 2 आता है। 7 से विभाज्य ऐसा सबसे छोटा धनात्मक पूर्णांक कौन-सा है?",
+        "text": "19² और 20² के ठीक बीच की कितनी पूर्णांक संख्याएँ 4 से विभाज्य हैं?",
         "options": [
-          "92",
-          "47",
-          "182",
-          "137"
+          "10",
+          "8",
+          "9",
+          "19"
         ],
         "optionRationales": [
-          "92 को 7 से भाग देने पर शेष 1 आता है।",
-          "47 को 7 से भाग देने पर शेष 5 आता है।",
-          "संख्याएँ 45k+2 के रूप में होंगी। इस क्रम में 7 का पहला धनात्मक गुणज 182 = 7×26 है।",
-          "137 को 7 से भाग देने पर शेष 4 आता है।"
+          "10 में वर्जित अंतिम बिंदु 400 शामिल हो जाता है।",
+          "8 में एक मान्य गुणज छूटता है।",
+          "361<n<400; 4 के गुणज 364,368,…,396 हैं, अतः (396−364)/4+1=9।",
+          "19, 4 के गुणजों की संख्या नहीं है।"
         ],
-        "rationale": "A. गलत। 92 को 7 से भाग देने पर शेष 1 आता है।\n\nB. गलत। 47 को 7 से भाग देने पर शेष 5 आता है।\n\nC. सही। संख्याएँ 45k+2 के रूप में होंगी। इस क्रम में 7 का पहला धनात्मक गुणज 182 = 7×26 है।\n\nD. गलत। 137 को 7 से भाग देने पर शेष 4 आता है।"
+        "rationale": "A. गलत। 10 में वर्जित अंतिम बिंदु 400 शामिल हो जाता है।\n\nB. गलत। 8 में एक मान्य गुणज छूटता है।\n\nC. सही। 361<n<400; 4 के गुणज 364,368,…,396 हैं, अतः (396−364)/4+1=9।\n\nD. गलत। 19, 4 के गुणजों की संख्या नहीं है।"
       }
     }
   },
@@ -259,22 +259,22 @@
     "section": "quant",
     "chapterId": "quant-time-work",
     "topicId": "time-work",
-    "objective": "Determine individual completion time from combined output with partial interruption",
+    "objective": "Convert task portions and variable daily operation into work duration",
     "difficulty": "medium",
-    "text": "A and B together complete a job in 8 days. A alone completes it in 12 days. If B works without A, how many days are needed for half the job?",
+    "text": "A pump can drain a reservoir in 15 hours at full capacity. During maintenance it operates for 3 hours at full capacity, then at one-half capacity. How many further hours will it take to drain the reservoir?",
     "options": [
-      "6",
-      "24",
       "12",
-      "16"
+      "30",
+      "24",
+      "18"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 6 assumes A's rate, not B's.\n\nB. Incorrect. 24 days is the whole job.\n\nC. Correct. B's daily rate=1/8−1/12=1/24. Half the job needs 12 days.\n\nD. Incorrect. 16 doubles the joint duration.",
+    "rationale": "A. Incorrect. 12 assumes full capacity continues.\n\nB. Incorrect. 30 is the time for the entire reservoir at half capacity.\n\nC. Correct. After 3 hours, 12/15 remains. At 1/30 reservoir per hour, time=24 hours.\n\nD. Incorrect. 18 incorrectly adds 3 to 15.",
     "optionRationales": [
-      "6 assumes A's rate, not B's.",
-      "24 days is the whole job.",
-      "B's daily rate=1/8−1/12=1/24. Half the job needs 12 days.",
-      "16 doubles the joint duration."
+      "12 assumes full capacity continues.",
+      "30 is the time for the entire reservoir at half capacity.",
+      "After 3 hours, 12/15 remains. At 1/30 reservoir per hour, time=24 hours.",
+      "18 incorrectly adds 3 to 15."
     ],
     "reviewed": false,
     "source": {
@@ -288,20 +288,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "A और B मिलकर काम 8 दिनों में करते हैं। A अकेले 12 दिनों में करता है। B अकेले आधा काम कितने दिनों में करेगा?",
+        "text": "एक पंप पूरी क्षमता पर 15 घंटे में जलाशय खाली कर सकता है। रखरखाव के दौरान वह 3 घंटे पूरी क्षमता पर और फिर आधी क्षमता पर चलता है। जलाशय खाली करने में और कितने घंटे लगेंगे?",
         "options": [
-          "6",
-          "24",
           "12",
-          "16"
+          "30",
+          "24",
+          "18"
         ],
         "optionRationales": [
-          "6 दिन में B की बजाय A की दर ली गई है।",
-          "24 दिन पूरे काम के लिए हैं।",
-          "B की दैनिक दर=1/8−1/12=1/24। आधा काम 12 दिन में होगा।",
-          "16 दिन दोनों की संयुक्त अवधि के दोगुने हैं।"
+          "12 में पूरी क्षमता जारी मान ली गई है।",
+          "30 आधी क्षमता पर पूरे जलाशय का समय है।",
+          "3 घंटे बाद 12/15 भाग शेष है। 1/30 जलाशय प्रति घंटे की दर पर 24 घंटे लगेंगे।",
+          "18 में 15 में 3 गलत तरीके से जोड़े गए हैं।"
         ],
-        "rationale": "A. गलत। 6 दिन में B की बजाय A की दर ली गई है।\n\nB. गलत। 24 दिन पूरे काम के लिए हैं।\n\nC. सही। B की दैनिक दर=1/8−1/12=1/24। आधा काम 12 दिन में होगा।\n\nD. गलत। 16 दिन दोनों की संयुक्त अवधि के दोगुने हैं।"
+        "rationale": "A. गलत। 12 में पूरी क्षमता जारी मान ली गई है।\n\nB. गलत। 30 आधी क्षमता पर पूरे जलाशय का समय है।\n\nC. सही। 3 घंटे बाद 12/15 भाग शेष है। 1/30 जलाशय प्रति घंटे की दर पर 24 घंटे लगेंगे।\n\nD. गलत। 18 में 15 में 3 गलत तरीके से जोड़े गए हैं।"
       }
     }
   },
@@ -412,22 +412,22 @@
     "section": "quant",
     "chapterId": "quant-simple-interest",
     "topicId": "simple-interest",
-    "objective": "Derive the annual simple-interest rate from balances at two different times",
+    "objective": "Compare simple interest earned over unequal deposit periods",
     "difficulty": "medium",
-    "text": "An investment at simple interest amounts to ₹5,700 after two years and ₹6,400 after four years, with no additions or withdrawals. What is its annual interest rate?",
+    "text": "Two deposits earn simple interest at the same annual rate. One is ₹3,600 for 15 months; the other is ₹5,000 for 9 months. What is the ratio of interest earned by the first to the second?",
     "options": [
-      "7%",
-      "14%",
-      "6.14%",
-      "5.47%"
+      "6:5",
+      "18:25",
+      "3:2",
+      "5:6"
     ],
     "answer": 0,
-    "rationale": "A. Correct. The two-year interest difference is ₹700, so annual interest is ₹350. Principal = 5700 − 700 = ₹5,000; rate = 350/5000 × 100 = 7%.\n\nB. Incorrect. 14% uses the two-year interest rather than one year's interest as the numerator.\n\nC. Incorrect. 6.14% divides the annual interest by the two-year amount, not the principal.\n\nD. Incorrect. 5.47% divides the annual interest by the four-year amount, not the principal.",
+    "rationale": "A. Correct. With rate common, interests are proportional to 3600×15 and 5000×9, i.e. 54000:45000=6:5.\n\nB. Incorrect. 18:25 compares principals only.\n\nC. Incorrect. 3:2 does not account for both the principal and time.\n\nD. Incorrect. 5:6 reverses the requested ratio.",
     "optionRationales": [
-      "The two-year interest difference is ₹700, so annual interest is ₹350. Principal = 5700 − 700 = ₹5,000; rate = 350/5000 × 100 = 7%.",
-      "14% uses the two-year interest rather than one year's interest as the numerator.",
-      "6.14% divides the annual interest by the two-year amount, not the principal.",
-      "5.47% divides the annual interest by the four-year amount, not the principal."
+      "With rate common, interests are proportional to 3600×15 and 5000×9, i.e. 54000:45000=6:5.",
+      "18:25 compares principals only.",
+      "3:2 does not account for both the principal and time.",
+      "5:6 reverses the requested ratio."
     ],
     "reviewed": false,
     "source": {
@@ -441,20 +441,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "साधारण ब्याज पर एक निवेश की राशि दो वर्ष बाद ₹5,700 और चार वर्ष बाद ₹6,400 है। कोई अतिरिक्त जमा या निकासी नहीं हुई। वार्षिक ब्याज दर कितनी है?",
+        "text": "दो जमाओं पर समान वार्षिक दर से साधारण ब्याज मिलता है। पहली ₹3,600 की 15 माह के लिए और दूसरी ₹5,000 की 9 माह के लिए है। पहली और दूसरी के ब्याज का अनुपात क्या है?",
         "options": [
-          "7%",
-          "14%",
-          "6.14%",
-          "5.47%"
+          "6:5",
+          "18:25",
+          "3:2",
+          "5:6"
         ],
         "optionRationales": [
-          "दो वर्षों के ब्याज का अंतर ₹700 है, अतः वार्षिक ब्याज ₹350 है। मूलधन = 5700 − 700 = ₹5,000; दर = 350/5000 × 100 = 7%।",
-          "14% में एक वर्ष के बजाय दो वर्षों के ब्याज को अंश में लिया गया है।",
-          "6.14% में वार्षिक ब्याज को मूलधन के बजाय दो वर्ष बाद की राशि से भाग दिया गया है।",
-          "5.47% में वार्षिक ब्याज को मूलधन के बजाय चार वर्ष बाद की राशि से भाग दिया गया है।"
+          "दर समान है, इसलिए ब्याज 3600×15 और 5000×9 के समानुपाती है; 54000:45000=6:5।",
+          "18:25 केवल मूलधन का अनुपात है।",
+          "3:2 में मूलधन और समय दोनों का सही हिसाब नहीं है।",
+          "5:6 माँगे गए अनुपात का उलटा है।"
         ],
-        "rationale": "A. सही। दो वर्षों के ब्याज का अंतर ₹700 है, अतः वार्षिक ब्याज ₹350 है। मूलधन = 5700 − 700 = ₹5,000; दर = 350/5000 × 100 = 7%।\n\nB. गलत। 14% में एक वर्ष के बजाय दो वर्षों के ब्याज को अंश में लिया गया है।\n\nC. गलत। 6.14% में वार्षिक ब्याज को मूलधन के बजाय दो वर्ष बाद की राशि से भाग दिया गया है।\n\nD. गलत। 5.47% में वार्षिक ब्याज को मूलधन के बजाय चार वर्ष बाद की राशि से भाग दिया गया है।"
+        "rationale": "A. सही। दर समान है, इसलिए ब्याज 3600×15 और 5000×9 के समानुपाती है; 54000:45000=6:5।\n\nB. गलत। 18:25 केवल मूलधन का अनुपात है।\n\nC. गलत। 3:2 में मूलधन और समय दोनों का सही हिसाब नहीं है।\n\nD. गलत। 5:6 माँगे गए अनुपात का उलटा है।"
       }
     }
   },
@@ -463,22 +463,22 @@
     "section": "quant",
     "chapterId": "quant-compound-interest",
     "topicId": "compound-interest",
-    "objective": "Find depreciation by sequential percentage changes",
+    "objective": "Infer compound growth rate from consecutive year-end balances",
     "difficulty": "medium",
-    "text": "A machine worth ₹50,000 loses 10% of its value each year. By how many rupees has its value fallen after two years?",
+    "text": "An account with annual compounding and no transactions holds ₹12,100 after one year and ₹13,310 after two years. What was the opening balance?",
     "options": [
-      "₹10,000",
-      "₹9,500",
-      "₹40,500",
-      "₹5,000"
+      "₹10,890",
+      "₹11,000",
+      "₹11,100",
+      "₹12,000"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. 10000 applies two losses to the original value.\n\nB. Correct. Remaining value=50000×0.9²=40500, loss=9500.\n\nC. Incorrect. 40500 is the remaining value.\n\nD. Incorrect. 5000 is the first year's loss.",
+    "rationale": "A. Incorrect. Subtracting 10% of 12,100 ignores the original base.\n\nB. Correct. 13310/12100=1.1. Divide first year balance by 1.1: ₹11,000.\n\nC. Incorrect. 11,100 is not the principal yielding these balances.\n\nD. Incorrect. 12,000 grows to ₹13,200 at 10%.",
     "optionRationales": [
-      "10000 applies two losses to the original value.",
-      "Remaining value=50000×0.9²=40500, loss=9500.",
-      "40500 is the remaining value.",
-      "5000 is the first year's loss."
+      "Subtracting 10% of 12,100 ignores the original base.",
+      "13310/12100=1.1. Divide first year balance by 1.1: ₹11,000.",
+      "11,100 is not the principal yielding these balances.",
+      "12,000 grows to ₹13,200 at 10%."
     ],
     "reviewed": false,
     "source": {
@@ -492,20 +492,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "₹50,000 की मशीन का मूल्य प्रत्येक वर्ष 10% घटता है। दो वर्षों बाद उसके मूल्य में कुल कितने रुपये की कमी हुई?",
+        "text": "वार्षिक चक्रवृद्धि वाले एक खाते में कोई जमा या निकासी नहीं होती। एक वर्ष बाद ₹12,100 और दो वर्ष बाद ₹13,310 हैं। प्रारंभिक राशि कितनी थी?",
         "options": [
-          "₹10,000",
-          "₹9,500",
-          "₹40,500",
-          "₹5,000"
+          "₹10,890",
+          "₹11,000",
+          "₹11,100",
+          "₹12,000"
         ],
         "optionRationales": [
-          "10000 में दोनों वर्ष की कमी मूल मूल्य पर लगाई गई है।",
-          "शेष मूल्य=50000×0.9²=40500, हानि=9500।",
-          "40500 शेष मूल्य है।",
-          "5000 पहले वर्ष की कमी है।"
+          "12,100 का 10% घटाना मूल आधार को नज़रअंदाज़ करता है।",
+          "13310/12100=1.1। पहले वर्ष की राशि को 1.1 से भाग दें: ₹11,000।",
+          "11,100 से ये राशियाँ नहीं मिलतीं।",
+          "12,000 पर 10% से ₹13,200 मिलते हैं।"
         ],
-        "rationale": "A. गलत। 10000 में दोनों वर्ष की कमी मूल मूल्य पर लगाई गई है।\n\nB. सही। शेष मूल्य=50000×0.9²=40500, हानि=9500।\n\nC. गलत। 40500 शेष मूल्य है।\n\nD. गलत। 5000 पहले वर्ष की कमी है।"
+        "rationale": "A. गलत। 12,100 का 10% घटाना मूल आधार को नज़रअंदाज़ करता है।\n\nB. सही। 13310/12100=1.1। पहले वर्ष की राशि को 1.1 से भाग दें: ₹11,000।\n\nC. गलत। 11,100 से ये राशियाँ नहीं मिलतीं।\n\nD. गलत। 12,000 पर 10% से ₹13,200 मिलते हैं।"
       }
     }
   },
@@ -616,22 +616,22 @@
     "section": "quant",
     "chapterId": "quant-algebra",
     "topicId": "algebra",
-    "objective": "Solve linear equation with fractions",
+    "objective": "Evaluate symmetric quadratic expression using sum and difference",
     "difficulty": "medium",
-    "text": "If (x−2)/3+(x+2)/4=6, find x.",
+    "text": "If p+q=17 and p−q=5, what is pq?",
     "options": [
-      "70/7",
-      "72/7",
-      "76/7",
-      "74/7"
+      "72",
+      "61",
+      "132",
+      "66"
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. 70/7 comes from wrong sign on constant.\n\nB. Incorrect. 72/7 drops the net constant.\n\nC. Incorrect. 76/7 uses a net constant of −4.\n\nD. Correct. Multiplying by 12 gives 4x−8+3x+6=72, so 7x=74.",
+    "rationale": "A. Incorrect. 72 does not satisfy both equations.\n\nB. Incorrect. 61 is not the product of p=11 and q=6.\n\nC. Incorrect. 132 is twice the required product.\n\nD. Correct. 4pq=(p+q)²−(p−q)²=289−25=264, so pq=66.",
     "optionRationales": [
-      "70/7 comes from wrong sign on constant.",
-      "72/7 drops the net constant.",
-      "76/7 uses a net constant of −4.",
-      "Multiplying by 12 gives 4x−8+3x+6=72, so 7x=74."
+      "72 does not satisfy both equations.",
+      "61 is not the product of p=11 and q=6.",
+      "132 is twice the required product.",
+      "4pq=(p+q)²−(p−q)²=289−25=264, so pq=66."
     ],
     "reviewed": false,
     "source": {
@@ -645,20 +645,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "यदि (x−2)/3+(x+2)/4=6 है, तो x का मान ज्ञात कीजिए।",
+        "text": "यदि p+q=17 और p−q=5 है, तो pq कितना है?",
         "options": [
-          "70/7",
-          "72/7",
-          "76/7",
-          "74/7"
+          "72",
+          "61",
+          "132",
+          "66"
         ],
         "optionRationales": [
-          "70/7 नियतांक का गलत चिह्न लेने से आता है।",
-          "72/7 में शुद्ध नियतांक छोड़ दिया गया।",
-          "76/7 में शुद्ध नियतांक −4 लिया गया है।",
-          "12 से गुणा करने पर 4x−8+3x+6=72, अतः 7x=74।"
+          "72 दोनों समीकरणों को संतुष्ट नहीं करता।",
+          "61, p=11 और q=6 का गुणनफल नहीं है।",
+          "132 आवश्यक गुणनफल का दोगुना है।",
+          "4pq=(p+q)²−(p−q)²=289−25=264, इसलिए pq=66।"
         ],
-        "rationale": "A. गलत। 70/7 नियतांक का गलत चिह्न लेने से आता है।\n\nB. गलत। 72/7 में शुद्ध नियतांक छोड़ दिया गया।\n\nC. गलत। 76/7 में शुद्ध नियतांक −4 लिया गया है।\n\nD. सही। 12 से गुणा करने पर 4x−8+3x+6=72, अतः 7x=74।"
+        "rationale": "A. गलत। 72 दोनों समीकरणों को संतुष्ट नहीं करता।\n\nB. गलत। 61, p=11 और q=6 का गुणनफल नहीं है।\n\nC. गलत। 132 आवश्यक गुणनफल का दोगुना है।\n\nD. सही। 4pq=(p+q)²−(p−q)²=289−25=264, इसलिए pq=66।"
       }
     }
   },
@@ -667,22 +667,22 @@
     "section": "quant",
     "chapterId": "quant-geometry",
     "topicId": "geometry",
-    "objective": "Infer exterior angle from remote interior angle and one known angle",
-    "difficulty": "easy",
-    "text": "An exterior angle of a triangle is 128°. One non-adjacent interior angle is 53°. Find the other non-adjacent interior angle.",
+    "objective": "Find remaining angle from cyclic quadrilateral opposite-angle property",
+    "difficulty": "medium",
+    "text": "Four points A, B, C, D lie in that order on a circle. Angle ABC is twice angle ADC. What is angle ADC?",
     "options": [
-      "128°",
-      "52°",
-      "75°",
-      "85°"
+      "90°",
+      "120°",
+      "60°",
+      "45°"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 128 is the exterior angle itself.\n\nB. Incorrect. 52 is the adjacent interior angle.\n\nC. Correct. The exterior angle equals the sum of remote interior angles: 128−53=75°.\n\nD. Incorrect. 85 does not satisfy the angle sum.",
+    "rationale": "A. Incorrect. 90° would make ABC 180°, impossible.\n\nB. Incorrect. 120° is ABC, not ADC.\n\nC. Correct. Opposite angles of a cyclic quadrilateral sum to 180°. So 3×ADC=180°, hence ADC=60°.\n\nD. Incorrect. 45° would give an opposite-angle sum of 135°.",
     "optionRationales": [
-      "128 is the exterior angle itself.",
-      "52 is the adjacent interior angle.",
-      "The exterior angle equals the sum of remote interior angles: 128−53=75°.",
-      "85 does not satisfy the angle sum."
+      "90° would make ABC 180°, impossible.",
+      "120° is ABC, not ADC.",
+      "Opposite angles of a cyclic quadrilateral sum to 180°. So 3×ADC=180°, hence ADC=60°.",
+      "45° would give an opposite-angle sum of 135°."
     ],
     "reviewed": false,
     "source": {
@@ -696,20 +696,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "त्रिभुज का एक बाह्य कोण 128° है। उससे असन्निकट एक आंतरिक कोण 53° है। दूसरा असन्निकट आंतरिक कोण ज्ञात कीजिए।",
+        "text": "चार बिंदु A, B, C, D इसी क्रम में वृत्त पर हैं। कोण ABC, कोण ADC का दोगुना है। कोण ADC कितना है?",
         "options": [
-          "128°",
-          "52°",
-          "75°",
-          "85°"
+          "90°",
+          "120°",
+          "60°",
+          "45°"
         ],
         "optionRationales": [
-          "128° बाह्य कोण स्वयं है।",
-          "52° आसन्न आंतरिक कोण है।",
-          "बाह्य कोण दोनों अनासन्न आंतरिक कोणों के योग के बराबर है: 128−53=75°।",
-          "85° आवश्यक कोण योग पूरा नहीं करता।"
+          "90° पर ABC 180° होगा, जो असंभव है।",
+          "120° कोण ABC है, ADC नहीं।",
+          "चक्रीय चतुर्भुज के विपरीत कोणों का योग 180° है। इसलिए 3×ADC=180°, अतः ADC=60°।",
+          "45° पर विपरीत कोणों का योग 135° होगा।"
         ],
-        "rationale": "A. गलत। 128° बाह्य कोण स्वयं है।\n\nB. गलत। 52° आसन्न आंतरिक कोण है।\n\nC. सही। बाह्य कोण दोनों अनासन्न आंतरिक कोणों के योग के बराबर है: 128−53=75°।\n\nD. गलत। 85° आवश्यक कोण योग पूरा नहीं करता।"
+        "rationale": "A. गलत। 90° पर ABC 180° होगा, जो असंभव है।\n\nB. गलत। 120° कोण ABC है, ADC नहीं।\n\nC. सही। चक्रीय चतुर्भुज के विपरीत कोणों का योग 180° है। इसलिए 3×ADC=180°, अतः ADC=60°।\n\nD. गलत। 45° पर विपरीत कोणों का योग 135° होगा।"
       }
     }
   },
@@ -871,22 +871,22 @@
     "section": "quant",
     "chapterId": "quant-number-system",
     "topicId": "number-system",
-    "objective": "Count divisors of integer from prime powers",
-    "difficulty": "easy",
-    "text": "How many positive divisors does 72 have?",
+    "objective": "Determine least square that is a multiple of given integer using prime parity",
+    "difficulty": "medium",
+    "text": "A square garden has a whole-number area in square metres that is a positive multiple of 150. What is the smallest possible area if its side length is also a whole number?",
     "options": [
-      "12",
-      "6",
-      "8",
-      "10"
+      "900 m²",
+      "150 m²",
+      "450 m²",
+      "22500 m²"
     ],
     "answer": 0,
-    "rationale": "A. Correct. 72=2³×3², so divisor count=(3+1)(2+1)=12.\n\nB. Incorrect. 6 counts only some divisors.\n\nC. Incorrect. 8 misses combinations of prime exponents.\n\nD. Incorrect. 10 misses two divisors.",
+    "rationale": "A. Correct. 150=2×3×5². Multiply by 2×3=6 to make all exponents even; smallest square is 900.\n\nB. Incorrect. 150 is not a perfect square.\n\nC. Incorrect. 450 has an odd exponent of 2.\n\nD. Incorrect. 22500 is a square multiple but not the smallest.",
     "optionRationales": [
-      "72=2³×3², so divisor count=(3+1)(2+1)=12.",
-      "6 counts only some divisors.",
-      "8 misses combinations of prime exponents.",
-      "10 misses two divisors."
+      "150=2×3×5². Multiply by 2×3=6 to make all exponents even; smallest square is 900.",
+      "150 is not a perfect square.",
+      "450 has an odd exponent of 2.",
+      "22500 is a square multiple but not the smallest."
     ],
     "reviewed": false,
     "source": {
@@ -900,20 +900,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "72 के कितने धनात्मक भाजक हैं?",
+        "text": "एक वर्गाकार उद्यान का क्षेत्रफल वर्ग मीटर में पूर्णांक है तथा 150 का धनात्मक गुणज है। उसकी भुजा भी पूर्णांक मीटर में है। न्यूनतम संभव क्षेत्रफल कितना है?",
         "options": [
-          "12",
-          "6",
-          "8",
-          "10"
+          "900 वर्ग मी",
+          "150 वर्ग मी",
+          "450 वर्ग मी",
+          "22500 वर्ग मी"
         ],
         "optionRationales": [
-          "72=2³×3², अतः भाजकों की संख्या=(3+1)(2+1)=12।",
-          "6 में केवल कुछ भाजक गिने गए हैं।",
-          "8 में अभाज्य घातांकों के कुछ संयोजन छूटते हैं।",
-          "10 में दो भाजक छूट गए हैं।"
+          "150=2×3×5²। सभी घात सम करने के लिए 2×3=6 से गुणा करें; न्यूनतम वर्ग 900 है।",
+          "150 पूर्ण वर्ग नहीं है।",
+          "450 में 2 की घात विषम है।",
+          "22500 एक वर्ग गुणज है, लेकिन न्यूनतम नहीं।"
         ],
-        "rationale": "A. सही। 72=2³×3², अतः भाजकों की संख्या=(3+1)(2+1)=12।\n\nB. गलत। 6 में केवल कुछ भाजक गिने गए हैं।\n\nC. गलत। 8 में अभाज्य घातांकों के कुछ संयोजन छूटते हैं।\n\nD. गलत। 10 में दो भाजक छूट गए हैं।"
+        "rationale": "A. सही। 150=2×3×5²। सभी घात सम करने के लिए 2×3=6 से गुणा करें; न्यूनतम वर्ग 900 है।\n\nB. गलत। 150 पूर्ण वर्ग नहीं है।\n\nC. गलत। 450 में 2 की घात विषम है।\n\nD. गलत। 22500 एक वर्ग गुणज है, लेकिन न्यूनतम नहीं।"
       }
     }
   },
@@ -1024,22 +1024,22 @@
     "section": "quant",
     "chapterId": "quant-proportion",
     "topicId": "proportion",
-    "objective": "Convert distance from map scale into actual linear distance",
-    "difficulty": "easy",
-    "text": "A map uses a scale 1:50,000. Two stations are 7 cm apart on the map. What is their actual straight-line distance?",
+    "objective": "Distinguish direct versus scale-factor change in area",
+    "difficulty": "medium",
+    "text": "A rectangular photo is enlarged without changing its shape. Its new width is 150% of its original width and its new area is 270 cm². What was its original area?",
     "options": [
-      "0.35 km",
-      "35 km",
-      "3.5 km",
-      "350 km"
+      "180 cm²",
+      "135 cm²",
+      "120 cm²",
+      "405 cm²"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 0.35 km is ten times too small.\n\nB. Incorrect. 35 km is ten times too large.\n\nC. Correct. 7×50000=350000 cm=3.5 km.\n\nD. Incorrect. 350 km is one hundred times too large.",
+    "rationale": "A. Incorrect. 180 divides by the linear factor only.\n\nB. Incorrect. 135 assumes the area doubled.\n\nC. Correct. Both dimensions multiply by 1.5, so area multiplies by 2.25. 270/2.25=120.\n\nD. Incorrect. 405 multiplies rather than reverses the scale.",
     "optionRationales": [
-      "0.35 km is ten times too small.",
-      "35 km is ten times too large.",
-      "7×50000=350000 cm=3.5 km.",
-      "350 km is one hundred times too large."
+      "180 divides by the linear factor only.",
+      "135 assumes the area doubled.",
+      "Both dimensions multiply by 1.5, so area multiplies by 2.25. 270/2.25=120.",
+      "405 multiplies rather than reverses the scale."
     ],
     "reviewed": false,
     "source": {
@@ -1053,20 +1053,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "नक्शे का माप 1:50,000 है। दो स्टेशनों की दूरी नक्शे पर 7 सेमी है। वास्तविक सीधी दूरी कितनी है?",
+        "text": "एक आयताकार फोटो का आकार समान रखते हुए बड़ा किया जाता है। नई चौड़ाई मूल चौड़ाई की 150% है और नया क्षेत्रफल 270 वर्ग सेमी है। मूल क्षेत्रफल कितना था?",
         "options": [
-          "0.35 km",
-          "35 km",
-          "3.5 km",
-          "350 km"
+          "180 वर्ग सेमी",
+          "135 वर्ग सेमी",
+          "120 वर्ग सेमी",
+          "405 वर्ग सेमी"
         ],
         "optionRationales": [
-          "0.35 किमी दस गुना कम है।",
-          "35 किमी दस गुना अधिक है।",
-          "7×50000=350000 सेमी=3.5 किमी।",
-          "350 किमी सौ गुना अधिक है।"
+          "180 में केवल रैखिक गुणक से भाग दिया गया है।",
+          "135 में क्षेत्रफल दोगुना माना गया है।",
+          "दोनों विमाएँ 1.5 गुनी होती हैं; क्षेत्रफल 2.25 गुना होता है। 270/2.25=120।",
+          "405 में गुणक को उलटने के बजाय गुणा किया गया है।"
         ],
-        "rationale": "A. गलत। 0.35 किमी दस गुना कम है।\n\nB. गलत। 35 किमी दस गुना अधिक है।\n\nC. सही। 7×50000=350000 सेमी=3.5 किमी।\n\nD. गलत। 350 किमी सौ गुना अधिक है।"
+        "rationale": "A. गलत। 180 में केवल रैखिक गुणक से भाग दिया गया है।\n\nB. गलत। 135 में क्षेत्रफल दोगुना माना गया है।\n\nC. सही। दोनों विमाएँ 1.5 गुनी होती हैं; क्षेत्रफल 2.25 गुना होता है। 270/2.25=120।\n\nD. गलत। 405 में गुणक को उलटने के बजाय गुणा किया गया है।"
       }
     }
   },
@@ -1075,22 +1075,22 @@
     "section": "quant",
     "chapterId": "quant-ratio",
     "topicId": "ratio",
-    "objective": "Find concentration following two different removals and replacements",
-    "difficulty": "difficult",
-    "text": "A 40 L mixture contains milk and water in the ratio 3:1. Ten litres are removed and replenished with water. Then 8 L of the new mixture is removed and replenished with pure milk. What is the final milk-to-water ratio?",
+    "objective": "Infer separate component quantities from ratio of unequal contributions",
+    "difficulty": "medium",
+    "text": "Three workers contribute to a common fund in the ratio 2:3:5. The third contributes ₹240 more than the first. If the second increases her contribution by ₹80, what fraction of the new total does she contribute?",
     "options": [
-      "7:13",
-      "3:2",
-      "13:7",
-      "9:7"
+      "3/10",
+      "4/10",
+      "4/11",
+      "3/11"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. 7:13 reverses components.\n\nB. Incorrect. 3:2 would be 24:16, not 26:14.\n\nC. Correct. After first step milk=22.5 and water=17.5. Removing 8/40 leaves milk=18 and water=14. Adding 8 L milk gives 26:14=13:7.\n\nD. Incorrect. 9:7 follows the first step only.",
+    "rationale": "A. Incorrect. 3/10 is her original share.\n\nB. Incorrect. 4/10 fails to increase the total.\n\nC. Correct. 3 ratio units=₹240, each unit ₹80. Initially 10 units; new total 11 units and second gives 4.\n\nD. Incorrect. 3/11 fails to increase her contribution.",
     "optionRationales": [
-      "7:13 reverses components.",
-      "3:2 would be 24:16, not 26:14.",
-      "After first step milk=22.5 and water=17.5. Removing 8/40 leaves milk=18 and water=14. Adding 8 L milk gives 26:14=13:7.",
-      "9:7 follows the first step only."
+      "3/10 is her original share.",
+      "4/10 fails to increase the total.",
+      "3 ratio units=₹240, each unit ₹80. Initially 10 units; new total 11 units and second gives 4.",
+      "3/11 fails to increase her contribution."
     ],
     "reviewed": false,
     "source": {
@@ -1104,20 +1104,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "40 लीटर मिश्रण में दूध और पानी 3:1 के अनुपात में हैं। 10 लीटर मिश्रण निकालकर उतना पानी मिलाया जाता है। फिर नए मिश्रण का 8 लीटर निकालकर उतना शुद्ध दूध मिलाया जाता है। दूध और पानी का अंतिम अनुपात (इसी क्रम में) क्या है?",
+        "text": "तीन कर्मचारी एक साझा कोष में 2:3:5 के अनुपात में योगदान देते हैं। तीसरा पहले से ₹240 अधिक देता है। यदि दूसरा अपना योगदान ₹80 बढ़ाता है, तो नए कुल का कितना भाग उसका योगदान है?",
         "options": [
-          "7:13",
-          "3:2",
-          "13:7",
-          "9:7"
+          "3/10",
+          "4/10",
+          "4/11",
+          "3/11"
         ],
         "optionRationales": [
-          "7:13 में दोनों घटकों का क्रम उलटा है।",
-          "3:2 का अर्थ 24:16 होगा, 26:14 नहीं।",
-          "पहले चरण के बाद दूध=22.5 और पानी=17.5। 8/40 निकालने पर दूध=18 और पानी=14। 8 लीटर दूध डालने पर 26:14=13:7।",
-          "9:7 केवल पहले चरण के बाद का अनुपात है।"
+          "3/10 उसका मूल अंश है।",
+          "4/10 में कुल बढ़ाया नहीं गया है।",
+          "अनुपात की 3 इकाइयाँ=₹240, एक इकाई ₹80। आरंभ में 10 इकाइयाँ; नया कुल 11 और दूसरे का योगदान 4 है।",
+          "3/11 में उसका योगदान बढ़ाया नहीं गया है।"
         ],
-        "rationale": "A. गलत। 7:13 में दोनों घटकों का क्रम उलटा है।\n\nB. गलत। 3:2 का अर्थ 24:16 होगा, 26:14 नहीं।\n\nC. सही। पहले चरण के बाद दूध=22.5 और पानी=17.5। 8/40 निकालने पर दूध=18 और पानी=14। 8 लीटर दूध डालने पर 26:14=13:7।\n\nD. गलत। 9:7 केवल पहले चरण के बाद का अनुपात है।"
+        "rationale": "A. गलत। 3/10 उसका मूल अंश है।\n\nB. गलत। 4/10 में कुल बढ़ाया नहीं गया है।\n\nC. सही। अनुपात की 3 इकाइयाँ=₹240, एक इकाई ₹80। आरंभ में 10 इकाइयाँ; नया कुल 11 और दूसरे का योगदान 4 है।\n\nD. गलत। 3/11 में उसका योगदान बढ़ाया नहीं गया है।"
       }
     }
   },
@@ -1177,22 +1177,22 @@
     "section": "quant",
     "chapterId": "quant-statistics",
     "topicId": "statistics",
-    "objective": "Determine region share from tabulated totals",
+    "objective": "Compute weighted overall percentage from groups of unequal size",
     "difficulty": "medium",
-    "text": "A depot repaired 30 carts on Monday, 45 on Tuesday and 75 on Wednesday. What percentage of the three-day total was repaired on Wednesday?",
+    "text": "A depot checked two batches of lamps. In a batch of 40, 90% passed inspection. In a batch of 60, 80% passed. What percentage passed overall?",
     "options": [
-      "25%",
-      "50%",
-      "75%",
-      "30%"
+      "85%",
+      "84%",
+      "86%",
+      "80%"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. 25% would be 37.5 carts.\n\nB. Correct. Total=150; 75/150×100=50%.\n\nC. Incorrect. 75 is Wednesday's count, not percent.\n\nD. Incorrect. 30% is Tuesday's share.",
+    "rationale": "A. Incorrect. 85% is an unweighted mean of the two rates.\n\nB. Correct. 36+48=84 passed out of 100, hence 84%.\n\nC. Incorrect. 86% incorrectly gives more weight to the smaller high-rate batch.\n\nD. Incorrect. 80% is only the second batch's rate.",
     "optionRationales": [
-      "25% would be 37.5 carts.",
-      "Total=150; 75/150×100=50%.",
-      "75 is Wednesday's count, not percent.",
-      "30% is Tuesday's share."
+      "85% is an unweighted mean of the two rates.",
+      "36+48=84 passed out of 100, hence 84%.",
+      "86% incorrectly gives more weight to the smaller high-rate batch.",
+      "80% is only the second batch's rate."
     ],
     "reviewed": false,
     "source": {
@@ -1206,20 +1206,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "डिपो ने सोमवार 30, मंगलवार 45 और बुधवार 75 गाड़ियों की मरम्मत की। तीन दिनों की कुल संख्या में बुधवार का कितना प्रतिशत हिस्सा है?",
+        "text": "एक डिपो में लैंप की दो खेपों की जाँच हुई। 40 की खेप में 90% और 60 की खेप में 80% उत्तीर्ण हुए। कुल कितने प्रतिशत लैंप उत्तीर्ण हुए?",
         "options": [
-          "25%",
-          "50%",
-          "75%",
-          "30%"
+          "85%",
+          "84%",
+          "86%",
+          "80%"
         ],
         "optionRationales": [
-          "25% का अर्थ 37.5 गाड़ियाँ होगा।",
-          "कुल=150; 75/150×100=50%।",
-          "75 बुधवार की संख्या है, प्रतिशत नहीं।",
-          "30% मंगलवार का हिस्सा है।"
+          "85% दोनों दरों का बिना भार वाला औसत है।",
+          "100 में से 36+48=84 उत्तीर्ण हुए, अतः 84%।",
+          "86% में छोटी उच्च-दर वाली खेप को अधिक भार दिया गया है।",
+          "80% केवल दूसरी खेप की दर है।"
         ],
-        "rationale": "A. गलत। 25% का अर्थ 37.5 गाड़ियाँ होगा।\n\nB. सही। कुल=150; 75/150×100=50%।\n\nC. गलत। 75 बुधवार की संख्या है, प्रतिशत नहीं।\n\nD. गलत। 30% मंगलवार का हिस्सा है।"
+        "rationale": "A. गलत। 85% दोनों दरों का बिना भार वाला औसत है।\n\nB. सही। 100 में से 36+48=84 उत्तीर्ण हुए, अतः 84%।\n\nC. गलत। 86% में छोटी उच्च-दर वाली खेप को अधिक भार दिया गया है।\n\nD. गलत। 80% केवल दूसरी खेप की दर है।"
       }
     }
   },

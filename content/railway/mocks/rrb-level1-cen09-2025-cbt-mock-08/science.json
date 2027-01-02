@@ -208,27 +208,27 @@
     "section": "science",
     "chapterId": "physics",
     "topicId": "physics-sound",
-    "objective": "Identify property unchanged when sound enters another medium",
+    "objective": "Explain effect of sound absorption on audibility of speech",
     "difficulty": "easy",
-    "text": "As a sound wave passes from air into water through a flat boundary, which quantity is fixed by the source and remains unchanged?",
+    "text": "Two identical halls differ only in wall covering: one has thick porous fabric, the other bare polished stone. Which hall is likely to have less persistence of speech after the speaker stops?",
     "options": [
-      "Speed",
-      "Wavelength",
-      "Frequency",
-      "Density of medium"
+      "The polished-stone hall",
+      "Both necessarily equal",
+      "The fabric-covered hall",
+      "Neither because sound cannot reflect"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Speed depends on medium.\n\nB. Incorrect. Wavelength changes with speed for fixed frequency.\n\nC. Correct. The source sets the frequency, which stays the same across the boundary.\n\nD. Incorrect. Water and air have different densities.",
+    "rationale": "A. Incorrect. Hard polished stone reflects more sound.\n\nB. Incorrect. Different absorption makes persistence different.\n\nC. Correct. Porous fabric absorbs sound, reducing repeated reflections and reverberation.\n\nD. Incorrect. Sound can reflect from surfaces.",
     "optionRationales": [
-      "Speed depends on medium.",
-      "Wavelength changes with speed for fixed frequency.",
-      "The source sets the frequency, which stays the same across the boundary.",
-      "Water and air have different densities."
+      "Hard polished stone reflects more sound.",
+      "Different absorption makes persistence different.",
+      "Porous fabric absorbs sound, reducing repeated reflections and reverberation.",
+      "Sound can reflect from surfaces."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Grade 9 sound, sections 10.6.1 and wave speed https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=11 and https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=13. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class IX Sound, section 10.7.2 reverberation: https://www.ncert.nic.in/textbook/pdf/iesc110.pdf#page=18. Independent editorial and duplicate review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -237,20 +237,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "ध्वनि तरंग समतल सीमा से वायु से जल में प्रवेश करती है। स्रोत द्वारा निर्धारित कौन-सी राशि अपरिवर्तित रहती है?",
+        "text": "दो समान सभागारों में केवल दीवार का आवरण अलग है: एक में मोटा छिद्रयुक्त कपड़ा है, दूसरे में चिकना खुला पत्थर। वक्ता के रुकने के बाद किसमें आवाज कम समय तक गूँजती रहेगी?",
         "options": [
-          "चाल",
-          "तरंगदैर्ध्य",
-          "आवृत्ति",
-          "माध्यम का घनत्व"
+          "चिकने पत्थर वाला सभागार",
+          "दोनों में अनिवार्य रूप से समान",
+          "कपड़े से ढका सभागार",
+          "किसी में नहीं, क्योंकि ध्वनि परावर्तित नहीं होती"
         ],
         "optionRationales": [
-          "चाल माध्यम पर निर्भर है।",
-          "निश्चित आवृत्ति पर चाल के साथ तरंगदैर्ध्य बदलता है।",
-          "स्रोत आवृत्ति निर्धारित करता है, जो सीमा पार भी समान रहती है।",
-          "वायु और जल के घनत्व अलग हैं।"
+          "कठोर चिकना पत्थर अधिक ध्वनि परावर्तित करता है।",
+          "अलग अवशोषण के कारण ध्वनि के बने रहने का समय अलग है।",
+          "छिद्रयुक्त कपड़ा ध्वनि अवशोषित करता है और बार-बार परावर्तन तथा अनुरणन घटाता है।",
+          "ध्वनि सतहों से परावर्तित हो सकती है।"
         ],
-        "rationale": "A. गलत। चाल माध्यम पर निर्भर है।\n\nB. गलत। निश्चित आवृत्ति पर चाल के साथ तरंगदैर्ध्य बदलता है।\n\nC. सही। स्रोत आवृत्ति निर्धारित करता है, जो सीमा पार भी समान रहती है।\n\nD. गलत। वायु और जल के घनत्व अलग हैं।"
+        "rationale": "A. गलत। कठोर चिकना पत्थर अधिक ध्वनि परावर्तित करता है।\n\nB. गलत। अलग अवशोषण के कारण ध्वनि के बने रहने का समय अलग है।\n\nC. सही। छिद्रयुक्त कपड़ा ध्वनि अवशोषित करता है और बार-बार परावर्तन तथा अनुरणन घटाता है।\n\nD. गलत। ध्वनि सतहों से परावर्तित हो सकती है।"
       }
     }
   },
@@ -514,27 +514,27 @@
     "section": "science",
     "chapterId": "chemistry",
     "topicId": "chemistry-acids-bases",
-    "objective": "Identify pH of neutral pure water with condition",
-    "difficulty": "easy",
-    "text": "At 25°C pure water has equal hydrogen-ion and hydroxide-ion concentrations. What is its pH?",
+    "objective": "Interpret hydration formula as a fixed water-to-salt formula-unit ratio",
+    "difficulty": "medium",
+    "text": "A sample contains 3 formula units of crystalline CuSO₄·5H₂O. How many water molecules of crystallisation are associated with those formula units?",
     "options": [
-      "7",
-      "0",
-      "1",
-      "14"
+      "15",
+      "5",
+      "8",
+      "3"
     ],
     "answer": 0,
-    "rationale": "A. Correct. At 25°C neutral pure water has pH 7.\n\nB. Incorrect. 0 is extremely acidic.\n\nC. Incorrect. 1 is acidic.\n\nD. Incorrect. 14 is strongly alkaline.",
+    "rationale": "A. Correct. Each formula unit contains 5 water molecules; 3×5=15.\n\nB. Incorrect. 5 is the amount for one formula unit.\n\nC. Incorrect. 8 adds 3 and 5 rather than multiplying.\n\nD. Incorrect. 3 counts sulfate formula units only.",
     "optionRationales": [
-      "At 25°C neutral pure water has pH 7.",
-      "0 is extremely acidic.",
-      "1 is acidic.",
-      "14 is strongly alkaline."
+      "Each formula unit contains 5 water molecules; 3×5=15.",
+      "5 is the amount for one formula unit.",
+      "8 adds 3 and 5 rather than multiplying.",
+      "3 counts sulfate formula units only."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Laboratory Manual Science Class X, Experiment 7, neutral solutions at 25°C https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classX/science/jelm102.pdf#page=27. Independent accuracy and Hindi review completed; repository semantic screen pending."
+      "reference": "Original concept application; NCERT Class X Acids Bases and Salts, water of crystallisation: https://www.ncert.nic.in/textbook/pdf/jesc102.pdf#page=16. Independent editorial and duplicate review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -543,20 +543,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "25°C पर शुद्ध जल में हाइड्रोजन आयन और हाइड्रॉक्साइड आयन की सांद्रताएँ समान हैं। उसका pH क्या है?",
+        "text": "एक नमूने में क्रिस्टलीय CuSO₄·5H₂O की 3 सूत्र इकाइयाँ हैं। उन सूत्र इकाइयों के साथ क्रिस्टलीकरण जल के कितने अणु जुड़े हैं?",
         "options": [
-          "7",
-          "0",
-          "1",
-          "14"
+          "15",
+          "5",
+          "8",
+          "3"
         ],
         "optionRationales": [
-          "25°C पर उदासीन शुद्ध जल का pH 7 है।",
-          "0 अत्यधिक अम्लीय है।",
-          "1 अम्लीय है।",
-          "14 प्रबल क्षारीय है।"
+          "हर सूत्र इकाई में जल के 5 अणु हैं; 3×5=15।",
+          "5 केवल एक सूत्र इकाई के लिए है।",
+          "8 में 3 और 5 का गुणन के बजाय योग किया गया है।",
+          "3 केवल सल्फेट की सूत्र इकाइयाँ गिनता है।"
         ],
-        "rationale": "A. सही। 25°C पर उदासीन शुद्ध जल का pH 7 है।\n\nB. गलत। 0 अत्यधिक अम्लीय है।\n\nC. गलत। 1 अम्लीय है।\n\nD. गलत। 14 प्रबल क्षारीय है।"
+        "rationale": "A. सही। हर सूत्र इकाई में जल के 5 अणु हैं; 3×5=15।\n\nB. गलत। 5 केवल एक सूत्र इकाई के लिए है।\n\nC. गलत। 8 में 3 और 5 का गुणन के बजाय योग किया गया है।\n\nD. गलत। 3 केवल सल्फेट की सूत्र इकाइयाँ गिनता है।"
       }
     }
   },
@@ -718,27 +718,27 @@
     "section": "science",
     "chapterId": "chemistry",
     "topicId": "chemistry-separation",
-    "objective": "Select method for insoluble suspension recovery",
-    "difficulty": "easy",
-    "text": "A beaker contains sand suspended in water. Which technique can separate the insoluble sand while collecting the water below?",
+    "objective": "Reason from unequal travel distances in paper chromatography",
+    "difficulty": "medium",
+    "text": "Two dyes in a soluble ink move different distances on a chromatography strip under the same conditions. What permits the dyes to separate?",
     "options": [
-      "Magnetic separation",
-      "Filtration",
-      "Crystallisation",
-      "Sublimation"
+      "Different initial volumes alone",
+      "Different rates of movement on the paper",
+      "Formation of new elements",
+      "Conversion of both dyes into gas"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Ordinary sand is not reliably separated by a magnet.\n\nB. Correct. Filter paper holds solid sand while water passes through.\n\nC. Incorrect. Crystallisation recovers dissolved substances.\n\nD. Incorrect. Sand does not sublime in normal conditions.",
+    "rationale": "A. Incorrect. Initial volumes alone do not explain separation.\n\nB. Correct. Different affinities for the solvent and paper cause different movement rates.\n\nC. Incorrect. Chromatography is a physical separation, not creation of elements.\n\nD. Incorrect. The dyes move with the solvent on paper, not as gases.",
     "optionRationales": [
-      "Ordinary sand is not reliably separated by a magnet.",
-      "Filter paper holds solid sand while water passes through.",
-      "Crystallisation recovers dissolved substances.",
-      "Sand does not sublime in normal conditions."
+      "Initial volumes alone do not explain separation.",
+      "Different affinities for the solvent and paper cause different movement rates.",
+      "Chromatography is a physical separation, not creation of elements.",
+      "The dyes move with the solvent on paper, not as gases."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT school science lab manual, separation via filtration https://www.ncert.nic.in/pdf/school-kit/LMUPS_Science.pdf#page=45. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Grade IX Exploring Mixtures and their Separation, chromatography: https://ncert.nic.in/textbook/pdf/iesc105.pdf#page=18. Independent editorial and duplicate review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -747,20 +747,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "एक बीकर में जल में रेत निलंबित है। कौन-सी विधि अघुलनशील रेत को अलग करके नीचे जल एकत्र कर सकती है?",
+        "text": "समान परिस्थितियों में घुलनशील स्याही के दो रंजक वर्णलेखन पट्टी पर अलग-अलग दूरियाँ तय करते हैं। रंजक अलग क्यों हो पाते हैं?",
         "options": [
-          "चुंबकीय पृथक्करण",
-          "निस्यंदन",
-          "क्रिस्टलीकरण",
-          "ऊर्ध्वपातन"
+          "केवल आरंभिक आयतन अलग होना",
+          "कागज पर गति की अलग-अलग दरें",
+          "नए तत्वों का बनना",
+          "दोनों रंजकों का गैस में बदलना"
         ],
         "optionRationales": [
-          "साधारण रेत को चुंबक से भरोसेमंद ढंग से अलग नहीं कर सकते।",
-          "फिल्टर पेपर ठोस रेत रोकता है और जल गुजर जाता है।",
-          "क्रिस्टलीकरण घुले पदार्थ प्राप्त करने के लिए है।",
-          "सामान्य परिस्थितियों में रेत ऊर्ध्वपातित नहीं होती।"
+          "केवल आरंभिक आयतन से पृथक्करण नहीं समझाया जा सकता।",
+          "विलायक और कागज के प्रति अलग आकर्षण के कारण गति की दरें अलग होती हैं।",
+          "वर्णलेखन भौतिक पृथक्करण है, नए तत्व नहीं बनते।",
+          "रंजक कागज पर विलायक के साथ चलते हैं, गैस बनकर नहीं।"
         ],
-        "rationale": "A. गलत। साधारण रेत को चुंबक से भरोसेमंद ढंग से अलग नहीं कर सकते।\n\nB. सही। फिल्टर पेपर ठोस रेत रोकता है और जल गुजर जाता है।\n\nC. गलत। क्रिस्टलीकरण घुले पदार्थ प्राप्त करने के लिए है।\n\nD. गलत। सामान्य परिस्थितियों में रेत ऊर्ध्वपातित नहीं होती।"
+        "rationale": "A. गलत। केवल आरंभिक आयतन से पृथक्करण नहीं समझाया जा सकता।\n\nB. सही। विलायक और कागज के प्रति अलग आकर्षण के कारण गति की दरें अलग होती हैं।\n\nC. गलत। वर्णलेखन भौतिक पृथक्करण है, नए तत्व नहीं बनते।\n\nD. गलत। रंजक कागज पर विलायक के साथ चलते हैं, गैस बनकर नहीं।"
       }
     }
   },
@@ -820,27 +820,27 @@
     "section": "science",
     "chapterId": "biology",
     "topicId": "biology-plants",
-    "objective": "Identify gas source for carbohydrate synthesis",
+    "objective": "Predict pore response when guard cells take up water",
     "difficulty": "easy",
-    "text": "What gas supplies carbon atoms used by a green plant to make sugars in photosynthesis?",
+    "text": "Under suitable light and water conditions, a leaf's paired guard cells gain water and become turgid. What happens to the stomatal opening?",
     "options": [
-      "Carbon dioxide",
-      "Nitrogen",
-      "Oxygen",
-      "Hydrogen gas"
+      "It opens wider.",
+      "It closes.",
+      "It becomes a root hair.",
+      "It loses its cell walls."
     ],
     "answer": 0,
-    "rationale": "A. Correct. Plants fix carbon from atmospheric carbon dioxide into organic molecules.\n\nB. Incorrect. Nitrogen does not supply the sugar's carbon.\n\nC. Incorrect. Oxygen is released during oxygenic photosynthesis.\n\nD. Incorrect. Hydrogen gas contains no carbon.",
+    "rationale": "A. Correct. Guard cells change shape on gaining water, widening the pore.\n\nB. Incorrect. Loss of water and shrinking tend to close the pore.\n\nC. Incorrect. A stoma is not converted into a root hair.\n\nD. Incorrect. Guard-cell walls remain intact.",
     "optionRationales": [
-      "Plants fix carbon from atmospheric carbon dioxide into organic molecules.",
-      "Nitrogen does not supply the sugar's carbon.",
-      "Oxygen is released during oxygenic photosynthesis.",
-      "Hydrogen gas contains no carbon."
+      "Guard cells change shape on gaining water, widening the pore.",
+      "Loss of water and shrinking tend to close the pore.",
+      "A stoma is not converted into a root hair.",
+      "Guard-cell walls remain intact."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Life Processes, photosynthesis reaction https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=3 and https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=4. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class X Life Processes, guard cells and stomatal opening: https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=5. Independent editorial and duplicate review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -849,20 +849,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "प्रकाश संश्लेषण में हरे पौधे द्वारा शर्करा बनाने के लिए कार्बन परमाणु किस गैस से मिलते हैं?",
+        "text": "उचित प्रकाश और जल की परिस्थितियों में पत्ती की रक्षक कोशिकाओं का युग्म पानी लेकर स्फीत हो जाता है। रंध्र के छिद्र में क्या परिवर्तन होता है?",
         "options": [
-          "कार्बन डाइऑक्साइड",
-          "नाइट्रोजन",
-          "ऑक्सीजन",
-          "हाइड्रोजन गैस"
+          "वह अधिक खुल जाता है।",
+          "वह बंद हो जाता है।",
+          "वह मूल रोम बन जाता है।",
+          "उसकी कोशिका भित्तियाँ नष्ट हो जाती हैं।"
         ],
         "optionRationales": [
-          "पौधे वायुमंडलीय कार्बन डाइऑक्साइड का कार्बन कार्बनिक अणुओं में स्थिर करते हैं।",
-          "नाइट्रोजन शर्करा का कार्बन नहीं देती।",
-          "ऑक्सीजन उत्पन्न करने वाले प्रकाश संश्लेषण में ऑक्सीजन निकलती है।",
-          "हाइड्रोजन गैस में कार्बन नहीं है।"
+          "पानी लेने पर रक्षक कोशिकाओं का आकार बदलता है और छिद्र चौड़ा होता है।",
+          "पानी खोने और सिकुड़ने से छिद्र बंद होता है।",
+          "रंध्र मूल रोम में नहीं बदलता।",
+          "रक्षक कोशिकाओं की भित्तियाँ बनी रहती हैं।"
         ],
-        "rationale": "A. सही। पौधे वायुमंडलीय कार्बन डाइऑक्साइड का कार्बन कार्बनिक अणुओं में स्थिर करते हैं।\n\nB. गलत। नाइट्रोजन शर्करा का कार्बन नहीं देती।\n\nC. गलत। ऑक्सीजन उत्पन्न करने वाले प्रकाश संश्लेषण में ऑक्सीजन निकलती है।\n\nD. गलत। हाइड्रोजन गैस में कार्बन नहीं है।"
+        "rationale": "A. सही। पानी लेने पर रक्षक कोशिकाओं का आकार बदलता है और छिद्र चौड़ा होता है।\n\nB. गलत। पानी खोने और सिकुड़ने से छिद्र बंद होता है।\n\nC. गलत। रंध्र मूल रोम में नहीं बदलता।\n\nD. गलत। रक्षक कोशिकाओं की भित्तियाँ बनी रहती हैं।"
       }
     }
   },
@@ -871,27 +871,27 @@
     "section": "science",
     "chapterId": "biology",
     "topicId": "biology-plants",
-    "objective": "Explain phloem function through organ transport",
-    "difficulty": "easy",
-    "text": "A leaf produces sugars and the growing root uses them. Which plant tissue mainly carries those sugars to the root?",
+    "objective": "Distinguish relative importance of root pressure during reduced transpiration",
+    "difficulty": "medium",
+    "text": "In a well-watered plant at night, leaf evaporation is much reduced. Which mechanism becomes relatively more important for pushing water upward from the roots?",
     "options": [
-      "Cork",
-      "Epidermis",
-      "Phloem",
-      "Xylem"
+      "Pollen germination",
+      "Gravity pulling water upward",
+      "Root pressure",
+      "Starch breakdown in the leaf"
     ],
     "answer": 2,
-    "rationale": "A. Incorrect. Cork is protective, not a sugar transport pathway.\n\nB. Incorrect. Epidermis is protective outer tissue.\n\nC. Correct. Phloem transports organic food from sources to sinks such as roots.\n\nD. Incorrect. Xylem mainly conducts water and minerals.",
+    "rationale": "A. Incorrect. Pollen germination concerns reproduction.\n\nB. Incorrect. Gravity acts downward, not upward.\n\nC. Correct. With lower transpiration, pressure generated at roots contributes more to upward transport.\n\nD. Incorrect. Starch breakdown is not the mechanism pushing water up xylem.",
     "optionRationales": [
-      "Cork is protective, not a sugar transport pathway.",
-      "Epidermis is protective outer tissue.",
-      "Phloem transports organic food from sources to sinks such as roots.",
-      "Xylem mainly conducts water and minerals."
+      "Pollen germination concerns reproduction.",
+      "Gravity acts downward, not upward.",
+      "With lower transpiration, pressure generated at roots contributes more to upward transport.",
+      "Starch breakdown is not the mechanism pushing water up xylem."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Life Processes, phloem translocation https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=17. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class X Life Processes, transport of water at night: https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=17. Independent editorial and duplicate review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -900,20 +900,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "पत्ती शर्करा बनाती है और बढ़ती जड़ उसका उपयोग करती है। कौन-सा पादप ऊतक मुख्यतः शर्करा जड़ तक पहुँचाता है?",
+        "text": "पर्याप्त जल वाले पौधे में रात के समय पत्तियों से वाष्पीकरण बहुत कम हो जाता है। जड़ों से जल ऊपर धकेलने में तुलनात्मक रूप से कौन-सा तंत्र अधिक महत्वपूर्ण हो जाता है?",
         "options": [
-          "कॉर्क",
-          "अधिचर्म",
-          "फ्लोएम",
-          "जाइलम"
+          "पराग का अंकुरण",
+          "गुरुत्व द्वारा जल को ऊपर खींचना",
+          "मूल दाब",
+          "पत्ती में स्टार्च का टूटना"
         ],
         "optionRationales": [
-          "कॉर्क सुरक्षा करता है, शर्करा परिवहन नहीं।",
-          "अधिचर्म सुरक्षात्मक बाहरी ऊतक है।",
-          "फ्लोएम स्रोतों से जड़ जैसे उपभोग या भंडारण स्थलों तक कार्बनिक भोजन ले जाता है।",
-          "जाइलम मुख्यतः जल और खनिज ले जाता है।"
+          "पराग अंकुरण प्रजनन से संबंधित है।",
+          "गुरुत्व नीचे की ओर लगता है, ऊपर नहीं।",
+          "वाष्पोत्सर्जन घटने पर जड़ों में उत्पन्न दाब जल के ऊपर परिवहन में अधिक योगदान देता है।",
+          "स्टार्च का टूटना जाइलम में जल ऊपर धकेलने का तंत्र नहीं है।"
         ],
-        "rationale": "A. गलत। कॉर्क सुरक्षा करता है, शर्करा परिवहन नहीं।\n\nB. गलत। अधिचर्म सुरक्षात्मक बाहरी ऊतक है।\n\nC. सही। फ्लोएम स्रोतों से जड़ जैसे उपभोग या भंडारण स्थलों तक कार्बनिक भोजन ले जाता है।\n\nD. गलत। जाइलम मुख्यतः जल और खनिज ले जाता है।"
+        "rationale": "A. गलत। पराग अंकुरण प्रजनन से संबंधित है।\n\nB. गलत। गुरुत्व नीचे की ओर लगता है, ऊपर नहीं।\n\nC. सही। वाष्पोत्सर्जन घटने पर जड़ों में उत्पन्न दाब जल के ऊपर परिवहन में अधिक योगदान देता है।\n\nD. गलत। स्टार्च का टूटना जाइलम में जल ऊपर धकेलने का तंत्र नहीं है।"
       }
     }
   },
@@ -922,27 +922,27 @@
     "section": "science",
     "chapterId": "biology",
     "topicId": "biology-digestion",
-    "objective": "Identify enzyme substrate from digestive action",
-    "difficulty": "easy",
-    "text": "A sample of saliva is mixed with cooked starch. Which enzyme begins its digestion?",
+    "objective": "Explain acidic conditions supporting gastric protein enzyme activity",
+    "difficulty": "medium",
+    "text": "Two otherwise identical test tubes contain a protein and active pepsin; one has an acidic medium like the stomach and the other is strongly alkaline. Which observation is most consistent with pepsin's normal gastric role?",
     "options": [
-      "Salivary amylase",
-      "Pepsin",
-      "Lipase",
-      "Trypsin"
+      "Protein breakdown is favoured in the acidic tube.",
+      "Protein breakdown is favoured in the strongly alkaline tube.",
+      "Only fat is broken down in either tube.",
+      "Pepsin itself is a carbohydrate."
     ],
     "answer": 0,
-    "rationale": "A. Correct. Amylase breaks starch into smaller carbohydrates.\n\nB. Incorrect. Pepsin digests proteins in the stomach.\n\nC. Incorrect. Lipase acts on fats.\n\nD. Incorrect. Trypsin acts on proteins in the small intestine.",
+    "rationale": "A. Correct. Stomach acid supplies the acidic conditions in which pepsin acts on proteins.\n\nB. Incorrect. Strongly alkaline conditions do not favour gastric pepsin.\n\nC. Incorrect. Pepsin digests protein, not fat.\n\nD. Incorrect. Pepsin is a protein enzyme.",
     "optionRationales": [
-      "Amylase breaks starch into smaller carbohydrates.",
-      "Pepsin digests proteins in the stomach.",
-      "Lipase acts on fats.",
-      "Trypsin acts on proteins in the small intestine."
+      "Stomach acid supplies the acidic conditions in which pepsin acts on proteins.",
+      "Strongly alkaline conditions do not favour gastric pepsin.",
+      "Pepsin digests protein, not fat.",
+      "Pepsin is a protein enzyme."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Life Processes, digestion https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=7. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class X Life Processes, gastric glands and pepsin: https://ncert.nic.in/textbook/pdf/jesc105.pdf#page=7. Independent editorial and duplicate review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -951,20 +951,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "लार का नमूना पके हुए स्टार्च में मिलाया जाता है। कौन-सा एंजाइम उसका पाचन शुरू करता है?",
+        "text": "दो समान परखनलियों में प्रोटीन और सक्रिय पेप्सिन हैं; एक माध्यम पेट की तरह अम्लीय और दूसरा प्रबल क्षारीय है। पेप्सिन के सामान्य जठरीय कार्य से कौन-सा अवलोकन सबसे सुसंगत है?",
         "options": [
-          "लार एमाइलेज",
-          "पेप्सिन",
-          "लाइपेज",
-          "ट्रिप्सिन"
+          "अम्लीय परखनली में प्रोटीन का विघटन अनुकूल होगा।",
+          "प्रबल क्षारीय परखनली में प्रोटीन का विघटन अनुकूल होगा।",
+          "दोनों में केवल वसा टूटती है।",
+          "पेप्सिन स्वयं कार्बोहाइड्रेट है।"
         ],
         "optionRationales": [
-          "एमाइलेज स्टार्च को छोटे कार्बोहाइड्रेट में तोड़ता है।",
-          "पेप्सिन आमाशय में प्रोटीन पचाता है।",
-          "लाइपेज वसा पर काम करता है।",
-          "ट्रिप्सिन छोटी आंत में प्रोटीन पर काम करता है।"
+          "पेट का अम्ल पेप्सिन द्वारा प्रोटीन पर क्रिया के लिए अनुकूल अम्लीय माध्यम देता है।",
+          "प्रबल क्षारीय परिस्थितियाँ जठरीय पेप्सिन के लिए अनुकूल नहीं हैं।",
+          "पेप्सिन प्रोटीन पचाता है, वसा नहीं।",
+          "पेप्सिन एक प्रोटीन एंजाइम है।"
         ],
-        "rationale": "A. सही। एमाइलेज स्टार्च को छोटे कार्बोहाइड्रेट में तोड़ता है।\n\nB. गलत। पेप्सिन आमाशय में प्रोटीन पचाता है।\n\nC. गलत। लाइपेज वसा पर काम करता है।\n\nD. गलत। ट्रिप्सिन छोटी आंत में प्रोटीन पर काम करता है।"
+        "rationale": "A. सही। पेट का अम्ल पेप्सिन द्वारा प्रोटीन पर क्रिया के लिए अनुकूल अम्लीय माध्यम देता है।\n\nB. गलत। प्रबल क्षारीय परिस्थितियाँ जठरीय पेप्सिन के लिए अनुकूल नहीं हैं।\n\nC. गलत। पेप्सिन प्रोटीन पचाता है, वसा नहीं।\n\nD. गलत। पेप्सिन एक प्रोटीन एंजाइम है।"
       }
     }
   },
@@ -973,27 +973,27 @@
     "section": "science",
     "chapterId": "biology",
     "topicId": "biology-respiration",
-    "objective": "Identify structure providing large gas exchange area in lungs",
-    "difficulty": "easy",
-    "text": "Which lung structures are arranged in clusters to provide a large surface for oxygen and carbon dioxide exchange?",
+    "objective": "Relate air remaining in lungs between breaths to continuous gas exchange",
+    "difficulty": "medium",
+    "text": "Why is it useful that some air remains in healthy human lungs even between successive breaths?",
     "options": [
-      "Vocal cords",
-      "Tracheal rings",
-      "Diaphragm",
-      "Alveoli"
+      "Blood ceases to circulate during exhalation.",
+      "It permanently prevents carbon dioxide leaving.",
+      "It removes the need for respiratory muscles.",
+      "Gas exchange can continue between breaths."
     ],
     "answer": 3,
-    "rationale": "A. Incorrect. Vocal cords produce sound.\n\nB. Incorrect. Tracheal rings keep the airway open.\n\nC. Incorrect. The diaphragm drives breathing movements.\n\nD. Correct. Alveoli are tiny air sacs closely associated with capillaries for gas exchange.",
+    "rationale": "A. Incorrect. Blood continues to circulate during breathing.\n\nB. Incorrect. Carbon dioxide is released via gas exchange and exhalation.\n\nC. Incorrect. Respiratory muscles are still needed for ventilation.\n\nD. Correct. Remaining air helps maintain opportunity for oxygen uptake and carbon dioxide release throughout the breathing cycle.",
     "optionRationales": [
-      "Vocal cords produce sound.",
-      "Tracheal rings keep the airway open.",
-      "The diaphragm drives breathing movements.",
-      "Alveoli are tiny air sacs closely associated with capillaries for gas exchange."
+      "Blood continues to circulate during breathing.",
+      "Carbon dioxide is released via gas exchange and exhalation.",
+      "Respiratory muscles are still needed for ventilation.",
+      "Remaining air helps maintain opportunity for oxygen uptake and carbon dioxide release throughout the breathing cycle."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Grade 7 science, alveoli gas exchange https://www.ncert.nic.in/textbook/pdf/gecu109.pdf#page=12. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class X Life Processes, residual air and gas exchange: https://www.ncert.nic.in/textbook/pdf/jesc105.pdf#page=12. Independent editorial and duplicate review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1002,20 +1002,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "फेफड़ों की कौन-सी संरचनाएँ समूहों में व्यवस्थित होकर ऑक्सीजन और कार्बन डाइऑक्साइड के आदान-प्रदान के लिए बड़ा पृष्ठीय क्षेत्रफल देती हैं?",
+        "text": "स्वस्थ मानव के फेफड़ों में लगातार दो श्वासों के बीच भी कुछ वायु बनी रहना क्यों उपयोगी है?",
         "options": [
-          "स्वर तंतु",
-          "श्वासनली के छल्ले",
-          "डायाफ्राम",
-          "वायुकोष्ठिकाएँ"
+          "उच्छ्वसन के दौरान रक्त परिसंचरण बंद हो जाता है।",
+          "यह कार्बन डाइऑक्साइड के बाहर जाने को स्थायी रूप से रोकता है।",
+          "यह श्वसन पेशियों की आवश्यकता समाप्त करता है।",
+          "श्वासों के बीच गैसों का आदान-प्रदान जारी रह सकता है।"
         ],
         "optionRationales": [
-          "स्वर तंतु ध्वनि उत्पन्न करते हैं।",
-          "श्वासनली के छल्ले वायुमार्ग खुला रखते हैं।",
-          "डायाफ्राम श्वसन गति कराता है।",
-          "वायुकोष्ठिकाएँ छोटी वायु थैलियाँ हैं जिनके पास गैस विनिमय के लिए केशिकाएँ होती हैं।"
+          "श्वसन के दौरान रक्त परिसंचरण जारी रहता है।",
+          "कार्बन डाइऑक्साइड गैस विनिमय और उच्छ्वसन से बाहर निकलती है।",
+          "वातन के लिए श्वसन पेशियाँ अभी भी आवश्यक हैं।",
+          "शेष वायु श्वसन चक्र के दौरान ऑक्सीजन ग्रहण करने और कार्बन डाइऑक्साइड छोड़ने का अवसर बनाए रखती है।"
         ],
-        "rationale": "A. गलत। स्वर तंतु ध्वनि उत्पन्न करते हैं।\n\nB. गलत। श्वासनली के छल्ले वायुमार्ग खुला रखते हैं।\n\nC. गलत। डायाफ्राम श्वसन गति कराता है।\n\nD. सही। वायुकोष्ठिकाएँ छोटी वायु थैलियाँ हैं जिनके पास गैस विनिमय के लिए केशिकाएँ होती हैं।"
+        "rationale": "A. गलत। श्वसन के दौरान रक्त परिसंचरण जारी रहता है।\n\nB. गलत। कार्बन डाइऑक्साइड गैस विनिमय और उच्छ्वसन से बाहर निकलती है।\n\nC. गलत। वातन के लिए श्वसन पेशियाँ अभी भी आवश्यक हैं।\n\nD. सही। शेष वायु श्वसन चक्र के दौरान ऑक्सीजन ग्रहण करने और कार्बन डाइऑक्साइड छोड़ने का अवसर बनाए रखती है।"
       }
     }
   },
@@ -1075,27 +1075,27 @@
     "section": "science",
     "chapterId": "biology",
     "topicId": "biology-reproduction",
-    "objective": "Identify movement mechanism in pollen transfer",
+    "objective": "Identify functional role of seed reserve in early growth before photosynthesis",
     "difficulty": "easy",
-    "text": "What is the transfer of pollen from the anther to the stigma called?",
+    "text": "In germinating Bengal gram, the two thick cotyledons shrink as the new shoot and root grow. What mainly explains this change?",
     "options": [
-      "Budding",
-      "Pollination",
-      "Germination",
-      "Fertilisation"
+      "Cotyledons become pollen grains.",
+      "Stored food is used by the developing seedling.",
+      "They turn into flower petals.",
+      "They carry blood to the young root."
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. Budding is a form of asexual reproduction.\n\nB. Correct. Pollination moves pollen onto a stigma.\n\nC. Incorrect. Germination is growth from a seed or other propagule.\n\nD. Incorrect. Fertilisation is the fusion of gametes.",
+    "rationale": "A. Incorrect. Pollen is formed in reproductive structures, not cotyledons.\n\nB. Correct. Cotyledons store food that supports early seedling development.\n\nC. Incorrect. Petals form in flowers, not from shrinking cotyledons.\n\nD. Incorrect. Plants do not have animal-like blood circulation.",
     "optionRationales": [
-      "Budding is a form of asexual reproduction.",
-      "Pollination moves pollen onto a stigma.",
-      "Germination is growth from a seed or other propagule.",
-      "Fertilisation is the fusion of gametes."
+      "Pollen is formed in reproductive structures, not cotyledons.",
+      "Cotyledons store food that supports early seedling development.",
+      "Petals form in flowers, not from shrinking cotyledons.",
+      "Plants do not have animal-like blood circulation."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X reproduction, pollination https://ncert.nic.in/textbook/pdf/jesc107.pdf#page=14. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class X How do Organisms Reproduce, Fig. 7.9 germination: https://ncert.nic.in/textbook/pdf/jesc107.pdf#page=9. Independent editorial and duplicate review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1104,20 +1104,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "परागकोश से वर्तिकाग्र तक परागकणों का स्थानांतरण क्या कहलाता है?",
+        "text": "अंकुरित चने में नई प्ररोह और जड़ बढ़ते समय दो मोटे बीजपत्र सिकुड़ते हैं। इसका मुख्य कारण क्या है?",
         "options": [
-          "मुकुलन",
-          "परागण",
-          "अंकुरण",
-          "निषेचन"
+          "बीजपत्र परागकण बन जाते हैं।",
+          "संग्रहित भोजन बढ़ते अंकुर द्वारा उपयोग किया जाता है।",
+          "वे फूल की पंखुड़ियों में बदल जाते हैं।",
+          "वे नई जड़ तक रक्त पहुँचाते हैं।"
         ],
         "optionRationales": [
-          "मुकुलन अलैंगिक जनन का एक प्रकार है।",
-          "परागण में परागकण वर्तिकाग्र तक जाते हैं।",
-          "अंकुरण बीज या अन्य प्रवर्धक भाग से वृद्धि है।",
-          "निषेचन युग्मकों का संलयन है।"
+          "पराग प्रजनन अंगों में बनता है, बीजपत्रों में नहीं।",
+          "बीजपत्र भोजन संग्रहित करते हैं जो प्रारंभिक अंकुर वृद्धि में उपयोग होता है।",
+          "पंखुड़ियाँ फूल में बनती हैं, सिकुड़ते बीजपत्रों से नहीं।",
+          "पौधों में जंतुओं जैसा रक्त परिसंचरण नहीं होता।"
         ],
-        "rationale": "A. गलत। मुकुलन अलैंगिक जनन का एक प्रकार है।\n\nB. सही। परागण में परागकण वर्तिकाग्र तक जाते हैं।\n\nC. गलत। अंकुरण बीज या अन्य प्रवर्धक भाग से वृद्धि है।\n\nD. गलत। निषेचन युग्मकों का संलयन है।"
+        "rationale": "A. गलत। पराग प्रजनन अंगों में बनता है, बीजपत्रों में नहीं।\n\nB. सही। बीजपत्र भोजन संग्रहित करते हैं जो प्रारंभिक अंकुर वृद्धि में उपयोग होता है।\n\nC. गलत। पंखुड़ियाँ फूल में बनती हैं, सिकुड़ते बीजपत्रों से नहीं।\n\nD. गलत। पौधों में जंतुओं जैसा रक्त परिसंचरण नहीं होता।"
       }
     }
   },
@@ -1228,27 +1228,27 @@
     "section": "science",
     "chapterId": "biology",
     "topicId": "biology-environment",
-    "objective": "Determine ecological increase from biomagnification of a persistent pollutant",
+    "objective": "Compare energy available to same predator through short and long food-chain paths",
     "difficulty": "medium",
-    "text": "A persistent fat-soluble pesticide accumulates as small fish are eaten by larger fish, which are eaten by birds. Which group is most likely to have the greatest concentration?",
+    "text": "Consider two simplified paths with equal producer energy: grass→rabbit→fox, and grass→grasshopper→frog→fox. If about 10% of usable energy moves to each next trophic level, which statement about energy available to foxes is correct?",
     "options": [
-      "Fish-eating birds",
-      "Water plants only",
-      "Small fish",
-      "All groups necessarily equal"
+      "The rabbit path provides about ten times as much energy.",
+      "The frog path provides about ten times as much energy.",
+      "Both paths provide equal energy.",
+      "The frog path provides one hundred times as much energy."
     ],
     "answer": 0,
-    "rationale": "A. Correct. Biomagnification can increase concentration at successive trophic levels, making top consumers most exposed.\n\nB. Incorrect. Plants are near the base of the chain.\n\nC. Incorrect. Small fish are lower in this chain.\n\nD. Incorrect. Concentrations need not be equal.",
+    "rationale": "A. Correct. Two transfers leave 0.01 of producer energy, three leave 0.001; ratio is 10:1.\n\nB. Incorrect. The longer path loses more energy.\n\nC. Incorrect. Equal starting energy does not cancel the extra transfer.\n\nD. Incorrect. The longer path provides less, not more, energy.",
     "optionRationales": [
-      "Biomagnification can increase concentration at successive trophic levels, making top consumers most exposed.",
-      "Plants are near the base of the chain.",
-      "Small fish are lower in this chain.",
-      "Concentrations need not be equal."
+      "Two transfers leave 0.01 of producer energy, three leave 0.001; ratio is 10:1.",
+      "The longer path loses more energy.",
+      "Equal starting energy does not cancel the extra transfer.",
+      "The longer path provides less, not more, energy."
     ],
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class X Our Environment, biomagnification https://ncert.nic.in/textbook/pdf/jesc113.pdf#page=5. Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class X Our Environment, energy transfer across trophic levels: https://www.ncert.nic.in/textbook/pdf/jesc113.pdf#page=3. Independent editorial and duplicate review pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -1257,20 +1257,20 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-08",
     "translations": {
       "hi": {
-        "text": "एक स्थायी, वसा में घुलनशील कीटनाशक जमा होता है। छोटी मछलियाँ बड़ी मछलियों द्वारा और बड़ी मछलियाँ पक्षियों द्वारा खाई जाती हैं। किस समूह में इसकी सांद्रता सबसे अधिक होने की संभावना है?",
+        "text": "समान उत्पादक ऊर्जा वाले दो सरल मार्ग मानें: घास→खरगोश→लोमड़ी और घास→टिड्डा→मेंढक→लोमड़ी। यदि लगभग 10% उपयोगी ऊर्जा हर अगले पोषण स्तर तक जाती है, तो लोमड़ी को उपलब्ध ऊर्जा के बारे में कौन-सा कथन सही है?",
         "options": [
-          "मछली खाने वाले पक्षी",
-          "केवल जलीय पौधे",
-          "छोटी मछलियाँ",
-          "सभी समूहों में अनिवार्यतः समान"
+          "खरगोश वाले मार्ग से लगभग दस गुनी ऊर्जा मिलती है।",
+          "मेंढक वाले मार्ग से लगभग दस गुनी ऊर्जा मिलती है।",
+          "दोनों से समान ऊर्जा मिलती है।",
+          "मेंढक वाले मार्ग से लगभग सौ गुनी ऊर्जा मिलती है।"
         ],
         "optionRationales": [
-          "जैव आवर्धन में क्रमिक पोषण स्तरों पर सांद्रता बढ़ सकती है, जिससे शीर्ष उपभोक्ताओं में सर्वाधिक होती है।",
-          "पौधे खाद्य शृंखला के आधार के पास हैं।",
-          "छोटी मछलियाँ इस शृंखला में निचले स्तर पर हैं।",
-          "सांद्रताएँ समान होना आवश्यक नहीं है।"
+          "दो स्थानांतरणों से उत्पादक ऊर्जा का 0.01 भाग और तीन से 0.001 भाग मिलता है; अनुपात 10:1 है।",
+          "लंबे मार्ग में अधिक ऊर्जा घटती है।",
+          "समान आरंभिक ऊर्जा अतिरिक्त स्थानांतरण का प्रभाव समाप्त नहीं करती।",
+          "लंबे मार्ग में ऊर्जा कम मिलती है, अधिक नहीं।"
         ],
-        "rationale": "A. सही। जैव आवर्धन में क्रमिक पोषण स्तरों पर सांद्रता बढ़ सकती है, जिससे शीर्ष उपभोक्ताओं में सर्वाधिक होती है।\n\nB. गलत। पौधे खाद्य शृंखला के आधार के पास हैं।\n\nC. गलत। छोटी मछलियाँ इस शृंखला में निचले स्तर पर हैं।\n\nD. गलत। सांद्रताएँ समान होना आवश्यक नहीं है।"
+        "rationale": "A. सही। दो स्थानांतरणों से उत्पादक ऊर्जा का 0.01 भाग और तीन से 0.001 भाग मिलता है; अनुपात 10:1 है।\n\nB. गलत। लंबे मार्ग में अधिक ऊर्जा घटती है।\n\nC. गलत। समान आरंभिक ऊर्जा अतिरिक्त स्थानांतरण का प्रभाव समाप्त नहीं करती।\n\nD. गलत। लंबे मार्ग में ऊर्जा कम मिलती है, अधिक नहीं।"
       }
     }
   }
