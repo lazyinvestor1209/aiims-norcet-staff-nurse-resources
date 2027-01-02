@@ -1,5 +1,81 @@
 {
-  "manifest": {
+  "formatVersion": 1,
+  "intakeStatus": "held_incomplete_source_upload",
+  "approved": false,
+  "published": false,
+  "reviewed": false,
+  "origin": {
+    "pullRequest": 1213,
+    "commit": "e54e440280c57c018267eb55423255c776f15478",
+    "path": "content/nursing/mocktestdraft",
+    "blobSha": "b5ad17fa189323fcbdbcf64039f2b1731b66e924"
+  },
+  "intake": {
+    "mockId": "norcet-preliminary-mock-06",
+    "expectedQuestionCount": 100,
+    "recoveredQuestionCount": 78,
+    "missingQuestionCount": 22,
+    "missingQuestionIds": [
+      "norcet-pre-m06-q079",
+      "norcet-pre-m06-q080",
+      "norcet-pre-m06-q081",
+      "norcet-pre-m06-q082",
+      "norcet-pre-m06-q083",
+      "norcet-pre-m06-q084",
+      "norcet-pre-m06-q085",
+      "norcet-pre-m06-q086",
+      "norcet-pre-m06-q087",
+      "norcet-pre-m06-q088",
+      "norcet-pre-m06-q089",
+      "norcet-pre-m06-q090",
+      "norcet-pre-m06-q091",
+      "norcet-pre-m06-q092",
+      "norcet-pre-m06-q093",
+      "norcet-pre-m06-q094",
+      "norcet-pre-m06-q095",
+      "norcet-pre-m06-q096",
+      "norcet-pre-m06-q097",
+      "norcet-pre-m06-q098",
+      "norcet-pre-m06-q099",
+      "norcet-pre-m06-q100"
+    ],
+    "sectionCoverage": [
+      {
+        "sectionId": "sec-1-gk-aptitude",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-2-fon-anat-micro-nutr",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-3-msn-pharmacology",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 20
+      },
+      {
+        "sectionId": "sec-4-obg-pediatrics",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 18
+      },
+      {
+        "sectionId": "sec-5-chn-psych-mgmt-emerg",
+        "targetQuestionCount": 20,
+        "recoveredQuestionCount": 0
+      }
+    ],
+    "note": "Recovered complete JSON objects only; missing and truncated questions have not been reconstructed. Submitted difficulty and source claims are unverified. Not an active paper or countable published inventory.",
+    "remainingReviewGates": [
+      "Recover complete original source or author independently reviewed replacement questions",
+      "Verify every answer and rationale with authoritative evidence",
+      "Review all normalized and semantic duplicates across repository and concurrent drafts",
+      "Calibrate item-level and six-level whole-mock difficulty",
+      "Validate canonical source schema, official current pattern and current-base CI before release"
+    ]
+  },
+  "submittedManifest": {
     "mockId": "norcet-preliminary-mock-06",
     "mockNumber": 6,
     "examName": "AIIMS NORCET Preliminary (Stage I)",
@@ -2861,30 +2937,6 @@
       ],
       "purpose": "mock",
       "mockId": "norcet-preliminary-mock-06"
-    },
-    {
-      "id": "norcet-pre-m06-q079",
-      "sectionId": "sec-4-obg-pediatrics",
-      "chapterId": "peds-basics",
-      "topicId": "school-health-vision",
-      "objective": "Identify the standard wall chart used for routine distance visual acuity screening.",
-      "difficulty": "easy",
-      "text": "Which eye chart with rows of progressively smaller letters (or 'E' shapes) is r
- Preview shows the beginning of the file. Download it to see the rest. 
-It contains 100 English-only MCQs (97 easy, 3 medium) across the 5 locked AIIMS NORCET Preliminary sections (20 questions each), balanced 25/25/25/25 across options A–D, with reviewed: false, approved: false, and published: false pending independent review.
-
-L1: Very Easy: Mock 5 (done)
-
-L2: Easy: Mock 6 (done)
-
-L3: Moderate: Mock 1 (uploaded), Mock 3 (done)
-
-L4: Hard: Mock 2 (uploaded)
-
-L5: Very Hard: Mock 4 (done)
-
-L6: Expert: Mock 7 (remaining)
-
-Generate Mock 7 (L6: Expert) next to complete all six levels?
-
-Yes
+    }
+  ]
+}
