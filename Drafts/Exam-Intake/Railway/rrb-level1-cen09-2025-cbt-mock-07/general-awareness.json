@@ -534,7 +534,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "RTI Act Section 6(2): https://www.indiacode.nic.in/bitstream/123456789/18971/1/rti_act%2C_2005_%28amended%29-english_version_22_pages.pdf#page=7"
+      "reference": "Right to Information Act, 2005, §6(2), official CDSCO bilingual copy, PDF p.10 https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2024/Acts_Rules/RTI%20Act%20and%20Rules_English_Hindi%20version.pdf#page=10; IAHE Ministry of Road Transport copy p.7 https://iahe.morth.gov.in/sites/default/files/2025-02/RTI-Act-2005.pdf#page=7."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -696,7 +696,7 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-07",
     "translations": {
       "hi": {
-        "text": "गुजरात के पाटन में किस स्मारक को नीचे की ओर विस्तृत मंदिर के रूप में एक भव्य बावड़ी की तरह बनाया गया है?",
+        "text": "गुजरात के पाटन में कौन-सी भव्य बावड़ी उलटे मंदिर के रूप में बनाई गई है?",
         "options": [
           "रानी की वाव",
           "चारमीनार",
@@ -875,7 +875,7 @@
     "difficulty": "easy",
     "text": "India's flexible inflation targeting framework defines the inflation target in terms of which measure?",
     "options": [
-      "Industrial Production Index",
+      "Index of Industrial Production",
       "Consumer Price Index",
       "Stock market index",
       "Wholesale export tonnage"
@@ -942,7 +942,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "MoSPI GDP primer: https://mospi.gov.in/sites/default/files/Let-know-GDP.pdf#page=1"
+      "reference": "NCERT Introductory Macroeconomics, Class XII, 2026–27 edition, Chapter 2, consumer and capital goods, PDF p.2 https://ncert.nic.in/textbook/pdf/leec102.pdf#page=2; Class X Economics, Sectors of Indian Economy, PDF p.18 https://www.ncert.nic.in/textbook/pdf/jess202.pdf#page=18 corroborates final output GDP concept. Original scenario."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"

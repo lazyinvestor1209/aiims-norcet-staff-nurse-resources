@@ -84,5 +84,20 @@
     ],
     "scienceSourceLocatorsUpdated": 23,
     "remaining": "S06 dispersion source and concept overlap review; edition locators, bilingual factual and substantive audit pending."
+  },
+  "editorialPass": {
+    "date": "2027-01-02",
+    "scope": "100 English stems, choices, keys and Hindi stems, choices and all four distractor rationales per locale reviewed in separate editorial pass; arithmetic and logic checked; 20 general-awareness source claims rechecked against ministry, public legal, RBI, UNESCO and NCERT sources. Science exact source edition checks remain for some locators; semantic screening against all refs and actual publication admission pending.",
+    "changes": [
+      "Hindi wording and answer leakage in R09 corrected; precise 90° turns R16; absolute difference R07; clarifications Q02/Q07/Q11/Q15/Q22, S03/S17/S20/S24; relevant source locators S03/S06/S09/S11/G11/G19 and GA G14/G18 wording.",
+      "Nine 2026 current-affairs facts corroborated by official ministry year-end reports. All item reviewed flags remain false until independent substantive uniqueness screening and final release checks."
+    ],
+    "sourceEvidence": [
+      "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161183&id=161183&lang=1&reg=1",
+      "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355519&lang=1&reg=1",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944&lang=1&reg=3",
+      "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2354870&lang=1&reg=3",
+      "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357872&lang=1&reg=1"
+    ]
   }
 }

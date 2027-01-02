@@ -312,7 +312,7 @@
     "topicId": "coding",
     "objective": "Encode using first and last letter index difference",
     "difficulty": "medium",
-    "text": "A word is assigned the positive difference between the alphabet positions of its first and last letters. What code is assigned to TRAIN?",
+    "text": "A word is assigned the absolute difference between the alphabet positions of its first and last letters. What code is assigned to TRAIN?",
     "options": [
       "14",
       "34",
@@ -339,7 +339,7 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-07",
     "translations": {
       "hi": {
-        "text": "किसी शब्द का कूट उसके पहले और अंतिम अक्षरों के अंग्रेजी वर्णमाला में स्थानों का धनात्मक अंतर है। TRAIN का कूट क्या है?",
+        "text": "किसी शब्द का कूट उसके पहले और अंतिम अक्षरों के अंग्रेजी वर्णमाला में स्थानों का निरपेक्ष अंतर है। TRAIN का कूट क्या है?",
         "options": [
           "14",
           "34",
@@ -441,7 +441,7 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-07",
     "translations": {
       "hi": {
-        "text": "तरकश का संबंध तीरों से है, उसी प्रकार तलवार की म्यान का संबंध किस वस्तु से है?",
+        "text": "तरकश का संबंध तीरों से है, उसी प्रकार म्यान का संबंध किस वस्तु से है?",
         "options": [
           "ढाल",
           "धनुष",
@@ -771,7 +771,7 @@
     "topicId": "directions",
     "objective": "Determine final orientation from relative quarter turns",
     "difficulty": "medium",
-    "text": "A guard faces south. She turns left, then right, then right. Which direction does she face?",
+    "text": "A guard faces south. She makes a 90° left turn, then a 90° right turn, then another 90° right turn. Which direction does she face?",
     "options": [
       "East",
       "South",
@@ -798,7 +798,7 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-07",
     "translations": {
       "hi": {
-        "text": "एक महिला सुरक्षाकर्मी दक्षिण की ओर देख रही है। वह बाएँ, फिर दाएँ, फिर दाएँ मुड़ती है। अब किस दिशा में देख रही है?",
+        "text": "एक महिला सुरक्षाकर्मी दक्षिण की ओर मुख करके खड़ी है। वह 90° बाएँ, फिर 90° दाएँ, फिर 90° दाएँ मुड़ती है। अब उसका मुख किस दिशा में है?",
         "options": [
           "पूर्व",
           "दक्षिण",

@@ -116,9 +116,9 @@
       "It becomes zero"
     ],
     "answer": 1,
-    "rationale": "A. Incorrect. One-sixth approximately describes the weight change, not mass.\n\nB. Correct. Mass measures amount of matter and stays the same.\n\nC. Incorrect. Lower gravity does not increase mass.\n\nD. Incorrect. The contents still have mass.",
+    "rationale": "A. Incorrect. The lunar weight is approximately one-sixth of the terrestrial weight, but mass does not change.\n\nB. Correct. Mass measures amount of matter and stays the same.\n\nC. Incorrect. Lower gravity does not increase mass.\n\nD. Incorrect. The contents still have mass.",
     "optionRationales": [
-      "One-sixth approximately describes the weight change, not mass.",
+      "The lunar weight is approximately one-sixth of the terrestrial weight, but mass does not change.",
       "Mass measures amount of matter and stays the same.",
       "Lower gravity does not increase mass.",
       "The contents still have mass."
@@ -126,7 +126,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class IX gravitation, mass and weight https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=6 (legacy edition locator; verify edition at release). Independent editorial review pending."
+      "reference": "Original concept application; NCERT Science Class IX, 2025–26 reprint, Section 9.4.1, p.105 (PDF p.6) https://www.ncert.nic.in/textbook/pdf/iesc109.pdf#page=6; edition-specific reference, Grade 9 textbook URL may now serve a revised edition. Independent editorial review of item and translation completed; substantive overlap screen pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -143,12 +143,12 @@
           "शून्य हो जाएगा"
         ],
         "optionRationales": [
-          "लगभग एक-छठा भार का परिवर्तन है, द्रव्यमान का नहीं।",
+          "चंद्रमा पर भार पृथ्वी के भार का लगभग छठा हिस्सा होता है, लेकिन द्रव्यमान नहीं बदलता।",
           "द्रव्यमान पदार्थ की मात्रा का माप है और समान रहता है।",
           "कम गुरुत्व से द्रव्यमान नहीं बढ़ता।",
           "डिब्बे की सामग्री का द्रव्यमान बना रहता है।"
         ],
-        "rationale": "A. गलत। लगभग एक-छठा भार का परिवर्तन है, द्रव्यमान का नहीं।\n\nB. सही। द्रव्यमान पदार्थ की मात्रा का माप है और समान रहता है।\n\nC. गलत। कम गुरुत्व से द्रव्यमान नहीं बढ़ता।\n\nD. गलत। डिब्बे की सामग्री का द्रव्यमान बना रहता है।"
+        "rationale": "A. गलत। चंद्रमा पर भार पृथ्वी के भार का लगभग छठा हिस्सा होता है, लेकिन द्रव्यमान नहीं बदलता।\n\nB. सही। द्रव्यमान पदार्थ की मात्रा का माप है और समान रहता है।\n\nC. गलत। कम गुरुत्व से द्रव्यमान नहीं बढ़ता।\n\nD. गलत। डिब्बे की सामग्री का द्रव्यमान बना रहता है।"
       }
     }
   },
@@ -279,7 +279,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application. NCERT school science, physics light; Class X contents https://www.ncert.nic.in/textbook/pdf/jesc1ps.pdf#page=11. Class IX and relevant exact chapter/section locators pending review where applicable."
+      "reference": "Original concept application; NCERT Class X Science, The Human Eye and the Colourful World, §10.4 dispersion, p.7 of the chapter PDF, NCERT textbook mirror https://ncert.waala.in/uploads/ncert-class-10/science/chapter-10-the-human-eye-and-the-colourful-world-1764840683.pdf#page=7. Independent accuracy and Hindi review completed; repository semantic screen pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -432,7 +432,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT senior-secondary physics magnetism, soft iron electromagnet core corroboration https://www.ncert.nic.in/textbook/pdf/leph105.pdf#page=14 (check Class X reference at release). Independent editorial review pending."
+      "reference": "Original concept application; NCERT Class X Laboratory Manual Science, electromagnet with soft iron core https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classX/science/jelm105.pdf#page=28; NCERT senior secondary magnetism reference https://www.ncert.nic.in/textbook/pdf/leph105.pdf#page=14 corroboration. Independent accuracy and Hindi review completed; repository semantic screen pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -534,7 +534,7 @@
     "reviewed": false,
     "source": {
       "kind": "original",
-      "reference": "Original concept application; NCERT Class XI Equilibrium, neutral water pH at 298 K corroboration https://ncert.nic.in/textbook/pdf/kech106.pdf#page=27 (check Class X reference at release). Independent editorial review pending."
+      "reference": "Original concept application; NCERT Laboratory Manual Science Class X, Experiment 7, neutral solutions at 25°C https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classX/science/jelm102.pdf#page=27. Independent accuracy and Hindi review completed; repository semantic screen pending."
     },
     "examProfiles": [
       "rrb-level1-cen09-2025-cbt"
@@ -859,10 +859,10 @@
         "optionRationales": [
           "पौधे वायुमंडलीय कार्बन डाइऑक्साइड का कार्बन कार्बनिक अणुओं में स्थिर करते हैं।",
           "नाइट्रोजन शर्करा का कार्बन नहीं देती।",
-          "ऑक्सीजनिक प्रकाश संश्लेषण में ऑक्सीजन निकलती है।",
+          "ऑक्सीजन उत्पन्न करने वाले प्रकाश संश्लेषण में ऑक्सीजन निकलती है।",
           "हाइड्रोजन गैस में कार्बन नहीं है।"
         ],
-        "rationale": "A. सही। पौधे वायुमंडलीय कार्बन डाइऑक्साइड का कार्बन कार्बनिक अणुओं में स्थिर करते हैं।\n\nB. गलत। नाइट्रोजन शर्करा का कार्बन नहीं देती।\n\nC. गलत। ऑक्सीजनिक प्रकाश संश्लेषण में ऑक्सीजन निकलती है।\n\nD. गलत। हाइड्रोजन गैस में कार्बन नहीं है।"
+        "rationale": "A. सही। पौधे वायुमंडलीय कार्बन डाइऑक्साइड का कार्बन कार्बनिक अणुओं में स्थिर करते हैं।\n\nB. गलत। नाइट्रोजन शर्करा का कार्बन नहीं देती।\n\nC. गलत। ऑक्सीजन उत्पन्न करने वाले प्रकाश संश्लेषण में ऑक्सीजन निकलती है।\n\nD. गलत। हाइड्रोजन गैस में कार्बन नहीं है।"
       }
     }
   },
@@ -1002,7 +1002,7 @@
     "mockId": "rrb-level1-cen09-2025-cbt-mock-07",
     "translations": {
       "hi": {
-        "text": "फेफड़ों की कौन-सी संरचनाएँ समूहों में व्यवस्थित होकर ऑक्सीजन और कार्बन डाइऑक्साइड के आदान-प्रदान के लिए बड़ा सतह क्षेत्र देती हैं?",
+        "text": "फेफड़ों की कौन-सी संरचनाएँ समूहों में व्यवस्थित होकर ऑक्सीजन और कार्बन डाइऑक्साइड के आदान-प्रदान के लिए बड़ा पृष्ठीय क्षेत्रफल देती हैं?",
         "options": [
           "स्वर तंतु",
           "श्वासनली के छल्ले",
@@ -1187,10 +1187,10 @@
       "Top carnivores only"
     ],
     "answer": 0,
-    "rationale": "A. Correct. Many fungi and bacteria decompose remains and release nutrients.\n\nB. Incorrect. Herbivores consume living or recently removed plant matter.\n\nC. Incorrect. Producers typically make organic matter from inorganic resources.\n\nD. Incorrect. Top carnivores feed on other animals.",
+    "rationale": "A. Correct. Many fungi and bacteria decompose remains and release nutrients.\n\nB. Incorrect. Herbivores feed on plants rather than acting as the principal decomposers of dead matter.\n\nC. Incorrect. Producers typically make organic matter from inorganic resources.\n\nD. Incorrect. Top carnivores feed on other animals.",
     "optionRationales": [
       "Many fungi and bacteria decompose remains and release nutrients.",
-      "Herbivores consume living or recently removed plant matter.",
+      "Herbivores feed on plants rather than acting as the principal decomposers of dead matter.",
       "Producers typically make organic matter from inorganic resources.",
       "Top carnivores feed on other animals."
     ],
@@ -1215,11 +1215,11 @@
         ],
         "optionRationales": [
           "कई कवक और जीवाणु अवशेषों का अपघटन करके पोषक तत्व मुक्त करते हैं।",
-          "शाकाहारी जीवित या हाल में अलग किए गए पादप पदार्थ खाते हैं।",
+          "शाकाहारी पौधों को खाते हैं; मृत पदार्थ के मुख्य अपघटक के रूप में काम नहीं करते।",
           "उत्पादक सामान्यतः अकार्बनिक संसाधनों से कार्बनिक पदार्थ बनाते हैं।",
           "शीर्ष मांसाहारी अन्य जंतुओं को खाते हैं।"
         ],
-        "rationale": "A. सही। कई कवक और जीवाणु अवशेषों का अपघटन करके पोषक तत्व मुक्त करते हैं।\n\nB. गलत। शाकाहारी जीवित या हाल में अलग किए गए पादप पदार्थ खाते हैं।\n\nC. गलत। उत्पादक सामान्यतः अकार्बनिक संसाधनों से कार्बनिक पदार्थ बनाते हैं।\n\nD. गलत। शीर्ष मांसाहारी अन्य जंतुओं को खाते हैं।"
+        "rationale": "A. सही। कई कवक और जीवाणु अवशेषों का अपघटन करके पोषक तत्व मुक्त करते हैं।\n\nB. गलत। शाकाहारी पौधों को खाते हैं; मृत पदार्थ के मुख्य अपघटक के रूप में काम नहीं करते।\n\nC. गलत। उत्पादक सामान्यतः अकार्बनिक संसाधनों से कार्बनिक पदार्थ बनाते हैं।\n\nD. गलत। शीर्ष मांसाहारी अन्य जंतुओं को खाते हैं।"
       }
     }
   },
