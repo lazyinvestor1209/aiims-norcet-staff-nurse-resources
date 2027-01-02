@@ -1,27 +1,1277 @@
 [
-{"id":"rrb:level1-cbt-m06-s01","difficulty":"medium","text":"A lift moves a 200 kg load up 12 m in 20 s at steady speed. Taking g = 10 m/s2, what useful power is delivered?","options":["2.4 kW","120 W","24 kW","1.2 kW"],"answer":3,"rationale":"Power is the work done each second.","optionRationales":["Wrong. This is twice the real value. The work is 24,000 J and it is spread over 20 seconds, not 10.","Wrong. This leaves out g. You must first turn the 200 kg mass into a weight of 2,000 N.","Wrong. 24 kJ is the total work done. It is not the power.","Correct. The work is 2,000 N x 12 m = 24,000 J. Dividing by 20 s gives 1,200 W, which is 1.2 kW."]},
-{"id":"rrb:level1-cbt-m06-s02","difficulty":"medium","text":"A cricket ball of mass 0.15 kg moving at 20 m/s is stopped by a fielder in 0.1 s. What average force acts on it?","options":["3 N","300 N","30 N","20 N"],"answer":2,"rationale":"Force is the change in momentum divided by the time taken.","optionRationales":["Wrong. 3 is the momentum of the ball. You still have to divide it by the time.","Wrong. This would be the force if the ball stopped in 0.01 seconds.","Correct. The momentum is 0.15 x 20 = 3. Losing it in 0.1 s needs 3 / 0.1 = 30 N.","Wrong. 20 is the speed of the ball, not the force on it."]},
-{"id":"rrb:level1-cbt-m06-s03","difficulty":"easy","text":"Why does a fielder draw his hands back while catching a fast ball?","options":["To reduce the ball's change in momentum","To lengthen the stopping time and reduce the force","To increase the ball's inertia","To raise the ball's kinetic energy"],"answer":1,"rationale":"A slower stop means a gentler push on the hands.","optionRationales":["Wrong. The ball still goes from moving to stopped, so its momentum changes by the same amount.","Correct. Moving the hands back gives the ball more time to stop. This lowers the force and the hands hurt less.","Wrong. Inertia depends on mass, and the ball's mass does not change.","Wrong. The ball is being stopped, so its energy of motion goes down."]},
-{"id":"rrb:level1-cbt-m06-s04","difficulty":"easy","text":"A candle stands 20 cm from a plane mirror. How far is it from its own image?","options":["20 cm","40 cm","10 cm","60 cm"],"answer":1,"rationale":"A flat mirror puts the image as far behind it as the object is in front.","optionRationales":["Wrong. 20 cm is the distance from the candle to the mirror only.","Correct. The image is 20 cm behind the mirror. So the gap is 20 + 20 = 40 cm.","Wrong. Nothing here halves the distance.","Wrong. This counts the 20 cm three times instead of twice."]},
-{"id":"rrb:level1-cbt-m06-s05","difficulty":"easy","text":"Which defect of vision in a student who cannot read the distant blackboard is corrected by a concave lens?","options":["Myopia","Hypermetropia","Presbyopia only","Cataract"],"answer":0,"rationale":"A concave lens helps a short-sighted eye.","optionRationales":["Correct. In myopia, far objects look blurred. A concave lens spreads the light a little so it focuses on the retina.","Wrong. Long sight makes near objects blurred and needs a convex lens.","Wrong. Presbyopia is age-related trouble with near work, which a student is unlikely to have.","Wrong. A cataract is a cloudy eye lens. Spectacles cannot clear it."]},
-{"id":"rrb:level1-cbt-m06-s06","difficulty":"easy","text":"A 12 V battery drives a current of 0.4 A through a heater coil. What is the coil's resistance?","options":["4.8 ohm","48 ohm","3 ohm","30 ohm"],"answer":3,"rationale":"Resistance is voltage divided by current.","optionRationales":["Wrong. This multiplies 12 by 0.4. That gives the power in watts.","Wrong. This is 12 x 4, which mixes up the decimal and the operation.","Wrong. This is 12 divided by 4. The current is 0.4, not 4.","Correct. Ohm's law gives R = V / I = 12 / 0.4 = 30 ohm."]},
-{"id":"rrb:level1-cbt-m06-s07","difficulty":"hard","text":"A wire of resistance R is stretched uniformly to twice its length without changing its volume. Its new resistance is","options":["2R","R/2","4R","R"],"answer":2,"rationale":"Stretching makes the wire both longer and thinner.","optionRationales":["Wrong. This counts the longer length but forgets that the wire also gets thinner.","Wrong. A longer and thinner wire resists more, not less.","Correct. Length becomes 2 times and the cross-section becomes half. Resistance therefore becomes 2 x 2 = 4 times.","Wrong. The volume stays the same, but the shape changes, so resistance changes."]},
-{"id":"rrb:level1-cbt-m06-s08","difficulty":"easy","text":"Which device in a house circuit melts to break the circuit when current is too high?","options":["Transformer","Rheostat","Fuse","Voltmeter"],"answer":2,"rationale":"A fuse is a safety wire that melts.","optionRationales":["Wrong. A transformer raises or lowers voltage.","Wrong. A rheostat is an adjustable resistance used to control current.","Correct. The thin fuse wire heats up and melts, which stops the current before wires catch fire.","Wrong. A voltmeter only measures voltage."]},
-{"id":"rrb:level1-cbt-m06-s09","difficulty":"medium","text":"Stars appear to twinkle mainly because of","options":["reflection from the Moon","atmospheric refraction","total absorption of light","diffraction in the eye lens"],"answer":1,"rationale":"Moving air keeps bending starlight.","optionRationales":["Wrong. Stars make their own light and twinkle even on moonless nights.","Correct. Layers of air keep changing, so the light bends by different amounts and the star seems to flicker.","Wrong. If all the light were absorbed, we would not see the star.","Wrong. Twinkling comes from the air outside the eye."]},
-{"id":"rrb:level1-cbt-m06-s10","difficulty":"easy","text":"A stone dropped from rest falls freely for 3 s. Taking g = 10 m/s2, how far does it fall?","options":["45 m","30 m","90 m","15 m"],"answer":0,"rationale":"Distance is half x g x time squared.","optionRationales":["Correct. Half x 10 x 3 x 3 = 45 m.","Wrong. 30 m/s is the speed after 3 seconds, not the distance.","Wrong. This forgets the half in the formula.","Wrong. This uses time once instead of squaring it."]},
-{"id":"rrb:level1-cbt-m06-s11","difficulty":"easy","text":"Curd is stored in a steel rather than a copper vessel mainly because copper","options":["is a poor conductor of heat","turns curd alkaline","is lighter than steel","reacts with the acid in curd"],"answer":3,"rationale":"Sour foods attack some metals.","optionRationales":["Wrong. Copper carries heat very well.","Wrong. Curd stays acidic. Copper does not turn it into a base.","Wrong. Weight is not the problem, and copper is not lighter than steel.","Correct. Curd contains lactic acid. It can form copper compounds that are harmful to eat."]},
-{"id":"rrb:level1-cbt-m06-s12","difficulty":"easy","text":"Which metal is kept under kerosene in the school laboratory?","options":["Copper","Iron","Aluminium","Sodium"],"answer":3,"rationale":"Very reactive metals are kept away from air and water.","optionRationales":["Wrong. Copper reacts very slowly and can be kept in the open.","Wrong. Iron rusts slowly and does not need kerosene.","Wrong. Aluminium forms a thin protective coat by itself.","Correct. Sodium reacts fiercely with air and water, so kerosene covers it and keeps both away."]},
-{"id":"rrb:level1-cbt-m06-s13","difficulty":"easy","text":"Coating iron sheets with a layer of zinc is called","options":["anodising","smelting","galvanisation","calcination"],"answer":2,"rationale":"A zinc coat protects iron from rust.","optionRationales":["Wrong. Anodising thickens the oxide layer on aluminium.","Wrong. Smelting is taking a metal out of its ore using heat.","Correct. Galvanisation covers iron with zinc, which keeps air and water away from the iron.","Wrong. Calcination is strongly heating an ore with little air."]},
-{"id":"rrb:level1-cbt-m06-s14","difficulty":"medium","text":"In the reaction CuO + H2 giving Cu + H2O, which substance is reduced?","options":["Hydrogen","Copper oxide","Water","No substance"],"answer":1,"rationale":"Reduction here means losing oxygen.","optionRationales":["Wrong. Hydrogen gains oxygen, so it is oxidised.","Correct. Copper oxide loses its oxygen and becomes copper.","Wrong. Water is a product. It is not the substance being changed.","Wrong. Oxygen clearly moves from copper to hydrogen, so a reduction does happen."]},
-{"id":"rrb:level1-cbt-m06-s15","difficulty":"easy","text":"Which acid is naturally present in an ant's sting?","options":["Methanoic acid","Citric acid","Tartaric acid","Oxalic acid"],"answer":0,"rationale":"Ant stings carry formic acid.","optionRationales":["Correct. Methanoic acid, also called formic acid, causes the burning feeling.","Wrong. Citric acid is found in lemons and oranges.","Wrong. Tartaric acid is found in tamarind and grapes.","Wrong. Oxalic acid is found in tomatoes and spinach."]},
-{"id":"rrb:level1-cbt-m06-s16","difficulty":"easy","text":"What is the molecular formula of the alkane containing three carbon atoms?","options":["C3H8","C3H6","C3H4","C2H6"],"answer":0,"rationale":"Alkanes follow CnH2n+2.","optionRationales":["Correct. With n = 3, hydrogen is 2 x 3 + 2 = 8. This is propane.","Wrong. C3H6 is propene, which has a double bond.","Wrong. C3H4 is propyne, which has a triple bond.","Wrong. C2H6 is ethane, with only two carbon atoms."]},
-{"id":"rrb:level1-cbt-m06-s17","difficulty":"easy","text":"Plaster of Paris is obtained by carefully heating","options":["limestone","washing soda","bleaching powder","gypsum"],"answer":3,"rationale":"Gypsum loses part of its water on gentle heating.","optionRationales":["Wrong. Heating limestone gives quicklime.","Wrong. Heating washing soda only drives off its water.","Wrong. Bleaching powder is made from slaked lime and chlorine.","Correct. Gypsum heated to about 100 degrees C loses some water and becomes Plaster of Paris."]},
-{"id":"rrb:level1-cbt-m06-s18","difficulty":"medium","text":"The atomic number of an element is 12. To which group of the modern periodic table does it belong?","options":["Group 12","Group 1","Group 2","Group 14"],"answer":2,"rationale":"Count the electrons in the outer shell.","optionRationales":["Wrong. The group number is not the same as the atomic number.","Wrong. Group 1 elements have one outer electron.","Correct. The electrons are arranged 2, 8, 2. Two outer electrons put it in Group 2. This is magnesium.","Wrong. Group 14 elements have four outer electrons."]},
-{"id":"rrb:level1-cbt-m06-s19","difficulty":"easy","text":"Which blood cells are chiefly responsible for clotting at a cut?","options":["Red blood cells","Platelets","Lymphocytes only","Plasma cells"],"answer":1,"rationale":"Platelets start the clot.","optionRationales":["Wrong. Red blood cells mainly carry oxygen.","Correct. Platelets stick together at the cut and start the process that forms a clot.","Wrong. Lymphocytes help the body fight infection.","Wrong. Plasma cells make antibodies."]},
-{"id":"rrb:level1-cbt-m06-s20","difficulty":"easy","text":"Which pigment in red blood cells carries oxygen?","options":["Melanin","Haemoglobin","Chlorophyll","Bilirubin"],"answer":1,"rationale":"Haemoglobin carries oxygen around the body.","optionRationales":["Wrong. Melanin gives colour to skin and hair.","Correct. Haemoglobin picks up oxygen in the lungs and releases it in the tissues.","Wrong. Chlorophyll is the green pigment of plants.","Wrong. Bilirubin is a yellow waste made when old red cells break down."]},
-{"id":"rrb:level1-cbt-m06-s21","difficulty":"easy","text":"Through which tiny openings does most gas exchange occur in a leaf?","options":["Stomata","Lenticels of the root","Root hairs","Sieve plates"],"answer":0,"rationale":"Leaves breathe through stomata.","optionRationales":["Correct. Stomata are small pores on leaves that let gases in and out.","Wrong. These are not on the leaf.","Wrong. Root hairs mainly take in water and minerals.","Wrong. Sieve plates are inside the tubes that carry food."]},
-{"id":"rrb:level1-cbt-m06-s22","difficulty":"easy","text":"The gap between two neurons across which a chemical signal passes is the","options":["axon","dendron","node","synapse"],"answer":3,"rationale":"Nerve cells pass messages across a synapse.","optionRationales":["Wrong. The axon is the long fibre that carries the signal away from the cell body.","Wrong. A dendron brings the signal towards the cell body.","Wrong. A node is a small bare spot along one nerve fibre.","Correct. At a synapse, one neuron releases a chemical that crosses the gap to the next."]},
-{"id":"rrb:level1-cbt-m06-s23","difficulty":"easy","text":"Which vitamin deficiency causes night blindness?","options":["Vitamin C","Vitamin D","Vitamin A","Vitamin K"],"answer":2,"rationale":"The eye needs Vitamin A to see in dim light.","optionRationales":["Wrong. Lack of Vitamin C causes scurvy.","Wrong. Lack of Vitamin D causes rickets in children.","Correct. Vitamin A helps make the pigment the eye uses in low light.","Wrong. Lack of Vitamin K leads to poor blood clotting."]},
-{"id":"rrb:level1-cbt-m06-s24","difficulty":"medium","text":"In a food chain of grass, grasshopper, frog and snake, which organism is the secondary consumer?","options":["Grass","Grasshopper","Frog","Snake"],"answer":2,"rationale":"The secondary consumer eats the first plant eater.","optionRationales":["Wrong. Grass makes its own food, so it is the producer.","Wrong. The grasshopper eats grass, so it is the primary consumer.","Correct. The frog eats the grasshopper, which makes it the secondary consumer.","Wrong. The snake eats the frog, so it is the tertiary consumer."]},
-{"id":"rrb:level1-cbt-m06-s25","difficulty":"easy","text":"Which sex chromosomes are normally present in a human male?","options":["XX","XY","YY","XO"],"answer":1,"rationale":"Males usually have one X and one Y.","optionRationales":["Wrong. XX is the usual pair in females.","Correct. A male usually gets an X from his mother and a Y from his father.","Wrong. A person needs at least one X to survive.","Wrong. XO means one sex chromosome is missing, which is not the normal male pattern."]}
+  {
+    "id": "rrb:level1-cbt-m06-s01",
+    "difficulty": "medium",
+    "text": "A lift moves a 200 kg load up 12 m in 20 s at steady speed. Taking g = 10 m/s2, what useful power is delivered?",
+    "options": [
+      "2.4 kW",
+      "120 W",
+      "24 kW",
+      "1.2 kW"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This is twice the real value. The work is 24,000 J and it is spread over 20 seconds, not 10.\n\nB. Incorrect. This leaves out g. You must first turn the 200 kg mass into a weight of 2,000 N.\n\nC. Incorrect. 24 kJ is the total work done. It is not the power.\n\nD. Correct. The work is 2,000 N x 12 m = 24,000 J. Dividing by 20 s gives 1,200 W, which is 1.2 kW.",
+    "optionRationales": [
+      "This is twice the real value. The work is 24,000 J and it is spread over 20 seconds, not 10.",
+      "This leaves out g. You must first turn the 200 kg mass into a weight of 2,000 N.",
+      "24 kJ is the total work done. It is not the power.",
+      "The work is 2,000 N x 12 m = 24,000 J. Dividing by 20 s gives 1,200 W, which is 1.2 kW."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "power",
+    "objective": "Power is the work done each second.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक लिफ्ट 200 किग्रा भार को समान चाल से 20 सेकंड में 12 मी ऊपर ले जाती है। g=10 मी/से² लें। उपयोगी शक्ति कितनी है?",
+        "options": [
+          "2.4 kW",
+          "120 W",
+          "24 kW",
+          "1.2 kW"
+        ],
+        "optionRationales": [
+          "यह सही मान का दोगुना है; 24,000 J कार्य 20 सेकंड में हुआ है, 10 में नहीं।",
+          "इसमें g नहीं लिया गया। 200 किग्रा द्रव्यमान का भार 2,000 N है।",
+          "24 kJ कुल कार्य है, शक्ति नहीं।",
+          "कार्य=2,000×12=24,000 J। शक्ति=24,000/20=1,200 W=1.2 kW।"
+        ],
+        "rationale": "A. गलत। यह सही मान का दोगुना है; 24,000 J कार्य 20 सेकंड में हुआ है, 10 में नहीं।\n\nB. गलत। इसमें g नहीं लिया गया। 200 किग्रा द्रव्यमान का भार 2,000 N है।\n\nC. गलत। 24 kJ कुल कार्य है, शक्ति नहीं।\n\nD. सही। कार्य=2,000×12=24,000 J। शक्ति=24,000/20=1,200 W=1.2 kW।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s02",
+    "difficulty": "medium",
+    "text": "A cricket ball of mass 0.15 kg moving at 20 m/s is stopped by a fielder in 0.1 s. What is the magnitude of the average force acting on it?",
+    "options": [
+      "3 N",
+      "300 N",
+      "30 N",
+      "20 N"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. 3 is the momentum of the ball. You still have to divide it by the time.\n\nB. Incorrect. This would be the force if the ball stopped in 0.01 seconds.\n\nC. Correct. The momentum is 0.15 x 20 = 3. Losing it in 0.1 s needs 3 / 0.1 = 30 N.\n\nD. Incorrect. 20 is the speed of the ball, not the force on it.",
+    "optionRationales": [
+      "3 is the momentum of the ball. You still have to divide it by the time.",
+      "This would be the force if the ball stopped in 0.01 seconds.",
+      "The momentum is 0.15 x 20 = 3. Losing it in 0.1 s needs 3 / 0.1 = 30 N.",
+      "20 is the speed of the ball, not the force on it."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "force",
+    "objective": "Force is the change in momentum divided by the time taken.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "20 मी/से से चलती 0.15 किग्रा द्रव्यमान की क्रिकेट गेंद को फील्डर 0.1 सेकंड में रोकता है। औसत बल का परिमाण कितना है?",
+        "options": [
+          "3 N",
+          "300 N",
+          "30 N",
+          "20 N"
+        ],
+        "optionRationales": [
+          "3 गेंद के संवेग का मान है; उसे समय से भाग देना चाहिए।",
+          "यह बल तब मिलता जब गेंद 0.01 सेकंड में रुकती।",
+          "संवेग=0.15×20=3 किग्रा मी/से। 0.1 सेकंड में परिवर्तन से बल 30 N।",
+          "20 गेंद की चाल का मान है, बल का नहीं।"
+        ],
+        "rationale": "A. गलत। 3 गेंद के संवेग का मान है; उसे समय से भाग देना चाहिए।\n\nB. गलत। यह बल तब मिलता जब गेंद 0.01 सेकंड में रुकती।\n\nC. सही। संवेग=0.15×20=3 किग्रा मी/से। 0.1 सेकंड में परिवर्तन से बल 30 N।\n\nD. गलत। 20 गेंद की चाल का मान है, बल का नहीं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s03",
+    "difficulty": "easy",
+    "text": "Why does a fielder draw his hands back while catching a fast ball?",
+    "options": [
+      "To reduce the ball's change in momentum",
+      "To lengthen the stopping time and reduce the force",
+      "To increase the ball's inertia",
+      "To raise the ball's kinetic energy"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. The ball still goes from moving to stopped, so its momentum changes by the same amount.\n\nB. Correct. Moving the hands back increases stopping time and reduces average force.\n\nC. Incorrect. Inertia depends on mass, and the ball's mass does not change.\n\nD. Incorrect. The ball is being stopped, so its energy of motion goes down.",
+    "optionRationales": [
+      "The ball still goes from moving to stopped, so its momentum changes by the same amount.",
+      "Moving the hands back increases stopping time and reduces average force.",
+      "Inertia depends on mass, and the ball's mass does not change.",
+      "The ball is being stopped, so its energy of motion goes down."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "momentum",
+    "objective": "A slower stop means a gentler push on the hands.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "तेज गेंद को पकड़ते समय फील्डर अपने हाथ पीछे क्यों खींचता है?",
+        "options": [
+          "गेंद के संवेग में परिवर्तन घटाने के लिए",
+          "रुकने का समय बढ़ाकर बल घटाने के लिए",
+          "गेंद का जड़त्व बढ़ाने के लिए",
+          "गेंद की गतिज ऊर्जा बढ़ाने के लिए"
+        ],
+        "optionRationales": [
+          "गेंद चलने से रुकने की अवस्था में आती है; संवेग में परिवर्तन उतना ही रहता है।",
+          "हाथ पीछे खींचने से गेंद को रुकने में अधिक समय मिलता है। औसत बल घटता है।",
+          "जड़त्व द्रव्यमान पर निर्भर है; गेंद का द्रव्यमान नहीं बदलता।",
+          "गेंद रुक रही है, इसलिए उसकी गतिज ऊर्जा घटती है।"
+        ],
+        "rationale": "A. गलत। गेंद चलने से रुकने की अवस्था में आती है; संवेग में परिवर्तन उतना ही रहता है।\n\nB. सही। हाथ पीछे खींचने से गेंद को रुकने में अधिक समय मिलता है। औसत बल घटता है।\n\nC. गलत। जड़त्व द्रव्यमान पर निर्भर है; गेंद का द्रव्यमान नहीं बदलता।\n\nD. गलत। गेंद रुक रही है, इसलिए उसकी गतिज ऊर्जा घटती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s04",
+    "difficulty": "easy",
+    "text": "A candle stands 20 cm from a plane mirror. How far is it from its own image?",
+    "options": [
+      "20 cm",
+      "40 cm",
+      "10 cm",
+      "60 cm"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. 20 cm is the distance from the candle to the mirror only.\n\nB. Correct. The image is 20 cm behind the mirror. So the gap is 20 + 20 = 40 cm.\n\nC. Incorrect. Nothing here halves the distance.\n\nD. Incorrect. This counts the 20 cm three times instead of twice.",
+    "optionRationales": [
+      "20 cm is the distance from the candle to the mirror only.",
+      "The image is 20 cm behind the mirror. So the gap is 20 + 20 = 40 cm.",
+      "Nothing here halves the distance.",
+      "This counts the 20 cm three times instead of twice."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "optics",
+    "objective": "A flat mirror puts the image as far behind it as the object is in front.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक मोमबत्ती समतल दर्पण से 20 सेमी दूर है। मोमबत्ती अपने प्रतिबिंब से कितनी दूर है?",
+        "options": [
+          "20 सेमी",
+          "40 सेमी",
+          "10 सेमी",
+          "60 सेमी"
+        ],
+        "optionRationales": [
+          "20 सेमी केवल मोमबत्ती और दर्पण के बीच की दूरी है।",
+          "प्रतिबिंब दर्पण के पीछे 20 सेमी पर है। कुल दूरी 20+20=40 सेमी।",
+          "यहाँ दूरी को आधा करने का कारण नहीं है।",
+          "इसमें 20 सेमी को दो की जगह तीन बार गिना गया है।"
+        ],
+        "rationale": "A. गलत। 20 सेमी केवल मोमबत्ती और दर्पण के बीच की दूरी है।\n\nB. सही। प्रतिबिंब दर्पण के पीछे 20 सेमी पर है। कुल दूरी 20+20=40 सेमी।\n\nC. गलत। यहाँ दूरी को आधा करने का कारण नहीं है।\n\nD. गलत। इसमें 20 सेमी को दो की जगह तीन बार गिना गया है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s05",
+    "difficulty": "easy",
+    "text": "Which defect of vision in a student who cannot read the distant blackboard is corrected by a concave lens?",
+    "options": [
+      "Myopia",
+      "Hypermetropia",
+      "Presbyopia only",
+      "Cataract"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. In myopia, far objects look blurred. A concave lens spreads the light a little so it focuses on the retina.\n\nB. Incorrect. Long sight makes near objects blurred and needs a convex lens.\n\nC. Incorrect. Presbyopia involves an age-related reduction in the ability to focus on near objects.\n\nD. Incorrect. A cataract is a cloudy eye lens. Spectacles cannot clear it.",
+    "optionRationales": [
+      "In myopia, far objects look blurred. A concave lens spreads the light a little so it focuses on the retina.",
+      "Long sight makes near objects blurred and needs a convex lens.",
+      "Presbyopia involves an age-related reduction in the ability to focus on near objects.",
+      "A cataract is a cloudy eye lens. Spectacles cannot clear it."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "human-eye",
+    "objective": "A concave lens helps a short-sighted eye.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "किस दृष्टि दोष में दूर का ब्लैकबोर्ड साफ नहीं दिखता और अवतल लेंस से सुधार किया जाता है?",
+        "options": [
+          "निकट दृष्टिदोष (मायोपिया)",
+          "दूर दृष्टिदोष (हाइपरमेट्रोपिया)",
+          "केवल जरा-दृष्टिदोष",
+          "मोतियाबिंद"
+        ],
+        "optionRationales": [
+          "मायोपिया में दूर की वस्तुएँ धुंधली दिखती हैं। अवतल लेंस किरणें फैलाकर रेटिना पर फोकस में मदद करता है।",
+          "दूर दृष्टिदोष में पास की वस्तुएँ धुंधली हो सकती हैं और उत्तल लेंस से सुधार होता है।",
+          "जरा-दृष्टिदोष में उम्र के साथ निकट दृष्टि की समस्या होती है।",
+          "मोतियाबिंद में नेत्र लेंस धुंधला हो जाता है; चश्मा उसे पारदर्शी नहीं करता।"
+        ],
+        "rationale": "A. सही। मायोपिया में दूर की वस्तुएँ धुंधली दिखती हैं। अवतल लेंस किरणें फैलाकर रेटिना पर फोकस में मदद करता है।\n\nB. गलत। दूर दृष्टिदोष में पास की वस्तुएँ धुंधली हो सकती हैं और उत्तल लेंस से सुधार होता है।\n\nC. गलत। जरा-दृष्टिदोष में उम्र के साथ निकट दृष्टि की समस्या होती है।\n\nD. गलत। मोतियाबिंद में नेत्र लेंस धुंधला हो जाता है; चश्मा उसे पारदर्शी नहीं करता।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s06",
+    "difficulty": "easy",
+    "text": "A 12 V battery drives a current of 0.4 A through a heater coil. What is the coil's resistance?",
+    "options": [
+      "4.8 Ω",
+      "48 Ω",
+      "3 Ω",
+      "30 Ω"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. This multiplies 12 by 0.4. That gives the power in watts.\n\nB. Incorrect. This is 12 x 4, which mixes up the decimal and the operation.\n\nC. Incorrect. This is 12 divided by 4. The current is 0.4, not 4.\n\nD. Correct. Ohm's law gives R = V / I = 12 / 0.4 = 30 ohm.",
+    "optionRationales": [
+      "This multiplies 12 by 0.4. That gives the power in watts.",
+      "This is 12 x 4, which mixes up the decimal and the operation.",
+      "This is 12 divided by 4. The current is 0.4, not 4.",
+      "Ohm's law gives R = V / I = 12 / 0.4 = 30 ohm."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "electricity",
+    "objective": "Resistance is voltage divided by current.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "12 V की बैटरी हीटर कुंडली में 0.4 A धारा प्रवाहित करती है। कुंडली का प्रतिरोध कितना है?",
+        "options": [
+          "4.8 Ω",
+          "48 Ω",
+          "3 Ω",
+          "30 Ω"
+        ],
+        "optionRationales": [
+          "12×0.4 शक्ति का वाट में मान है।",
+          "12×4 से दशमलव और संक्रिया की गलती होती है।",
+          "यह 12/4 है; धारा 0.4 है, 4 नहीं।",
+          "ओम के नियम से R=V/I=12/0.4=30 Ω।"
+        ],
+        "rationale": "A. गलत। 12×0.4 शक्ति का वाट में मान है।\n\nB. गलत। 12×4 से दशमलव और संक्रिया की गलती होती है।\n\nC. गलत। यह 12/4 है; धारा 0.4 है, 4 नहीं।\n\nD. सही। ओम के नियम से R=V/I=12/0.4=30 Ω।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s07",
+    "difficulty": "difficult",
+    "text": "A wire of resistance R is stretched uniformly to twice its length without changing its volume. Its new resistance is",
+    "options": [
+      "2R",
+      "R/2",
+      "4R",
+      "R"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. This counts the longer length but forgets that the wire also gets thinner.\n\nB. Incorrect. A longer and thinner wire resists more, not less.\n\nC. Correct. Length becomes 2 times and the cross-section becomes half. Resistance therefore becomes 2 x 2 = 4 times.\n\nD. Incorrect. The volume stays the same, but the shape changes, so resistance changes.",
+    "optionRationales": [
+      "This counts the longer length but forgets that the wire also gets thinner.",
+      "A longer and thinner wire resists more, not less.",
+      "Length becomes 2 times and the cross-section becomes half. Resistance therefore becomes 2 x 2 = 4 times.",
+      "The volume stays the same, but the shape changes, so resistance changes."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "resistance",
+    "objective": "Stretching makes the wire both longer and thinner.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "R प्रतिरोध वाले तार का आयतन बदले बिना उसे समान रूप से खींचकर उसकी लंबाई दोगुनी की जाती है। नया प्रतिरोध कितना होगा?",
+        "options": [
+          "2R",
+          "R/2",
+          "4R",
+          "R"
+        ],
+        "optionRationales": [
+          "इसमें लंबाई बढ़ना गिना गया है, लेकिन अनुप्रस्थ क्षेत्रफल घटना नहीं।",
+          "लंबे और पतले तार का प्रतिरोध बढ़ता है।",
+          "लंबाई दोगुनी और क्षेत्रफल आधा हो जाता है। प्रतिरोध 2×2=4 गुना होता है।",
+          "आयतन समान है लेकिन आकार बदलने से प्रतिरोध बदल जाता है।"
+        ],
+        "rationale": "A. गलत। इसमें लंबाई बढ़ना गिना गया है, लेकिन अनुप्रस्थ क्षेत्रफल घटना नहीं।\n\nB. गलत। लंबे और पतले तार का प्रतिरोध बढ़ता है।\n\nC. सही। लंबाई दोगुनी और क्षेत्रफल आधा हो जाता है। प्रतिरोध 2×2=4 गुना होता है।\n\nD. गलत। आयतन समान है लेकिन आकार बदलने से प्रतिरोध बदल जाता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s08",
+    "difficulty": "easy",
+    "text": "Which device in a house circuit melts to break the circuit when current is too high?",
+    "options": [
+      "Transformer",
+      "Rheostat",
+      "Fuse",
+      "Voltmeter"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. A transformer raises or lowers voltage.\n\nB. Incorrect. A rheostat is an adjustable resistance used to control current.\n\nC. Correct. A correctly rated fuse melts when excessive current heats its wire, opening the circuit and reducing overcurrent risk.\n\nD. Incorrect. A voltmeter only measures voltage.",
+    "optionRationales": [
+      "A transformer raises or lowers voltage.",
+      "A rheostat is an adjustable resistance used to control current.",
+      "A correctly rated fuse melts when excessive current heats its wire, opening the circuit and reducing overcurrent risk.",
+      "A voltmeter only measures voltage."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "electric-safety",
+    "objective": "A fuse is a safety wire that melts.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "घरेलू परिपथ में अधिक धारा होने पर कौन-सा उपकरण पिघलकर परिपथ तोड़ देता है?",
+        "options": [
+          "ट्रांसफॉर्मर",
+          "धारा नियंत्रक (रियोस्टैट)",
+          "फ्यूज",
+          "वोल्टमीटर"
+        ],
+        "optionRationales": [
+          "ट्रांसफॉर्मर वोल्टेज बढ़ाता या घटाता है।",
+          "रियोस्टैट समायोज्य प्रतिरोध है जिससे धारा नियंत्रित की जाती है।",
+          "उचित रेटिंग का फ्यूज तार अधिक धारा से गर्म होकर पिघलता है और परिपथ तोड़ देता है। इससे अतिधारा का जोखिम घटता है।",
+          "वोल्टमीटर विभवांतर मापता है।"
+        ],
+        "rationale": "A. गलत। ट्रांसफॉर्मर वोल्टेज बढ़ाता या घटाता है।\n\nB. गलत। रियोस्टैट समायोज्य प्रतिरोध है जिससे धारा नियंत्रित की जाती है।\n\nC. सही। उचित रेटिंग का फ्यूज तार अधिक धारा से गर्म होकर पिघलता है और परिपथ तोड़ देता है। इससे अतिधारा का जोखिम घटता है।\n\nD. गलत। वोल्टमीटर विभवांतर मापता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s09",
+    "difficulty": "medium",
+    "text": "Stars appear to twinkle mainly because of",
+    "options": [
+      "reflection from the Moon",
+      "atmospheric refraction",
+      "total absorption of light",
+      "diffraction in the eye lens"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Stars make their own light and twinkle even on moonless nights.\n\nB. Correct. Layers of air keep changing, so the light bends by different amounts and the star seems to flicker.\n\nC. Incorrect. If all the light were absorbed, we would not see the star.\n\nD. Incorrect. Twinkling comes from the air outside the eye.",
+    "optionRationales": [
+      "Stars make their own light and twinkle even on moonless nights.",
+      "Layers of air keep changing, so the light bends by different amounts and the star seems to flicker.",
+      "If all the light were absorbed, we would not see the star.",
+      "Twinkling comes from the air outside the eye."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "atmospheric-refraction",
+    "objective": "Moving air keeps bending starlight.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "तारे मुख्यतः किस कारण टिमटिमाते दिखाई देते हैं?",
+        "options": [
+          "चंद्रमा से परावर्तन",
+          "वायुमंडलीय अपवर्तन",
+          "प्रकाश का पूर्ण अवशोषण",
+          "नेत्र लेंस में विवर्तन"
+        ],
+        "optionRationales": [
+          "तारे अपना प्रकाश उत्पन्न करते हैं और चंद्रमा न होने पर भी टिमटिमाते हैं।",
+          "वायुमंडल की बदलती परतें तारों के प्रकाश का बदलता अपवर्तन करती हैं, जिससे चमक बदलती दिखती है।",
+          "पूरा प्रकाश अवशोषित हो जाए तो तारा दिखाई नहीं देगा।",
+          "टिमटिमाहट नेत्र के बाहर वायुमंडल से पैदा होती है।"
+        ],
+        "rationale": "A. गलत। तारे अपना प्रकाश उत्पन्न करते हैं और चंद्रमा न होने पर भी टिमटिमाते हैं।\n\nB. सही। वायुमंडल की बदलती परतें तारों के प्रकाश का बदलता अपवर्तन करती हैं, जिससे चमक बदलती दिखती है।\n\nC. गलत। पूरा प्रकाश अवशोषित हो जाए तो तारा दिखाई नहीं देगा।\n\nD. गलत। टिमटिमाहट नेत्र के बाहर वायुमंडल से पैदा होती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s10",
+    "difficulty": "easy",
+    "text": "A stone dropped from rest falls freely for 3 s. Taking g = 10 m/s2, how far does it fall?",
+    "options": [
+      "45 m",
+      "30 m",
+      "90 m",
+      "15 m"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Half x 10 x 3 x 3 = 45 m.\n\nB. Incorrect. 30 m/s is the speed after 3 seconds, not the distance.\n\nC. Incorrect. This forgets the half in the formula.\n\nD. Incorrect. This uses time once instead of squaring it.",
+    "optionRationales": [
+      "Half x 10 x 3 x 3 = 45 m.",
+      "30 m/s is the speed after 3 seconds, not the distance.",
+      "This forgets the half in the formula.",
+      "This uses time once instead of squaring it."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "gravitation",
+    "objective": "Distance is half x g x time squared.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "विराम से छोड़ा गया एक पत्थर 3 सेकंड तक मुक्त रूप से गिरता है। g=10 मी/से² लें। वह कितनी दूरी गिरता है?",
+        "options": [
+          "45 मी",
+          "30 मी",
+          "90 मी",
+          "15 मी"
+        ],
+        "optionRationales": [
+          "दूरी=½×10×3²=45 मी।",
+          "30 मी/से अंतिम चाल है, दूरी नहीं।",
+          "इसमें सूत्र का आधा गुणक छूट गया है।",
+          "इसमें समय का वर्ग नहीं लिया गया।"
+        ],
+        "rationale": "A. सही। दूरी=½×10×3²=45 मी।\n\nB. गलत। 30 मी/से अंतिम चाल है, दूरी नहीं।\n\nC. गलत। इसमें सूत्र का आधा गुणक छूट गया है।\n\nD. गलत। इसमें समय का वर्ग नहीं लिया गया।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s11",
+    "difficulty": "easy",
+    "text": "Curd is stored in a steel rather than a copper vessel mainly because copper",
+    "options": [
+      "is a poor conductor of heat",
+      "turns curd alkaline",
+      "is lighter than steel",
+      "reacts with the acid in curd"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Copper carries heat very well.\n\nB. Incorrect. Curd stays acidic. Copper does not turn it into a base.\n\nC. Incorrect. The weight of the vessel is not the relevant consideration.\n\nD. Correct. Curd contains lactic acid. It can form copper compounds that are harmful to eat.",
+    "optionRationales": [
+      "Copper carries heat very well.",
+      "Curd stays acidic. Copper does not turn it into a base.",
+      "The weight of the vessel is not the relevant consideration.",
+      "Curd contains lactic acid. It can form copper compounds that are harmful to eat."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "acids-bases",
+    "objective": "Sour foods attack some metals.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "दही को ताँबे के बजाय स्टील के बर्तन में रखने का मुख्य कारण क्या है?",
+        "options": [
+          "ताँबा ऊष्मा का कुचालक है",
+          "ताँबा दही को क्षारीय कर देता है",
+          "ताँबा स्टील से हल्का है",
+          "ताँबा दही में मौजूद अम्ल से अभिक्रिया कर सकता है"
+        ],
+        "optionRationales": [
+          "ताँबा ऊष्मा का अच्छा चालक है।",
+          "दही सामान्यतः अम्लीय है; ताँबा उसे क्षार में नहीं बदलता।",
+          "इसमें बर्तन की धातु का वजन मुख्य कारण नहीं है।",
+          "दही में लैक्टिक अम्ल होता है। ताँबे के साथ अभिक्रिया से सेवन के लिए हानिकारक यौगिक बन सकते हैं।"
+        ],
+        "rationale": "A. गलत। ताँबा ऊष्मा का अच्छा चालक है।\n\nB. गलत। दही सामान्यतः अम्लीय है; ताँबा उसे क्षार में नहीं बदलता।\n\nC. गलत। इसमें बर्तन की धातु का वजन मुख्य कारण नहीं है।\n\nD. सही। दही में लैक्टिक अम्ल होता है। ताँबे के साथ अभिक्रिया से सेवन के लिए हानिकारक यौगिक बन सकते हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s12",
+    "difficulty": "easy",
+    "text": "Which metal is kept under kerosene in the school laboratory?",
+    "options": [
+      "Copper",
+      "Iron",
+      "Aluminium",
+      "Sodium"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Copper reacts very slowly and can be kept in the open.\n\nB. Incorrect. Iron rusts slowly and does not need kerosene.\n\nC. Incorrect. Aluminium forms a thin protective coat by itself.\n\nD. Correct. Sodium reacts very readily with air and water, and kerosene limits contact with both.",
+    "optionRationales": [
+      "Copper reacts very slowly and can be kept in the open.",
+      "Iron rusts slowly and does not need kerosene.",
+      "Aluminium forms a thin protective coat by itself.",
+      "Sodium reacts very readily with air and water, and kerosene limits contact with both."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "metals-reactivity",
+    "objective": "Very reactive metals are kept away from air and water.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "विद्यालय की प्रयोगशाला में कौन-सी धातु मिट्टी के तेल के नीचे रखी जाती है?",
+        "options": [
+          "ताँबा",
+          "लोहा",
+          "एल्युमिनियम",
+          "सोडियम"
+        ],
+        "optionRationales": [
+          "ताँबा अपेक्षाकृत कम क्रियाशील है और इसे मिट्टी के तेल में रखना आवश्यक नहीं।",
+          "लोहे पर धीरे जंग लगती है; इस प्रकार संरक्षण की आवश्यकता नहीं।",
+          "एल्युमिनियम स्वयं पतली सुरक्षात्मक ऑक्साइड परत बनाता है।",
+          "सोडियम वायु और जल से बहुत तीव्र अभिक्रिया करता है; मिट्टी का तेल संपर्क घटाता है।"
+        ],
+        "rationale": "A. गलत। ताँबा अपेक्षाकृत कम क्रियाशील है और इसे मिट्टी के तेल में रखना आवश्यक नहीं।\n\nB. गलत। लोहे पर धीरे जंग लगती है; इस प्रकार संरक्षण की आवश्यकता नहीं।\n\nC. गलत। एल्युमिनियम स्वयं पतली सुरक्षात्मक ऑक्साइड परत बनाता है।\n\nD. सही। सोडियम वायु और जल से बहुत तीव्र अभिक्रिया करता है; मिट्टी का तेल संपर्क घटाता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s13",
+    "difficulty": "easy",
+    "text": "Coating iron sheets with a layer of zinc is called",
+    "options": [
+      "anodising",
+      "smelting",
+      "galvanisation",
+      "calcination"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Anodising thickens the oxide layer on aluminium.\n\nB. Incorrect. Smelting is taking a metal out of its ore using heat.\n\nC. Correct. Galvanisation covers iron with zinc, which keeps air and water away from the iron.\n\nD. Incorrect. Calcination is strongly heating an ore with little air.",
+    "optionRationales": [
+      "Anodising thickens the oxide layer on aluminium.",
+      "Smelting is taking a metal out of its ore using heat.",
+      "Galvanisation covers iron with zinc, which keeps air and water away from the iron.",
+      "Calcination is strongly heating an ore with little air."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "corrosion",
+    "objective": "A zinc coat protects iron from rust.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "लोहे की चादर पर जिंक की परत चढ़ाने को क्या कहते हैं?",
+        "options": [
+          "ऐनोडीकरण",
+          "प्रगलन",
+          "जस्तीकरण (गैल्वनीकरण)",
+          "निस्तापन"
+        ],
+        "optionRationales": [
+          "ऐनोडीकरण में एल्युमिनियम पर ऑक्साइड परत मोटी की जाती है।",
+          "प्रगलन में ताप द्वारा अयस्क से धातु निकाली जाती है।",
+          "जस्तीकरण में जिंक की परत लोहे को वायु और जल से बचाती है तथा जंग कम करती है।",
+          "निस्तापन में अयस्क को कम या बिना वायु के प्रबल ताप दिया जाता है।"
+        ],
+        "rationale": "A. गलत। ऐनोडीकरण में एल्युमिनियम पर ऑक्साइड परत मोटी की जाती है।\n\nB. गलत। प्रगलन में ताप द्वारा अयस्क से धातु निकाली जाती है।\n\nC. सही। जस्तीकरण में जिंक की परत लोहे को वायु और जल से बचाती है तथा जंग कम करती है।\n\nD. गलत। निस्तापन में अयस्क को कम या बिना वायु के प्रबल ताप दिया जाता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s14",
+    "difficulty": "medium",
+    "text": "In the reaction CuO + H2 giving Cu + H2O, which substance is reduced?",
+    "options": [
+      "Hydrogen",
+      "Copper oxide",
+      "Water",
+      "No substance"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Hydrogen gains oxygen, so it is oxidised.\n\nB. Correct. Copper oxide loses its oxygen and becomes copper.\n\nC. Incorrect. Water is a product rather than the reactant being reduced.\n\nD. Incorrect. Oxygen clearly moves from copper to hydrogen, so a reduction does happen.",
+    "optionRationales": [
+      "Hydrogen gains oxygen, so it is oxidised.",
+      "Copper oxide loses its oxygen and becomes copper.",
+      "Water is a product rather than the reactant being reduced.",
+      "Oxygen clearly moves from copper to hydrogen, so a reduction does happen."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "redox",
+    "objective": "Reduction here means losing oxygen.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "अभिक्रिया CuO+H₂ → Cu+H₂O में किस पदार्थ का अपचयन होता है?",
+        "options": [
+          "हाइड्रोजन",
+          "कॉपर ऑक्साइड",
+          "जल",
+          "किसी पदार्थ का नहीं"
+        ],
+        "optionRationales": [
+          "हाइड्रोजन ऑक्सीजन प्राप्त करता है, इसलिए उसका ऑक्सीकरण होता है।",
+          "कॉपर ऑक्साइड ऑक्सीजन खोकर कॉपर बनता है।",
+          "जल उत्पाद है; अपचयित अभिकारक नहीं।",
+          "कॉपर ऑक्साइड से ऑक्सीजन हटती है, इसलिए अपचयन होता है।"
+        ],
+        "rationale": "A. गलत। हाइड्रोजन ऑक्सीजन प्राप्त करता है, इसलिए उसका ऑक्सीकरण होता है।\n\nB. सही। कॉपर ऑक्साइड ऑक्सीजन खोकर कॉपर बनता है।\n\nC. गलत। जल उत्पाद है; अपचयित अभिकारक नहीं।\n\nD. गलत। कॉपर ऑक्साइड से ऑक्सीजन हटती है, इसलिए अपचयन होता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s15",
+    "difficulty": "easy",
+    "text": "Which acid occurs naturally in the sting of some ants?",
+    "options": [
+      "Methanoic acid",
+      "Citric acid",
+      "Tartaric acid",
+      "Oxalic acid"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Methanoic acid (formic acid) can cause a burning sensation.\n\nB. Incorrect. Citric acid is found in lemons and oranges.\n\nC. Incorrect. Tartaric acid is found in tamarind and grapes.\n\nD. Incorrect. Oxalic acid is found in tomatoes and spinach.",
+    "optionRationales": [
+      "Methanoic acid (formic acid) can cause a burning sensation.",
+      "Citric acid is found in lemons and oranges.",
+      "Tartaric acid is found in tamarind and grapes.",
+      "Oxalic acid is found in tomatoes and spinach."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "acids-bases",
+    "objective": "Ant stings carry formic acid.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "कुछ चींटियों के डंक में प्राकृतिक रूप से कौन-सा अम्ल मिलता है?",
+        "options": [
+          "मेथेनोइक अम्ल",
+          "साइट्रिक अम्ल",
+          "टार्टरिक अम्ल",
+          "ऑक्सैलिक अम्ल"
+        ],
+        "optionRationales": [
+          "मेथेनोइक अम्ल को फॉर्मिक अम्ल भी कहते हैं; इससे जलन हो सकती है।",
+          "साइट्रिक अम्ल नींबू और संतरे में मिलता है।",
+          "टार्टरिक अम्ल इमली और अंगूर में मिलता है।",
+          "ऑक्सैलिक अम्ल टमाटर और पालक में मिलता है।"
+        ],
+        "rationale": "A. सही। मेथेनोइक अम्ल को फॉर्मिक अम्ल भी कहते हैं; इससे जलन हो सकती है।\n\nB. गलत। साइट्रिक अम्ल नींबू और संतरे में मिलता है।\n\nC. गलत। टार्टरिक अम्ल इमली और अंगूर में मिलता है।\n\nD. गलत। ऑक्सैलिक अम्ल टमाटर और पालक में मिलता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s16",
+    "difficulty": "easy",
+    "text": "What is the molecular formula of the alkane containing three carbon atoms?",
+    "options": [
+      "C3H8",
+      "C3H6",
+      "C3H4",
+      "C2H6"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. With n = 3, hydrogen is 2 x 3 + 2 = 8. This is propane.\n\nB. Incorrect. C₃H₆ can represent propene, which contains a double bond.\n\nC. Incorrect. C₃H₄ can represent propyne, which contains a triple bond.\n\nD. Incorrect. C2H6 is ethane, with only two carbon atoms.",
+    "optionRationales": [
+      "With n = 3, hydrogen is 2 x 3 + 2 = 8. This is propane.",
+      "C₃H₆ can represent propene, which contains a double bond.",
+      "C₃H₄ can represent propyne, which contains a triple bond.",
+      "C2H6 is ethane, with only two carbon atoms."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "carbon-compounds",
+    "objective": "Alkanes follow CnH2n+2.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "तीन कार्बन परमाणु वाले ऐल्केन का आणविक सूत्र क्या है?",
+        "options": [
+          "C3H8",
+          "C3H6",
+          "C3H4",
+          "C2H6"
+        ],
+        "optionRationales": [
+          "n=3 रखने पर हाइड्रोजन=2×3+2=8। यह प्रोपेन है।",
+          "C₃H₆ प्रोपीन का सूत्र हो सकता है; उसमें द्विबंध होता है।",
+          "C₃H₄ प्रोपाइन का सूत्र हो सकता है; उसमें त्रिबंध होता है।",
+          "C₂H₆ एथेन है, इसमें केवल दो कार्बन हैं।"
+        ],
+        "rationale": "A. सही। n=3 रखने पर हाइड्रोजन=2×3+2=8। यह प्रोपेन है।\n\nB. गलत। C₃H₆ प्रोपीन का सूत्र हो सकता है; उसमें द्विबंध होता है।\n\nC. गलत। C₃H₄ प्रोपाइन का सूत्र हो सकता है; उसमें त्रिबंध होता है।\n\nD. गलत। C₂H₆ एथेन है, इसमें केवल दो कार्बन हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s17",
+    "difficulty": "easy",
+    "text": "Plaster of Paris is obtained by carefully heating",
+    "options": [
+      "limestone",
+      "washing soda",
+      "bleaching powder",
+      "gypsum"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. Heating limestone gives quicklime.\n\nB. Incorrect. Heating washing soda only drives off its water.\n\nC. Incorrect. Bleaching powder is made from slaked lime and chlorine.\n\nD. Correct. Gypsum heated to about 100 degrees C loses some water and becomes Plaster of Paris.",
+    "optionRationales": [
+      "Heating limestone gives quicklime.",
+      "Heating washing soda only drives off its water.",
+      "Bleaching powder is made from slaked lime and chlorine.",
+      "Gypsum heated to about 100 degrees C loses some water and becomes Plaster of Paris."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "salts",
+    "objective": "Gypsum loses part of its water on gentle heating.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "प्लास्टर ऑफ पेरिस किसे नियंत्रित ढंग से गर्म करके प्राप्त होता है?",
+        "options": [
+          "चूना पत्थर",
+          "धावन सोडा",
+          "विरंजक चूर्ण",
+          "जिप्सम"
+        ],
+        "optionRationales": [
+          "चूना पत्थर गर्म करने से बिना बुझा चूना बनता है।",
+          "धावन सोडा को गर्म करने पर उसका क्रिस्टलीय जल निकलता है।",
+          "विरंजक चूर्ण बुझा चूना और क्लोरीन से बनाया जाता है।",
+          "जिप्सम को लगभग 100°C तक गर्म करने पर कुछ क्रिस्टलीय जल निकलता है और प्लास्टर ऑफ पेरिस बनता है।"
+        ],
+        "rationale": "A. गलत। चूना पत्थर गर्म करने से बिना बुझा चूना बनता है।\n\nB. गलत। धावन सोडा को गर्म करने पर उसका क्रिस्टलीय जल निकलता है।\n\nC. गलत। विरंजक चूर्ण बुझा चूना और क्लोरीन से बनाया जाता है।\n\nD. सही। जिप्सम को लगभग 100°C तक गर्म करने पर कुछ क्रिस्टलीय जल निकलता है और प्लास्टर ऑफ पेरिस बनता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s18",
+    "difficulty": "medium",
+    "text": "The atomic number of an element is 12. To which group of the modern periodic table does it belong?",
+    "options": [
+      "Group 12",
+      "Group 1",
+      "Group 2",
+      "Group 14"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. The group number is not the same as the atomic number.\n\nB. Incorrect. Group 1 elements have one outer electron.\n\nC. Correct. The electrons are arranged 2, 8, 2. Two outer electrons put it in Group 2. This is magnesium.\n\nD. Incorrect. Group 14 elements have four outer electrons.",
+    "optionRationales": [
+      "The group number is not the same as the atomic number.",
+      "Group 1 elements have one outer electron.",
+      "The electrons are arranged 2, 8, 2. Two outer electrons put it in Group 2. This is magnesium.",
+      "Group 14 elements have four outer electrons."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "atomic-structure",
+    "objective": "Count the electrons in the outer shell.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "एक तत्व की परमाणु संख्या 12 है। आधुनिक आवर्त सारणी में यह किस समूह में है?",
+        "options": [
+          "समूह 12",
+          "समूह 1",
+          "समूह 2",
+          "समूह 14"
+        ],
+        "optionRationales": [
+          "समूह क्रमांक और परमाणु संख्या एक ही नहीं हैं।",
+          "समूह 1 के तत्वों की बाहरी कक्षा में एक इलेक्ट्रॉन होता है।",
+          "इलेक्ट्रॉन विन्यास 2,8,2 है; दो बाहरी इलेक्ट्रॉन होने से समूह 2 है। यह मैग्नीशियम है।",
+          "समूह 14 के तत्वों के चार संयोजक इलेक्ट्रॉन होते हैं।"
+        ],
+        "rationale": "A. गलत। समूह क्रमांक और परमाणु संख्या एक ही नहीं हैं।\n\nB. गलत। समूह 1 के तत्वों की बाहरी कक्षा में एक इलेक्ट्रॉन होता है।\n\nC. सही। इलेक्ट्रॉन विन्यास 2,8,2 है; दो बाहरी इलेक्ट्रॉन होने से समूह 2 है। यह मैग्नीशियम है।\n\nD. गलत। समूह 14 के तत्वों के चार संयोजक इलेक्ट्रॉन होते हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s19",
+    "difficulty": "easy",
+    "text": "Which blood component is chiefly involved in initiating clot formation at a cut?",
+    "options": [
+      "Red blood cells",
+      "Platelets",
+      "Lymphocytes only",
+      "Plasma cells"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Red blood cells mainly carry oxygen.\n\nB. Correct. Platelets stick together at the cut and start the process that forms a clot.\n\nC. Incorrect. Lymphocytes help the body fight infection.\n\nD. Incorrect. Plasma cells make antibodies.",
+    "optionRationales": [
+      "Red blood cells mainly carry oxygen.",
+      "Platelets stick together at the cut and start the process that forms a clot.",
+      "Lymphocytes help the body fight infection.",
+      "Plasma cells make antibodies."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "blood",
+    "objective": "Platelets start the clot.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "कटने पर रक्त का थक्का बनने में मुख्यतः कौन-से रक्त घटक सहायक होते हैं?",
+        "options": [
+          "लाल रक्त कोशिकाएँ",
+          "प्लेटलेट्स (बिंबाणु)",
+          "केवल लिम्फोसाइट्स",
+          "प्लाज्मा कोशिकाएँ"
+        ],
+        "optionRationales": [
+          "लाल रक्त कोशिकाएँ मुख्य रूप से ऑक्सीजन ढोती हैं।",
+          "प्लेटलेट्स क्षतिग्रस्त स्थान पर जुड़कर थक्का बनने की प्रक्रिया शुरू करते हैं।",
+          "लिम्फोसाइट्स प्रतिरक्षा में सहायक होते हैं।",
+          "प्लाज्मा कोशिकाएँ प्रतिरक्षी बनाती हैं।"
+        ],
+        "rationale": "A. गलत। लाल रक्त कोशिकाएँ मुख्य रूप से ऑक्सीजन ढोती हैं।\n\nB. सही। प्लेटलेट्स क्षतिग्रस्त स्थान पर जुड़कर थक्का बनने की प्रक्रिया शुरू करते हैं।\n\nC. गलत। लिम्फोसाइट्स प्रतिरक्षा में सहायक होते हैं।\n\nD. गलत। प्लाज्मा कोशिकाएँ प्रतिरक्षी बनाती हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s20",
+    "difficulty": "easy",
+    "text": "Which pigment in red blood cells carries oxygen?",
+    "options": [
+      "Melanin",
+      "Haemoglobin",
+      "Chlorophyll",
+      "Bilirubin"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. Melanin gives colour to skin and hair.\n\nB. Correct. Haemoglobin picks up oxygen in the lungs and releases it in the tissues.\n\nC. Incorrect. Chlorophyll is the green pigment of plants.\n\nD. Incorrect. Bilirubin is a yellow waste made when old red cells break down.",
+    "optionRationales": [
+      "Melanin gives colour to skin and hair.",
+      "Haemoglobin picks up oxygen in the lungs and releases it in the tissues.",
+      "Chlorophyll is the green pigment of plants.",
+      "Bilirubin is a yellow waste made when old red cells break down."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "blood",
+    "objective": "Haemoglobin carries oxygen around the body.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "लाल रक्त कोशिकाओं में कौन-सा वर्णक ऑक्सीजन ले जाता है?",
+        "options": [
+          "मेलेनिन",
+          "हीमोग्लोबिन",
+          "क्लोरोफिल",
+          "बिलीरुबिन"
+        ],
+        "optionRationales": [
+          "मेलेनिन त्वचा और बालों के रंग में योगदान देता है।",
+          "हीमोग्लोबिन फेफड़ों में ऑक्सीजन ग्रहण कर ऊतकों तक पहुँचाता है।",
+          "क्लोरोफिल पौधों का हरा वर्णक है।",
+          "बिलीरुबिन लाल रक्त कोशिकाओं के विघटन से बना पीला अपशिष्ट वर्णक है।"
+        ],
+        "rationale": "A. गलत। मेलेनिन त्वचा और बालों के रंग में योगदान देता है।\n\nB. सही। हीमोग्लोबिन फेफड़ों में ऑक्सीजन ग्रहण कर ऊतकों तक पहुँचाता है।\n\nC. गलत। क्लोरोफिल पौधों का हरा वर्णक है।\n\nD. गलत। बिलीरुबिन लाल रक्त कोशिकाओं के विघटन से बना पीला अपशिष्ट वर्णक है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s21",
+    "difficulty": "easy",
+    "text": "Through which tiny openings does most gas exchange occur in a leaf?",
+    "options": [
+      "Stomata",
+      "Lenticels of the root",
+      "Root hairs",
+      "Sieve plates"
+    ],
+    "answer": 0,
+    "rationale": "A. Correct. Stomata are small pores on leaves that let gases in and out.\n\nB. Incorrect. These are not on the leaf.\n\nC. Incorrect. Root hairs mainly take in water and minerals.\n\nD. Incorrect. Sieve plates are inside the tubes that carry food.",
+    "optionRationales": [
+      "Stomata are small pores on leaves that let gases in and out.",
+      "These are not on the leaf.",
+      "Root hairs mainly take in water and minerals.",
+      "Sieve plates are inside the tubes that carry food."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "plant-transport",
+    "objective": "Leaves breathe through stomata.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "पत्ती में अधिकांश गैसों का आदान-प्रदान किन छोटे छिद्रों से होता है?",
+        "options": [
+          "रंध्र",
+          "जड़ के वातरंध्र",
+          "मूल रोम",
+          "चालनी पट्टिकाएँ"
+        ],
+        "optionRationales": [
+          "रंध्र पत्तियों के छोटे छिद्र हैं, जो गैसों के प्रवेश और निकास में सहायक हैं।",
+          "ये पत्ती के मुख्य गैस विनिमय छिद्र नहीं हैं।",
+          "मूल रोम मुख्यतः जल और खनिज लेते हैं।",
+          "चालनी पट्टिकाएँ भोजन परिवहन करने वाली नलिकाओं में होती हैं।"
+        ],
+        "rationale": "A. सही। रंध्र पत्तियों के छोटे छिद्र हैं, जो गैसों के प्रवेश और निकास में सहायक हैं।\n\nB. गलत। ये पत्ती के मुख्य गैस विनिमय छिद्र नहीं हैं।\n\nC. गलत। मूल रोम मुख्यतः जल और खनिज लेते हैं।\n\nD. गलत। चालनी पट्टिकाएँ भोजन परिवहन करने वाली नलिकाओं में होती हैं।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s22",
+    "difficulty": "easy",
+    "text": "The junction between two neurons where a chemical signal crosses a small gap is called what?",
+    "options": [
+      "axon",
+      "dendron",
+      "node",
+      "synapse"
+    ],
+    "answer": 3,
+    "rationale": "A. Incorrect. The axon is the long fibre that carries the signal away from the cell body.\n\nB. Incorrect. A dendron brings the signal towards the cell body.\n\nC. Incorrect. A node is a small bare spot along one nerve fibre.\n\nD. Correct. At a synapse, one neuron releases a chemical that crosses the gap to the next.",
+    "optionRationales": [
+      "The axon is the long fibre that carries the signal away from the cell body.",
+      "A dendron brings the signal towards the cell body.",
+      "A node is a small bare spot along one nerve fibre.",
+      "At a synapse, one neuron releases a chemical that crosses the gap to the next."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "neural-coordination",
+    "objective": "Nerve cells pass messages across a synapse.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "दो तंत्रिका कोशिकाओं के बीच उस संधि को क्या कहते हैं जहाँ रासायनिक संकेत अंतराल को पार करता है?",
+        "options": [
+          "अक्षतंतु",
+          "डेंड्रॉन",
+          "नोड",
+          "सिनेप्स"
+        ],
+        "optionRationales": [
+          "अक्षतंतु कोशिका काय से संकेत दूर ले जाने वाला लंबा तंतु है।",
+          "डेंड्रॉन संकेत कोशिका काय की ओर लाता है।",
+          "नोड एक ही तंत्रिका तंतु पर छोटा खुला भाग है।",
+          "सिनेप्स में एक न्यूरॉन रसायन छोड़ता है, जो संधि के छोटे अंतराल को पार करके अगले न्यूरॉन तक संकेत पहुँचाता है।"
+        ],
+        "rationale": "A. गलत। अक्षतंतु कोशिका काय से संकेत दूर ले जाने वाला लंबा तंतु है।\n\nB. गलत। डेंड्रॉन संकेत कोशिका काय की ओर लाता है।\n\nC. गलत। नोड एक ही तंत्रिका तंतु पर छोटा खुला भाग है।\n\nD. सही। सिनेप्स में एक न्यूरॉन रसायन छोड़ता है, जो संधि के छोटे अंतराल को पार करके अगले न्यूरॉन तक संकेत पहुँचाता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s23",
+    "difficulty": "easy",
+    "text": "Which vitamin deficiency causes night blindness?",
+    "options": [
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin A",
+      "Vitamin K"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Lack of Vitamin C causes scurvy.\n\nB. Incorrect. Lack of Vitamin D causes rickets in children.\n\nC. Correct. Vitamin A helps make the pigment the eye uses in low light.\n\nD. Incorrect. Lack of Vitamin K leads to poor blood clotting.",
+    "optionRationales": [
+      "Lack of Vitamin C causes scurvy.",
+      "Lack of Vitamin D causes rickets in children.",
+      "Vitamin A helps make the pigment the eye uses in low light.",
+      "Lack of Vitamin K leads to poor blood clotting."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "nutrition",
+    "objective": "The eye needs Vitamin A to see in dim light.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "किस विटामिन की कमी से रतौंधी होती है?",
+        "options": [
+          "विटामिन C",
+          "विटामिन D",
+          "विटामिन A",
+          "विटामिन K"
+        ],
+        "optionRationales": [
+          "विटामिन C की कमी से स्कर्वी होता है।",
+          "विटामिन D की कमी से बच्चों में रिकेट्स हो सकता है।",
+          "विटामिन A कम प्रकाश में देखने वाले वर्णक के निर्माण में सहायक है।",
+          "विटामिन K की कमी से रक्त का थक्का बनने में समस्या होती है।"
+        ],
+        "rationale": "A. गलत। विटामिन C की कमी से स्कर्वी होता है।\n\nB. गलत। विटामिन D की कमी से बच्चों में रिकेट्स हो सकता है।\n\nC. सही। विटामिन A कम प्रकाश में देखने वाले वर्णक के निर्माण में सहायक है।\n\nD. गलत। विटामिन K की कमी से रक्त का थक्का बनने में समस्या होती है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s24",
+    "difficulty": "medium",
+    "text": "In a food chain of grass, grasshopper, frog and snake, which organism is the secondary consumer?",
+    "options": [
+      "Grass",
+      "Grasshopper",
+      "Frog",
+      "Snake"
+    ],
+    "answer": 2,
+    "rationale": "A. Incorrect. Grass makes its own food, so it is the producer.\n\nB. Incorrect. The grasshopper eats grass, so it is the primary consumer.\n\nC. Correct. The frog eats the grasshopper, which makes it the secondary consumer.\n\nD. Incorrect. The snake eats the frog, so it is the tertiary consumer.",
+    "optionRationales": [
+      "Grass makes its own food, so it is the producer.",
+      "The grasshopper eats grass, so it is the primary consumer.",
+      "The frog eats the grasshopper, which makes it the secondary consumer.",
+      "The snake eats the frog, so it is the tertiary consumer."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "food-chain",
+    "objective": "The secondary consumer eats the first plant eater.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "घास → टिड्डा → मेंढक → साँप खाद्य शृंखला में द्वितीयक उपभोक्ता कौन है?",
+        "options": [
+          "घास",
+          "टिड्डा",
+          "मेंढक",
+          "साँप"
+        ],
+        "optionRationales": [
+          "घास अपना भोजन बनाती है, इसलिए उत्पादक है।",
+          "टिड्डा घास खाता है, इसलिए प्राथमिक उपभोक्ता है।",
+          "मेंढक टिड्डा खाता है, इसलिए द्वितीयक उपभोक्ता है।",
+          "साँप मेंढक खाता है, इसलिए तृतीयक उपभोक्ता है।"
+        ],
+        "rationale": "A. गलत। घास अपना भोजन बनाती है, इसलिए उत्पादक है।\n\nB. गलत। टिड्डा घास खाता है, इसलिए प्राथमिक उपभोक्ता है।\n\nC. सही। मेंढक टिड्डा खाता है, इसलिए द्वितीयक उपभोक्ता है।\n\nD. गलत। साँप मेंढक खाता है, इसलिए तृतीयक उपभोक्ता है।"
+      }
+    }
+  },
+  {
+    "id": "rrb:level1-cbt-m06-s25",
+    "difficulty": "easy",
+    "text": "Which sex chromosomes are normally present in a human male?",
+    "options": [
+      "XX",
+      "XY",
+      "YY",
+      "XO"
+    ],
+    "answer": 1,
+    "rationale": "A. Incorrect. XX is the usual pair in females.\n\nB. Correct. A male usually gets an X from his mother and a Y from his father.\n\nC. Incorrect. A person needs at least one X to survive.\n\nD. Incorrect. XO means one sex chromosome is missing, which is not the normal male pattern.",
+    "optionRationales": [
+      "XX is the usual pair in females.",
+      "A male usually gets an X from his mother and a Y from his father.",
+      "A person needs at least one X to survive.",
+      "XO means one sex chromosome is missing, which is not the normal male pattern."
+    ],
+    "section": "science",
+    "chapterId": "ga-science",
+    "topicId": "heredity",
+    "objective": "Males usually have one X and one Y.",
+    "mockId": "rrb-level1-cen09-2025-cbt-mock-06",
+    "examProfiles": [
+      "rrb-level1-cen09-2025-cbt"
+    ],
+    "purpose": "mock",
+    "reviewed": false,
+    "source": {
+      "kind": "original",
+      "reference": "Existing held RRB Group D Mock 06 original intake. Grade 10 level science, CEN 09/2025. Exact textbook source locator and repository substantive review pending."
+    },
+    "translations": {
+      "hi": {
+        "text": "मानव पुरुष में सामान्यतः कौन-से लिंग गुणसूत्र होते हैं?",
+        "options": [
+          "XX",
+          "XY",
+          "YY",
+          "XO"
+        ],
+        "optionRationales": [
+          "XX सामान्यतः स्त्रियों में पाए जाते हैं।",
+          "पुरुष की सामान्य गुणसूत्र संरचना में माता से X और पिता से Y मिलता है।",
+          "जीवित मानव में कम-से-कम एक X आवश्यक है।",
+          "XO सामान्य पुरुष लिंग गुणसूत्र विन्यास नहीं है।"
+        ],
+        "rationale": "A. गलत। XX सामान्यतः स्त्रियों में पाए जाते हैं।\n\nB. सही। पुरुष की सामान्य गुणसूत्र संरचना में माता से X और पिता से Y मिलता है।\n\nC. गलत। जीवित मानव में कम-से-कम एक X आवश्यक है।\n\nD. गलत। XO सामान्य पुरुष लिंग गुणसूत्र विन्यास नहीं है।"
+      }
+    }
+  }
 ]

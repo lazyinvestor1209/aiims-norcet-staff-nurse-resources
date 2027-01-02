@@ -1,13 +1,42 @@
 {
- "id": "rrb-level1-cen09-2025-cbt-mock-06",
- "status": "draft-unreviewed",
- "questions": 100,
- "minutes": 90,
- "sections": [
-  {"id": "science", "count": 25, "path": "science.json"},
-  {"id": "quant", "count": 25, "path": "quant.json"},
-  {"id": "reasoning", "count": 30, "path": "reasoning.json"},
-  {"id": "general-awareness", "count": 20, "path": "general-awareness.json"}
- ],
- "pending": ["Hindi translations", "per-option rationales", "difficulty labels and topic IDs", "source references", "independent review"]
+  "id": "rrb-level1-cen09-2025-cbt-mock-06",
+  "status": "draft-unreviewed",
+  "questions": 100,
+  "minutes": 90,
+  "sections": [
+    {
+      "id": "science",
+      "count": 25,
+      "path": "science.json"
+    },
+    {
+      "id": "quant",
+      "count": 25,
+      "path": "quant.json"
+    },
+    {
+      "id": "reasoning",
+      "count": 30,
+      "path": "reasoning.json"
+    },
+    {
+      "id": "general-awareness",
+      "count": 20,
+      "path": "general-awareness.json"
+    }
+  ],
+  "pending": [
+    "Reasoning and general-awareness Hindi translations and four-choice rationale completion (50 questions)",
+    "Science exact source locators; GA authoritative sources",
+    "Independent repository-wide exact and semantic overlap review",
+    "Six-level difficulty review, answer balance and independent final check",
+    "Current-head CI and active catalog registration"
+  ],
+  "editorialIntake": {
+    "bilingualDraftQuestions": 50,
+    "science": 25,
+    "quant": 25,
+    "reviewedForRelease": 0,
+    "archive": "Main preserves original held paper; working branch updates same IDs only."
+  }
 }
