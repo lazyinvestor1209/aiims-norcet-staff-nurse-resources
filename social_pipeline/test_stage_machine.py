@@ -1,0 +1,127 @@
+import datetime as dt
+from dataclasses import replace
+import tempfile,unittest
+from pathlib import Path
+from stage_machine import *
+
+class Tests(unittest.TestCase):
+ def setUp(self):
+    self.tmp=tempfile.TemporaryDirectory();self.path=Path(self.tmp.name)/"state.db"
+    self.db=Store(self.path);self.now=dt.datetime(2027,1,2,4,0,tzinfo=UTC)
+    self.key=slot("exams",dt.date(2027,1,2),6);self.db.start(self.key,self.now)
+    facts=("official reviewed source fact",);self.source=Source("exams","banking","IBPS-original","https://www.ibps.in/index.php/rural-bank-xiv/",
+        self.now,self.now-dt.timedelta(hours=22),facts,digest(list(facts)),True,True,80)
+ def tearDown(self):self.db.close();self.tmp.cleanup()
+ def claim(self,key=None,t=None,**kw):return self.db.claim(key or self.key,"runner",t or self.now,**kw)
+ def fill(self,until=None,key=None):
+    key=key or self.key
+    while True:
+        stage=self.db.summary(key)["stage"]
+        if stage==until or stage is None:return
+        c=self.claim(key,side_effect_authorized=True)
+        self.db.complete(c,self.now,"a"*64,source=self.source if stage=="source_review" else None,
+            actual_review=True,effect_receipt="b"*64 if stage in SIDE_EFFECTS else None)
+ def test_fresh_official_news_priority_and_dedup(self):
+    c=replace(self.source,category="exam_concept",identity="earth",official_url="https://ncert.nic.in",published_at=None,
+              facts=("new fact",),normalized_content_sha256=digest(["new fact"]),priority=100)
+    self.assertIs(choose_source("exams",self.now,(c,self.source)),self.source)
+    date_only=replace(self.source,published_at=None,published_date_ist=dt.date(2026,12,31))
+    self.assertIs(choose_source("exams",self.now,(date_only,c)),date_only)
+    with self.assertRaises(Held):choose_source("exams",self.now,(replace(date_only,published_date_ist=dt.date(2026,12,30)),))
+    self.assertIs(choose_source("exams",self.now,(c,self.source),used_ids=(self.source.identity,)),c)
+    for s in (replace(self.source,official_url="https://ibps.in.example.com"),replace(self.source,published_at=self.now-dt.timedelta(days=3)),
+              replace(self.source,account="nursing"),replace(self.source,source_reviewed=False)):
+        with self.assertRaises(Held):choose_source("exams",self.now,(s,))
+ def test_exact_nominal_and_test_isolated(self):
+    t=slot("exams",dt.date(2027,1,2),9,20,test=True)
+    with self.assertRaises(Held):self.db.start(t,self.now)
+    self.assertTrue(self.db.start(t,self.now,owner_authorized_test=True)["key"].endswith(":test"))
+    self.assertEqual(self.db.start(self.key,self.now)["revision"],0)
+    with self.assertRaises(Held):self.db.start(slot("exams",dt.date(2027,1,2),16),self.now)
+ def test_atomic_lease_and_stale_completion(self):
+    c=self.claim(lease_seconds=10);other=Store(self.path)
+    try:
+        with self.assertRaises(Held):other.claim(self.key,"second",self.now)
+        now=self.now+dt.timedelta(seconds=11)
+        c2=other.claim(self.key,"second",now)
+        with self.assertRaises(Held):self.db.complete(c,now,"a"*64)
+        self.assertEqual(other.complete(c2,now,"a"*64)["stage"],"source_review")
+    finally:other.close()
+ def test_read_safe_retry_and_dead_letter(self):
+    c=self.claim()
+    row=self.db.fail(c,self.now,"HTTP_503",transient=True,retry_after=17,quota_available=True)
+    self.assertEqual(row["status"],"retry");self.assertEqual(row["next_at"],self.now.timestamp()+17)
+    with self.assertRaises(Held):self.claim()
+    now=self.now+dt.timedelta(seconds=18)
+    c=self.claim(t=now)
+    r=self.db.fail(c,now,"HTTP_429",transient=True,quota_available=False)
+    self.assertTrue(r["notify"]);self.assertEqual(r["status"],"held")
+ def test_crash_script_or_reservation_no_replay(self):
+    for stage in ("script","voice_reserve","voice_generate","publish_reserve","publish_send"):
+        path=Path(self.tmp.name)/(stage+".db");db=Store(path)
+        try:
+            db.start(self.key,self.now)
+            while db.summary(self.key)["stage"]!=stage:
+                c=db.claim(self.key,"runner",self.now,side_effect_authorized=True)
+                db.complete(c,self.now,"a"*64,source=self.source if c.stage=="source_review" else None,
+                            actual_review=True,effect_receipt="e"*64 if c.stage in SIDE_EFFECTS else None)
+            c=db.claim(self.key,"runner",self.now,lease_seconds=1,side_effect_authorized=True)
+            now=self.now+dt.timedelta(seconds=2)
+            self.assertIsNone(db.claim(self.key,"restarted",now,side_effect_authorized=True))
+            r=db.summary(self.key);self.assertEqual(r["reason"],"UNKNOWN_PREVIOUS_EFFECT")
+            with self.assertRaises(Held):db.claim(self.key,"again",now,side_effect_authorized=True)
+            if stage in SIDE_EFFECTS:
+                kw=dict(expected_revision=r["revision"],expected_input_sha256=c.inputs_sha256,artifact_sha256="a"*64,
+                        effect_receipt_sha256="e"*64,read_only_confirmed=True,outcome_verified=True)
+                with self.assertRaises(Held):db.reconcile_effect(self.key,now,**dict(kw,outcome_verified=False))
+                adopted=db.reconcile_effect(self.key,now,**kw)
+                self.assertNotEqual(adopted["stage"],stage);self.assertTrue(adopted["outputs"][stage]["reconciled_read_only"])
+                with self.assertRaises(Held):db.reconcile_effect(self.key,now,**kw)
+        finally:db.close()
+ def test_restart_after_completed_persistence(self):
+    self.fill("voice_generate")
+    c=self.claim(side_effect_authorized=True)
+    self.db.complete(c,self.now,"a"*64,effect_receipt="b"*64)
+    self.db.close();self.db=Store(self.path)
+    self.assertEqual(self.db.summary(self.key)["stage"],"actual_asr")
+    with self.assertRaises(Held):self.db.complete(c,self.now,"a"*64,effect_receipt="b"*64)
+    c=self.claim()
+    with self.assertRaises(Held):self.db.complete(c,self.now,"a"*64,actual_review=False)
+    self.db.complete(c,self.now,"a"*64,actual_review=True)
+    self.fill()
+    self.assertEqual(self.db.summary(self.key)["status"],"complete")
+    self.assertFalse(self.db.summary(self.key)["publish_authorized"])
+ def test_duplicate_source_and_independent_accounts(self):
+    self.fill("script")
+    test_key=slot("exams",dt.date(2027,1,2),9,20,test=True)
+    self.db.start(test_key,self.now,owner_authorized_test=True)
+    c=self.claim(test_key);self.db.complete(c,self.now,"a"*64)
+    c=self.claim(test_key);self.assertIsNone(self.db.complete(c,self.now,"a"*64,source=self.source))
+    self.assertEqual(self.db.summary(test_key)["reason"],"SOURCE_DUPLICATE")
+    nurse=slot("nursing",dt.date(2027,1,2),6);self.db.start(nurse,self.now)
+    c=self.claim(nurse);self.db.complete(c,self.now,"a"*64)
+    self.assertEqual(self.db.summary(nurse)["stage"],"source_review")
+    self.assertEqual(self.db.summary(test_key)["status"],"held")
+ def test_effect_never_retry_on_429_or_ambiguous_post(self):
+    self.fill("voice_reserve")
+    with self.assertRaises(Held):self.claim()
+    c=self.claim(side_effect_authorized=True);self.db.complete(c,self.now,"a"*64)
+    c=self.claim(side_effect_authorized=True)
+    r=self.db.fail(c,self.now,"HTTP_429",transient=True,retry_after=20,quota_available=True)
+    self.assertEqual(r["status"],"held");self.assertTrue(r["notify"])
+ def test_timeout_fault_at_every_pure_stage(self):
+    for stage in set(STAGES)-NO_REPLAY:
+        db=Store(Path(self.tmp.name)/(stage+"-pure.db"))
+        try:
+            db.start(self.key,self.now)
+            while db.summary(self.key)["stage"]!=stage:
+                c=db.claim(self.key,"runner",self.now,side_effect_authorized=True)
+                db.complete(c,self.now,"a"*64,source=self.source if c.stage=="source_review" else None,
+                            actual_review=True,effect_receipt="e"*64 if c.stage in SIDE_EFFECTS else None)
+            first=db.claim(self.key,"runner",self.now,lease_seconds=1)
+            now=self.now+dt.timedelta(seconds=2)
+            second=db.claim(self.key,"restart",now)
+            self.assertEqual((first.stage,second.stage,second.attempt),(stage,stage,2))
+            with self.assertRaises(Held):db.complete(first,now,"a"*64,actual_review=True)
+        finally:db.close()
+if __name__=="__main__":unittest.main()

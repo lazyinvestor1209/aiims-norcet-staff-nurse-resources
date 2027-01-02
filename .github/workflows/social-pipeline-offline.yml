@@ -1,0 +1,17 @@
+name: Original Reel stage machine offline QA
+on:
+  pull_request:
+    paths:
+      - 'social_pipeline/**'
+      - '.github/workflows/social-pipeline-offline.yml'
+permissions:
+  contents: read
+jobs:
+  local-durable-fault-injection:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s social_pipeline -p test_stage_machine.py -v
