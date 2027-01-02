@@ -4,6 +4,8 @@ on:
     paths:
       - 'social_pipeline/actual_asr.py'
       - 'social_pipeline/test_actual_asr.py'
+      - 'social_pipeline/asr_mixed_fixture.py'
+      - 'social_pipeline/test_asr_mixed_fixture.py'
       - 'social_pipeline/ACTUAL_ASR_GUIDE.md'
       - '.github/workflows/actual-local-asr.yml'
 permissions:
@@ -17,7 +19,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Pure strict alignment tests
-        run: /usr/bin/python3 -m unittest social_pipeline.test_actual_asr -v
+        run: /usr/bin/python3 -m unittest social_pipeline.test_actual_asr social_pipeline.test_asr_mixed_fixture -v
       - name: Isolated pinned public development dependencies
         run: |
           sudo apt-get update -qq
@@ -55,3 +57,10 @@ jobs:
           (p/"asr-actual-proof.json").write_text(json.dumps(r,ensure_ascii=False,indent=2))
           print(json.dumps({"synthetic_fixture_only":True,"duration":r["duration_seconds"],"elapsed_seconds":r["elapsed_seconds"],"tokens":r["expected_tokens"],"publication_allowed":False}))
           PY
+      - name: Actual mixed English to Hindi technical comparison (no production change)
+        env:
+          HF_HUB_OFFLINE: '1'
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+        run: |
+          "$RUNNER_TEMP/asr-venv/bin/python" -m social_pipeline.asr_mixed_fixture --model-dir "$RUNNER_TEMP/asr-model" --output "$RUNNER_TEMP/asr-mixed-proof"
