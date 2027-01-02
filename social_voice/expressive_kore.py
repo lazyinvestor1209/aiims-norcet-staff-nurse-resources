@@ -21,14 +21,14 @@ COMMON = (
 )
 LANGUAGE = {
     "en": "Natural conversational Indian English; articulate names, numbers and terms clearly.",
-    "hi": "Everyday spoken Hindi/Hinglish, natural short breath groups; pronounce English technical words clearly.",
-    "en_hi": "Read English examination text exactly in conversational Indian English; explain in ordinary spoken Hindi/Hinglish with clear technical terms.",
+    "hi": "Everyday friend-to-friend spoken Hindi/Hinglish as written, short conversational breath groups; pronounce English technical words clearly. Vary cadence like a real conversation, never a lecture or bookish reading.",
+    "en_hi": "Read English examination text exactly in conversational Indian English; explain in everyday friend-to-friend Hindi/Hinglish as written, with clear technical terms and natural short breath groups. Use conversational cadence, never bookish Hindi or a classroom lecture.",
 }
 MODES = {
-    "concept": "Curious bright opening, briefly thoughtful at the key question, confident punch on the explanation, relaxed warm finish.",
+    "concept": "Curious bright opening straight to the learner, quiet thoughtful beat at the key question, genuine aha-like energy on the reveal, warm clear explanation, relaxed friendly finish.",
     "verified_news": "Energetic but factual opening, measured clear dates and qualifications, friendly conclusion; no exaggerated urgency.",
     "quiz_question": "Playful curious challenge, slightly faster hook then clear evenly spaced options; do not hint at the answer.",
-    "quiz_answer": "A brief thoughtful beat, lively confident reveal followed by patient explanation and friendly encouragement.",
+    "quiz_answer": "A brief quiet thinking beat, genuine aha-like energy on the confident reveal, warm patient explanation and friendly encouragement.",
 }
 # Match explicit stage directions only, not clinical parentheticals/options.
 _CUE = (r"(?:(?:(?:short|long|dramatic|brief)\s+)?pause(?:\s+\d+(?:\.\d+)?\s*(?:s|sec|seconds))?"
