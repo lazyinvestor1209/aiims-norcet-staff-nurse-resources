@@ -13,9 +13,9 @@ class Tests(unittest.TestCase):
     m={"account":"nursing","identity":"fixture-original","source_id":"fixture-source","source_reviewed":True,"official_url":"https://www.who.int/",
        "facts":facts,"normalized_content_sha256":digest(facts),"sections":sections,"scene_plan_sha256":digest(sections),
        "transcript":"original fixture concept fixture ending","rights":"original fixture; no third-party assets"}
-    m["transcript_sha256"]=r.g.sha_bytes(m["transcript"].encode())
+    m["transcript_sha256"]=r.g.sha_bytes(m["transcript"].encode());m["caption"]="Fixture only; original synthetic";m["caption_sha256"]=r.g.sha_bytes(m["caption"].encode())
     source=Source("nursing","nursing_concept",m["identity"],m["official_url"],self.now,None,tuple(facts),digest(facts),True)
-    self.c=r.Candidate(source,m,lambda i,t:Image.new("RGB",(720,1280),(80+i,20,30)),{"official_facts_verified":True,"rights_verified":True,"source_identity":m["identity"],"no_news_absence_claim":True,"normalized_content_sha256":m["normalized_content_sha256"]})
+    self.c=r.Candidate(source,m,lambda i,t:Image.new("RGB",(720,1280),(80+i,20,30)),{"official_facts_verified":True,"rights_verified":True,"source_identity":m["identity"],"no_news_absence_claim":True,"normalized_content_sha256":m["normalized_content_sha256"],"transcript_sha256":m["transcript_sha256"]})
     self.ledger={"used_ids":[],"slots":{}}
  def test_prospective_19_only_and_exact_identity(self):
     key,legacy=r.checked_intent(self.intent,self.rel,self.now)
@@ -45,11 +45,72 @@ class Tests(unittest.TestCase):
     for x in (replace(w,attempt_refs=(*w.attempt_refs,"third")),replace(w,verified_complete=False),replace(w,attempt_refs=("same","same")),replace(w,free_tier_confirmed=False)):
         with self.assertRaises(r.Held):r.check_project(x,"nursing",self.now)
  def test_quality_partial_warning_not_cosmetic_hold(self):
-    source={"account":"nursing","official_facts_verified":True,"rights_verified":True};v={"account":"nursing","actual_one_kore_call":True,"voice":"Kore","provider_response_validated_by_voice_client":True,"audio_sha256":"a"*64,"transcript_sha256":"b"*64}
+    source={"account":"nursing","official_facts_verified":True,"rights_verified":True,"transcript_sha256":"b"*64};v={"account":"nursing","actual_one_kore_call":True,"voice":"Kore","provider_response_validated_by_voice_client":True,"audio_sha256":"a"*64,"transcript_sha256":"b"*64}
     asr={"audio_sha256":"a"*64,"provider_transcript_sha256":"b"*64,"provider_receipt_sha256":"c"*64,"actual_asr_executed":True,"speech_presence_verified":True,"alignment_passed":False,"critical_fact_mismatch":False}
     media={"source_audio_sha256":"a"*64,"decoded_full":True,"video_sha256":"d"*64,"seconds":45,"native_dimensions":[720,1280],"quality_warnings":["ASR_PARTIAL","AESTHETIC_STYLE"]}
     q=r.reviewed_quality("nursing",source,v,"c"*64,asr,media)
     self.assertTrue(q["technical_review_passed"]);self.assertFalse(q["publication_authorized"]);self.assertIn("AESTHETIC_STYLE",q["warnings"])
     for bad in ({**asr,"critical_fact_mismatch":True},{**asr,"speech_presence_verified":False},{**asr,"provider_receipt_sha256":"f"*64}):
         with self.assertRaises(r.Held):r.reviewed_quality("nursing",source,v,"c"*64,bad,media)
+ def test_end_to_end_fixture_and_safe_retry(self):
+    window=r.ProjectWindow("nursing","a"*64,True,self.now.astimezone(r.PT).date(),(),True,3,True)
+    ports=FakePorts(transient_align=True)
+    with tempfile.TemporaryDirectory() as d:
+        p=Path(d);s=r.run_nominal_fixture(self.intent,self.rel,self.now,self.c,ports,window,p)
+        self.assertEqual(s["state"]["stage"],"actual_asr");self.assertEqual(s["state"]["status"],"retry")
+        self.assertEqual(ports.voice_calls,1);self.assertEqual(ports.send_calls,0)
+        early=r.run_nominal_fixture(self.intent,self.rel,self.now,self.c,ports,window,p)
+        self.assertEqual(early["state"]["status"],"retry");self.assertEqual(ports.align_calls,1)
+        next_at=dt.datetime.fromtimestamp(s["state"]["next_at"]+1,r.UTC)
+        done=r.run_nominal_fixture(self.intent,self.rel,next_at,self.c,ports,window,p)
+        self.assertEqual(done["state"]["status"],"complete");self.assertFalse(done["publication_authorized"])
+        self.assertFalse(done["actual_provider_called"]);self.assertFalse(done["actual_meta_called"])
+        self.assertEqual(ports.voice_calls,1);self.assertEqual(ports.align_calls,2);self.assertEqual(ports.send_calls,1)
+        self.assertEqual(ports.ledger()["slots"]["reel-2027-01-03-19"]["status"],"published")
+        again=r.run_nominal_fixture(self.intent,self.rel,next_at,self.c,ports,window,p)
+        self.assertEqual(again["state"]["status"],"complete");self.assertEqual(ports.send_calls,1)
+ def test_ambiguous_publish_readonly_reconcile_no_resend(self):
+    window=r.ProjectWindow("nursing","a"*64,True,self.now.astimezone(r.PT).date(),(),True,3,True)
+    ports=FakePorts(ambiguous=True)
+    with tempfile.TemporaryDirectory() as d:
+        p=Path(d);s=r.run_nominal_fixture(self.intent,self.rel,self.now,self.c,ports,window,p)
+        self.assertEqual(s["state"]["stage"],"publish_send");self.assertEqual(s["state"]["reason"],"UNKNOWN_META_POST")
+        again=r.run_nominal_fixture(self.intent,self.rel,self.now,self.c,ports,window,p)
+        self.assertEqual(again["state"]["status"],"held");self.assertEqual(ports.send_calls,1)
+        r.reconcile_publish_fixture(self.intent,self.rel,self.now,ports,p)
+        done=r.run_nominal_fixture(self.intent,self.rel,self.now,self.c,ports,window,p)
+        self.assertEqual(done["state"]["status"],"complete");self.assertEqual(ports.send_calls,1);self.assertEqual(ports.voice_calls,1)
+class FakePorts:
+    mode="offline-fixture"
+    def __init__(self,transient_align=False,ambiguous=False):
+        self.voice_calls=0;self.align_calls=0;self.send_calls=0;self.transient_align=transient_align;self.ambiguous=ambiguous;self.accepted=None;self._ledger={"used_ids":[],"slots":{}}
+    def ledger(self):return self._ledger
+    def reserve_voice(self,intent,m,window):
+        return {"account":intent.account,"slot":r.slot(intent.account,intent.day,intent.hour),"contract_sha256":intent.contract_sha256,"transcript_sha256":m["transcript_sha256"],"calls":1,"status":"reserved-do-not-replay"}
+    def voice(self,intent,m,v):
+        self.voice_calls+=1
+        return {"account":intent.account,"voice":"Kore","actual_one_kore_call":True,"provider_response_validated_by_voice_client":True,"audio_sha256":"a"*64,"transcript_sha256":m["transcript_sha256"]}
+    def align(self,intent,m,vr,vh):
+        self.align_calls+=1
+        if self.transient_align and self.align_calls==1:raise r.TransientRead()
+        return {"audio_sha256":vr["audio_sha256"],"provider_transcript_sha256":m["transcript_sha256"],"provider_receipt_sha256":vh,"actual_asr_executed":True,"speech_presence_verified":True,"alignment_passed":False,"critical_fact_mismatch":False}
+    def render(self,intent,candidate,vr,a):
+        return {"source_audio_sha256":vr["audio_sha256"],"mixed_audio_sha256":"b"*64,"decoded_full":True,"video_sha256":"d"*64,"seconds":45,"native_dimensions":[720,1280],"quality_warnings":["ASR_PARTIAL"]}
+    def _base(self,plan):
+        return {k:plan[k] for k in ("account","slot","contract_sha256","content_id","video_sha256","ai_disclosure")}|{"account_id":plan["expected_account_id"]}
+    def reserve_publish(self,plan):
+        return self._base(plan)|{"status":"reserved-do-not-replay","quota_verified":True,"account_verified":True,"plan_sha256":r.g.sha_bytes(r.g.json_bytes(plan))}
+    def check_publish(self,plan):return True
+    def publish(self,plan,p):
+        self.send_calls+=1;self.accepted=self._base(plan)|{"status":"accepted","media_id":"1234"}
+        if self.ambiguous:raise r.EffectUnknown()
+        return self.accepted
+    def verify(self,plan,pr):
+        return pr|{"status":"published","verified_read_only":True,"permalink":"https://www.instagram.com/reel/fixture_only/"}
+    def record_posted(self,plan,receipt):
+        old=self._ledger["slots"].get(plan["ledger_key"])
+        if old is not None and old!=receipt:raise r.Held("LEDGER_WRITE_DRIFT")
+        self._ledger["slots"][plan["ledger_key"]]=receipt
+        if plan["source_id"] not in self._ledger["used_ids"]:self._ledger["used_ids"].append(plan["source_id"])
+    def reconcile_publish(self,plan):return self.verify(plan,self.accepted)
 if __name__=="__main__":unittest.main()

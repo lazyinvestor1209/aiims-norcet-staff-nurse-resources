@@ -7,9 +7,9 @@ an authenticated remote coordinator and actual account/provider admissions.
 from __future__ import annotations
 import datetime as dt,importlib,json,re
 from pathlib import Path
-from dataclasses import dataclass
+from dataclasses import dataclass,asdict
 from zoneinfo import ZoneInfo
-from social_pipeline.stage_machine import Store,Source,ScriptAdmission,choose_source,digest,slot,sha
+from social_pipeline.stage_machine import Store,Source,ScriptAdmission,EffectReconciliation,Held as StageHeld,choose_source,digest,slot,sha
 from social_pipeline import generation_preview as g
 UTC=dt.timezone.utc;IST=ZoneInfo("Asia/Kolkata");PT=ZoneInfo("America/Los_Angeles")
 REPO_ID=1471139370;OWNER_ID=360935507
@@ -123,7 +123,7 @@ def catalog_entry(account,module_name,now,verified_result,source_status):
     category=m["category"] if m["category"] in ("nursing_concept","exam_concept") else "nursing_recruitment" if account=="nursing" else "banking"
     src=Source(account,category,m["identity"],m["official_url"],now.astimezone(UTC),None,facts,digest(list(facts)),True,False,90,pub,event)
     receipt={"account":account,"source_identity":m["identity"],"normalized_content_sha256":m["normalized_content_sha256"],
-      "official_facts_verified":True,"rights_verified":True,"source_status":source_status,"no_news_absence_claim":True,
+      "official_facts_verified":True,"rights_verified":True,"transcript_sha256":m["transcript_sha256"],"source_id":m["source_id"],"source_status":source_status,"no_news_absence_claim":True,
       "actual_source_result":verified_result,"catalog":module_name}
     return Candidate(src,m,frame,receipt)
 def choose_reviewed(account,now,options,ledger):
@@ -148,6 +148,7 @@ def choose_reviewed(account,now,options,ledger):
             and isinstance(m.get("source_id"),str) and bool(m["source_id"])
             and c.receipt.get("no_news_absence_claim") is True and m.get("source_reviewed") is True
             and c.receipt.get("normalized_content_sha256")==m.get("normalized_content_sha256")
+            and c.receipt.get("transcript_sha256")==m.get("transcript_sha256")
             and sha(m.get("normalized_content_sha256")) and sha(m.get("transcript_sha256"))
             and g.sha_bytes(m["transcript"].encode())==m["transcript_sha256"]
             and " ".join(x["script"] for x in m["sections"])==m["transcript"]
@@ -215,7 +216,7 @@ def reviewed_quality(account,source,voice,provider_receipt_sha256,asr,media):
         and source.get("account")==account and voice.get("account")==account and voice.get("actual_one_kore_call") is True
         and voice.get("voice")=="Kore" and voice.get("provider_response_validated_by_voice_client") is True
         and sha(voice.get("audio_sha256")) and voice.get("audio_sha256")==media.get("source_audio_sha256")==asr.get("audio_sha256")
-        and sha(voice.get("transcript_sha256")) and voice.get("transcript_sha256")==asr.get("provider_transcript_sha256")
+        and sha(voice.get("transcript_sha256")) and voice.get("transcript_sha256")==asr.get("provider_transcript_sha256")==source.get("transcript_sha256")
         and sha(provider_receipt_sha256) and asr.get("provider_receipt_sha256")==provider_receipt_sha256
         and asr.get("actual_asr_executed") is True and asr.get("speech_presence_verified") is True
         and asr.get("critical_fact_mismatch") is not True and media.get("decoded_full") is True
@@ -224,3 +225,161 @@ def reviewed_quality(account,source,voice,provider_receipt_sha256,asr,media):
     warnings=list(media.get("quality_warnings",[]))
     if asr.get("alignment_passed") is not True and "ASR_PARTIAL" not in warnings:warnings.append("ASR_PARTIAL")
     return {"technical_review_passed":True,"warnings":warnings,"publication_authorized":False}
+
+# Future production port uses these exact plan/proof objects and existing
+# account queue, remote create-only state and actual Meta wrapper. The fixture
+# below will never instantiate VoiceClient, Meta or an external transport.
+ACCOUNT_IDS={"nursing":"17841425951616122","exams":"17841476010893269"}
+class TransientRead(RuntimeError):pass
+class EffectUnknown(RuntimeError):pass
+def exact_record(out,name,record):
+    path=out/name
+    # One stage receipt, never overwrite a different previous receipt.
+    raw=g.json_bytes(record);sha_value=g.sha_bytes(raw)
+    if path.exists():req(g.sha_file(path)==sha_value,"EXISTING_RECEIPT_DRIFT")
+    else:path.write_bytes(raw)
+    return sha_value
+def read_record(out,name):
+    p=out/name;req(p.is_file() and not p.is_symlink() and p.stat().st_size<=2_000_000,"STAGE_RECEIPT_MISSING")
+    return json.loads(p.read_text())
+def read_stage(out,state,key,stage,name):
+    p=out/name;expected=state.summary(key)["outputs"].get(stage,{}).get("artifact_sha256")
+    req(sha(expected) and p.is_file() and g.sha_file(p)==expected,"STAGE_ARTIFACT_DRIFT")
+    return read_record(out,name)
+def build_publish_plan(intent,release,now,candidate,voice,provider_receipt_sha256,asr,media,current_ledger):
+    key,ledger_key=checked_intent(intent,release,now)
+    current=choose_reviewed(intent.account,now,(candidate,),current_ledger)
+    req(current.source.identity==candidate.source.identity and ledger_key.split(":",2)[2] not in current_ledger["slots"],"NOMINAL_ALREADY_OCCUPIED")
+    quality=reviewed_quality(intent.account,candidate.receipt,voice,provider_receipt_sha256,asr,media)
+    m=candidate.manifest
+    req(isinstance(m.get("caption"),str) and bool(m["caption"]) and g.sha_bytes(m["caption"].encode())==m.get("caption_sha256"),"SOURCE_CAPTION_PROOF_REQUIRED")
+    return {"account":intent.account,"expected_account_id":ACCOUNT_IDS[intent.account],"slot":key,
+       "ledger_key":ledger_key.split(":",2)[2],"idempotency_key":intent.idempotency_key,
+       "contract_sha256":release.contract_sha256,"content_id":m["identity"],"source_id":m["source_id"],
+       "source":m["official_url"],"source_facts_sha256":m["normalized_content_sha256"],
+       "transcript_sha256":m["transcript_sha256"],"video_sha256":media["video_sha256"],
+       "caption":m["caption"],"ai_disclosure":True,"quality_warnings":quality["warnings"],"publication_authorized":False}
+def exact_publish_receipt(plan,receipt,*,verified=False):
+    req(type(receipt) is dict and receipt.get("account")==plan["account"]
+       and receipt.get("account_id")==plan["expected_account_id"] and receipt.get("slot")==plan["slot"]
+       and receipt.get("contract_sha256")==plan["contract_sha256"] and receipt.get("content_id")==plan["content_id"]
+       and receipt.get("video_sha256")==plan["video_sha256"] and receipt.get("ai_disclosure") is True,
+       "PUBLISH_RECEIPT_IDENTITY_MISMATCH")
+    if verified:
+        req(receipt.get("verified_read_only") is True and receipt.get("status")=="published"
+          and isinstance(receipt.get("media_id"),str) and re.fullmatch("[1-9][0-9]*",receipt["media_id"])
+          and isinstance(receipt.get("permalink"),str) and re.fullmatch(r"https://www\.instagram\.com/reel/[A-Za-z0-9_-]+/?",receipt["permalink"]),
+          "VERIFIED_PERMALINK_REQUIRED")
+    return True
+def render_native_review(frame,manifest,asr,out,wav):
+    """Actual local rendering interface, no provider/send or schedule."""
+    return g._render_aligned(frame,manifest,asr,out,wav,width=720)
+def run_nominal_fixture(intent,release,now,candidate,ports,window,out):
+    """End-to-end OFFLINE transport fixture driven by the real durable stages.
+
+    Ports: ledger(), reserve_voice(), voice(), align(), render(), reserve_publish(),
+    publish(), verify(), record_posted(), reconcile_publish(). No live port is
+    admitted here. A production adapter must use the existing remote account
+    state/lock, actual source/VoiceClient/local ASR-native render/Meta helpers
+    and verified ledger; do not mistake this SQLite fixture for that adapter.
+    """
+    req(getattr(ports,"mode",None)=="offline-fixture" and LIVE_RECURRING is False,"LIVE_TRANSPORT_NOT_ADMITTED")
+    key,_=checked_intent(intent,release,now)
+    if not (out/"recurring-state.sqlite").exists():
+        prepare_nominal(intent,release,now,(candidate,),ports.ledger(),out)
+    state=Store(out/"recurring-state.sqlite")
+    try:
+        prior=read_record(out,"source.json")
+        req(prior.get("slot")==key and prior["manifest"]==candidate.manifest and prior["source"]==candidate.receipt
+            and g.sha_file(out/"source.json")==state.summary(key)["outputs"].get("source_review",{}).get("artifact_sha256"),"EXISTING_PREPARATION_SLOT_MISMATCH")
+        def finish():
+            return {"mode":"offline-fixture","state":state.summary(key),"publication_authorized":False,"actual_provider_called":False,"actual_meta_called":False}
+        while True:
+            summary=state.summary(key);stage=summary["stage"]
+            req(summary["contract_sha256"]==release.contract_sha256,"CONTRACT_DRIFT")
+            if summary["status"] in ("held","complete") or (summary["status"]=="retry" and now.timestamp()<summary["next_at"]):return finish()
+            claim=state.claim(key,"fixture-runtime",now,expected_contract_sha256=release.contract_sha256,
+              side_effect_authorized=stage in ("voice_reserve","voice_generate","publish_reserve","publish_send"))
+            if claim is None:return finish()
+            effect=None;review=False
+            try:
+                m=candidate.manifest
+                if stage=="voice_reserve":
+                    check_project(window,intent.account,now)
+                    v=ports.reserve_voice(intent,m,window)
+                    req(v.get("account")==intent.account and v.get("slot")==key and v.get("contract_sha256")==release.contract_sha256 and v.get("transcript_sha256")==m["transcript_sha256"]
+                        and v.get("calls")==1 and v.get("status")=="reserved-do-not-replay","VOICE_RESERVATION_SCOPE")
+                    art=exact_record(out,"voice-reservation.json",v)
+                elif stage=="voice_generate":
+                    v=read_stage(out,state,key,"voice_reserve","voice-reservation.json")
+                    vr=ports.voice(intent,m,v)
+                    req(vr.get("account")==intent.account and vr.get("actual_one_kore_call") is True and vr.get("voice")=="Kore"
+                      and vr.get("transcript_sha256")==m["transcript_sha256"] and sha(vr.get("audio_sha256")),"VOICE_EFFECT_RECEIPT_REQUIRED")
+                    art=exact_record(out,"voice-response.json",vr);effect=art
+                elif stage=="actual_asr":
+                    vr=read_stage(out,state,key,"voice_generate","voice-response.json");vh=g.sha_file(out/"voice-response.json")
+                    a=ports.align(intent,m,vr,vh)
+                    req(a.get("provider_receipt_sha256")==vh and a.get("provider_transcript_sha256")==m["transcript_sha256"] and a.get("audio_sha256")==vr["audio_sha256"]
+                      and a.get("actual_asr_executed") is True and a.get("speech_presence_verified") is True and a.get("critical_fact_mismatch") is not True,"ACTUAL_AUDIO_OR_FACT_HOLD")
+                    art=exact_record(out,"asr.json",a);review=True
+                elif stage=="render_final":
+                    vr=read_stage(out,state,key,"voice_generate","voice-response.json");a=read_stage(out,state,key,"actual_asr","asr.json")
+                    media=ports.render(intent,candidate,vr,a)
+                    art=exact_record(out,"media.json",media);review=True
+                elif stage=="sound_mix":
+                    media=read_stage(out,state,key,"render_final","media.json");art=media["mixed_audio_sha256"];req(sha(art),"MIX_RECEIPT_REQUIRED")
+                elif stage=="actual_media_qa":
+                    vr=read_stage(out,state,key,"voice_generate","voice-response.json");a=read_stage(out,state,key,"actual_asr","asr.json");media=read_stage(out,state,key,"render_final","media.json")
+                    quality=reviewed_quality(intent.account,candidate.receipt,vr,g.sha_file(out/"voice-response.json"),a,media)
+                    art=exact_record(out,"quality.json",quality);review=True
+                elif stage=="publish_reserve":
+                    vr=read_stage(out,state,key,"voice_generate","voice-response.json");a=read_stage(out,state,key,"actual_asr","asr.json");media=read_stage(out,state,key,"render_final","media.json")
+                    plan=build_publish_plan(intent,release,now,candidate,vr,g.sha_file(out/"voice-response.json"),a,media,ports.ledger())
+                    plan_sha=exact_record(out,"publish-plan.json",plan)
+                    p=ports.reserve_publish(plan)
+                    exact_publish_receipt(plan,p)
+                    req(p.get("status")=="reserved-do-not-replay" and p.get("quota_verified") is True and p.get("account_verified") is True and p.get("plan_sha256")==plan_sha,"PUBLISH_RESERVATION_SCOPE")
+                    art=exact_record(out,"publish-reservation.json",p)
+                elif stage=="publish_send":
+                    plan=read_record(out,"publish-plan.json");p=read_stage(out,state,key,"publish_reserve","publish-reservation.json")
+                    exact_publish_receipt(plan,p);req(p["plan_sha256"]==g.sha_file(out/"publish-plan.json"),"PUBLISH_PLAN_DRIFT")
+                    fresh=ports.ledger();choose_reviewed(intent.account,now,(candidate,),fresh)
+                    req(plan["ledger_key"] not in fresh["slots"] and ports.check_publish(plan) is True,"PUBLISH_ACCOUNT_QUOTA_OR_DUPLICATE_HELD")
+                    exact_record(out,"send-claim.json",asdict(claim))
+                    pr=ports.publish(plan,p)
+                    exact_publish_receipt(plan,pr)
+                    req(pr.get("status")=="accepted" and re.fullmatch("[1-9][0-9]*",pr.get("media_id","")),"PUBLISH_ACCEPTANCE_MISSING")
+                    art=exact_record(out,"published-effect.json",pr);effect=art
+                elif stage=="verify_permalink":
+                    plan=read_record(out,"publish-plan.json");p=read_stage(out,state,key,"publish_reserve","publish-reservation.json")
+                    req(p["plan_sha256"]==g.sha_file(out/"publish-plan.json"),"PUBLISH_PLAN_DRIFT")
+                    pr=read_stage(out,state,key,"publish_send","published-effect.json")
+                    receipt=ports.verify(plan,pr);exact_publish_receipt(plan,receipt,verified=True)
+                    art=exact_record(out,"verified-post.json",receipt);ports.record_posted(plan,receipt);review=True
+                else:raise Held("RECURRING_STAGE_NOT_IMPLEMENTED")
+                state.complete(claim,now,art,actual_review=review,effect_receipt=effect)
+            except TransientRead:
+                # Only pre-effect read/local execution retry; stage store
+                # independently rejects replay on reserve/send stages.
+                state.fail(claim,now,"TRANSIENT_READ",transient=True,quota_available=True)
+                return finish()
+            except EffectUnknown:
+                state.fail(claim,now,"UNKNOWN_META_POST" if stage=="publish_send" else "UNKNOWN_PROVIDER_OUTCOME")
+                return finish()
+            except (Held,g.Held,StageHeld) as exc:
+                why=str(exc);state.fail(claim,now,why if re.fullmatch("[A-Z0-9_]{1,80}",why) else "STAGE_HELD")
+                return finish()
+    finally:state.close()
+def reconcile_publish_fixture(intent,release,now,ports,out):
+    req(getattr(ports,"mode",None)=="offline-fixture" and LIVE_RECURRING is False,"LIVE_TRANSPORT_NOT_ADMITTED")
+    key,_=checked_intent(intent,release,now);state=Store(out/"recurring-state.sqlite")
+    try:
+        s=state.summary(key);req(s["stage"]=="publish_send" and s["status"]=="held" and s["reason"]=="UNKNOWN_META_POST","NO_UNCERTAIN_SEND_TO_RECONCILE")
+        plan=read_record(out,"publish-plan.json");p0=read_stage(out,state,key,"publish_reserve","publish-reservation.json")
+        req(p0["plan_sha256"]==g.sha_file(out/"publish-plan.json"),"PUBLISH_PLAN_DRIFT")
+        claim=read_record(out,"send-claim.json")
+        p=ports.reconcile_publish(plan);exact_publish_receipt(plan,p,verified=True)
+        art=exact_record(out,"published-effect.json",p)
+        e=EffectReconciliation(key,release.contract_sha256,"publish_send",s["revision"],claim["inputs_sha256"],art,art,True,"confirmed_success")
+        return state.reconcile_effect(e,now)
+    finally:state.close()
