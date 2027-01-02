@@ -1,0 +1,27 @@
+name: Held Nursing runtime source-to-native synthetic QA
+on:
+  pull_request:
+    paths:
+      - 'social_pipeline/nursing_runtime.py'
+      - 'social_pipeline/test_nursing_runtime.py'
+      - '.github/workflows/nursing-runtime-candidate.yml'
+permissions:
+  contents: read
+jobs:
+  local-fixture:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      LIBGL_ALWAYS_SOFTWARE: 1
+      EGL_PLATFORM: surfaceless
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Local free renderer dependencies
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y --no-install-recommends libegl1 libgles2 libgl1-mesa-dri python3-pil python3-numpy fonts-dejavu-core fonts-noto-core libraqm0 ffmpeg
+      - name: Actual local native frame rendering and synthetic-fixture audio QA (no provider or publication)
+        run: /usr/bin/python3 -m unittest social_pipeline.test_nursing_runtime -v
