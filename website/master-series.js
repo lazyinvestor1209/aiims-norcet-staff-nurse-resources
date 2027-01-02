@@ -434,7 +434,7 @@
    if(timer)clearInterval(timer);timer=null;visit=null;completionPending=true;
    const finished=attempt;window.SarkariPeExamInstructions.dismissAction?.(exam);window.SarkariPeExamInstructions.endSession?.();
    exam.replaceChildren(node('p','Test completed. Your results are ready.','result-card'));
-   window.SarkariPeExamInstructions.completedAction({owner:exam}).then(()=>{completionPending=false;if(attempt?.id===finished.id&&!exam.hidden)showSummary(finished)});return
+   window.SarkariPeExamInstructions.completedAction({owner:exam}).then(()=>{completionPending=false;if(attempt?.id===finished.id&&!exam.hidden){showSummary(finished);window.JustMockAICelebrate?.(document.body,finished.outcome.score,finished.outcome.total)}});return
   }
   showSummary(attempt)
  }

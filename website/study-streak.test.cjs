@@ -7,6 +7,7 @@ class Store {
  get length(){return this.rows.size}
  key(i){return [...this.rows.keys()][i]??null}
  getItem(k){return this.rows.get(k)??null}
+ removeItem(k){this.rows.delete(k)}
  setItem(k,v){this.writes++;this.rows.set(k,String(v))}
 }
 const at=(d)=>new Date(d+'T12:00:00');
@@ -184,9 +185,17 @@ console.log('Daily streak: actual answers, explicit check-in, one day per date, 
   assert.equal(yearStore.writes,yearWrites);
   const newStore=new Store(),fresh=renderStudyStreak({store:newStore,now:yearNow});
   const action=query(fresh,'streak-check-in')[0];assert.equal(action.attributes['aria-disabled'],'false');
-  action.onclick();assert.equal(newStore.writes,1);assert.equal(action.attributes['aria-disabled'],'true');
+  action.onclick();assert.equal(newStore.writes,1);assert.equal(action.attributes['aria-pressed'],'true');assert.equal(action.attributes['aria-disabled'],'false');
   assert.match(action.className,/streak-check-in-success/);action.events.animationend();
   assert.doesNotMatch(action.className,/streak-check-in-success/);action.onclick();assert.equal(newStore.writes,1);
+  assert.equal(action.attributes['aria-pressed'],'false');
+  assert.equal(newStore.length,0);
+  action.onclick();
+  const key=newStore.key(0).replace('manual:','');
+  newStore.setItem(key,'1');
+  action.onclick();
+  assert.equal(newStore.length,1);assert.equal(newStore.getItem(key),'1');
+  assert.equal(action.attributes['aria-disabled'],'true');
   assert.doesNotMatch(action.className,/streak-check-in-success/);
   const previousMedia=global.matchMedia;
   try{global.matchMedia=()=>({matches:true});const quietStore=new Store(),quiet=renderStudyStreak({store:quietStore,now:yearNow});

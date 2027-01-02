@@ -30,6 +30,8 @@ const keys={
  'nursing-daily-challenge-v1':J({day,path}),'nursing-local-weekly-mock-v1':J({week:'2026-W53',path:paper,signature:'old-v1'}),
  ['nursing-attempt-v1:'+path]:J(attempt),['nursing-test-history-v1:'+encodeURIComponent(path)+':'+history.id]:J(history),
  ['nursing-question-timing-v1:'+encodeURIComponent(path)+':abc-3:a1']:J(timing),
+ ['nursing-study-streak-day-v1:manual:'+day]:'1',['sarkaripe-exam:ssc:study-day-v1:manual:'+day]:'1',
+ ['justmockai-exam:railway:study-day-v1:manual:'+day]:'1',['justmockai-exam:all:study-day-v1:manual:'+day]:'1',
  ['nursing-study-streak-day-v1:'+day]:'1',['nursing-study-answer-v1:'+J([day,path,answer.fingerprint])]:J(answer),
  [prefix+'active:'+paper]:J(master),[prefix+'history:'+paper]:J([{...master,id:'completed-norcet',finishedAt:now+60000,outcome:{score:1,total:160,correct:1,wrong:0,skipped:159}}]),
  [prefix+'flex:active:'+paper]:J(flexible),[prefix+'flex:history:'+paper]:J([{...flexible,id:'completed-flex',finishedAt:now+60000,outcome:{score:1,total:160,correct:1,wrong:0,skipped:159}}]),
