@@ -1,0 +1,553 @@
+{
+  "id": "norcet-mains-replacement-20270102-section01-author-review-batch02",
+  "blueprintRef": "Evidence/NORCET-Mains-Replacement-20270102-Blueprint.json",
+  "priorBatch": {
+    "path": "Evidence/NORCET-Mains-Replacement-20270102-Section01-Author-Review-Batch01.json",
+    "commit": "bfa00581ac0002a6c733c6ab6b25076c0cc3446e",
+    "blobSha": "3626e6a353aac9954195f02226d0f034263b6762",
+    "retained": 6
+  },
+  "status": "HELD_PARTIAL_AUTHOR_REVIEW",
+  "publication": false,
+  "releaseAdmission": false,
+  "publishedScoredQuestionCount": 0,
+  "section": 1,
+  "plannedSectionSize": 40,
+  "plannedFullPaperSize": 160,
+  "authoredCandidates": 6,
+  "language": "en",
+  "sourceReview": "Exact source sections checked; no clinical or publication admission. Independent content/semantic review and five-provider question-level coaching evidence pending.",
+  "comparison": {
+    "nursingSnapshot": "5226d792691b57c14a58ff180bd25a32548862fd",
+    "currentMainAtCheck": "182d91e536529768d75105771961476c460df850",
+    "mainComparison": "GitHub compare ahead, five changed files, no Chapters/Mock-Tests/content/nursing/Drafts/Evidence changes",
+    "coverage": {
+      "repositoryMarkdownExtractedRows": 50784,
+      "repositoryMarkdownPaths": 2343,
+      "existingOpenHeldExtractedRows": 260,
+      "nativeNursingJsonRows": 360,
+      "nativeNursingJsonFiles": 20,
+      "heldPr1083Rows": 1600,
+      "previousHeldBatchRows": 6,
+      "method": "Conservative lexical cosine ranking across parsed stems, manual targeted searches using key mechanism terms plus stem/options, nearest question and answer logic reviewed. Includes archived/evidence files and repeats; counts are candidate rows not unique/live scored counts. Not exhaustive semantic clearance or all newly opened PRs."
+    },
+    "excludedCandidates": [
+      {
+        "objectiveId": "S1-07",
+        "reason": "Existing Nursing Foundations 08B-IV-Complications Q1 identical silent pump/infiltration risk decision."
+      },
+      {
+        "objectiveId": "S1-21",
+        "reason": "Existing Neonatal 05D-Neonatal-Birth-Trauma Q9 teaches same compensated hemorrhage before hypotension; setting change to adult trauma not sufficient."
+      },
+      {
+        "objectiveId": "S1-32",
+        "reason": "Existing Mental Health Topic-Wise Starter Q1 asks interpretation of threatening voices and assessment of content/immediate safety; same core safety action."
+      }
+    ],
+    "independentReviewRequired": true
+  },
+  "questions": [
+    {
+      "objectiveId": "S1-02",
+      "chapter": "Nursing-Foundations",
+      "topic": "Distinguish exaggerated pressor response from orthostatic hypertension",
+      "stem": "During evaluation of positional symptoms, an adult undergoes clinician-supervised standardized supine-to-standing blood-pressure assessment on two visits. On both occasions the systolic pressure rises from 110 mmHg supine to a sustained 134 mmHg while standing. Under the 2022 American Autonomic Society and Japanese Society of Hypertension consensus, how is this systolic response classified?",
+      "options": {
+        "A": "An exaggerated orthostatic pressor response without meeting the standing pressure criterion for orthostatic hypertension.",
+        "B": "Orthostatic hypertension, since any systolic rise of at least 20 mmHg is sufficient irrespective of upright pressure.",
+        "C": "A normal orthostatic response, because the upright pressure is below 140 mmHg.",
+        "D": "Orthostatic hypotension, since the absolute upright systolic pressure is below 140 mmHg."
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "The increase is 24 mmHg, meeting the consensus criterion for an exaggerated pressor response; upright systolic pressure remains below 140 mmHg, the additional criterion for orthostatic hypertension.",
+        "B": "A rise of at least 20 mmHg identifies the exaggerated response, but the specific orthostatic hypertension label additionally requires upright systolic pressure at least 140 mmHg.",
+        "C": "The standing value alone does not explain the abnormal magnitude of the postural increase.",
+        "D": "Orthostatic hypotension describes a blood-pressure fall on standing; the scenario shows a sustained increase."
+      },
+      "source": {
+        "url": "https://link.springer.com/article/10.1007/s10286-022-00897-8",
+        "sourceScope": "Jordan et al. 2022 online / 2023 Clinical Autonomic Research consensus, definitions of exaggerated orthostatic pressor response and orthostatic hypertension. Corroborating 2024 European Society of Hypertension consensus https://pubmed.ncbi.nlm.nih.gov/38647124/; distinct positional repeated measurement, no general antihypertensive treatment advice."
+      },
+      "scenario": true,
+      "origin": "original-practice",
+      "language": "en",
+      "difficulty": "unclassified-review-pending",
+      "releaseState": "held",
+      "duplicateScreen": {
+        "nearestCorpusMatches": [
+          {
+            "similarity": 0.267,
+            "path": "Chapters/Nervous-System/Mock-Tests/Nervous-System-Mock-03-120.md",
+            "id": "059-58"
+          },
+          {
+            "similarity": 0.238,
+            "path": "Evidence/Cardiovascular-System/Mock06-20261228/Part-11-Original-Candidates-Q101-Q110.md",
+            "id": "108-7"
+          },
+          {
+            "similarity": 0.238,
+            "path": "Chapters/Cardiovascular-System/Mock-Tests/Cardiovascular-System-Mock-Test-06-120-Original-MCQs.md",
+            "id": "071-70"
+          },
+          {
+            "similarity": 0.231,
+            "path": "Chapters/Renal-and-Urinary-System/MCQs/16B-Dialysis-Rehabilitation-and-Intradialytic-Exercise-20-MCQs.md",
+            "id": "12-11"
+          },
+          {
+            "similarity": 0.229,
+            "path": "Chapters/Obstetric-and-Midwifery-Nursing/MCQs/08A-Hypertensive-Disorders-Classification-and-Recognition-20-MCQs.md",
+            "id": "12-11"
+          }
+        ],
+        "nearestHeld1083Matches": [
+          {
+            "id": "norcet-mains-017-q001",
+            "topic": "Mean arterial pressure calculation",
+            "similarity": 0.134
+          },
+          {
+            "id": "norcet-mains-017-q002",
+            "topic": "Mean arterial pressure calculation",
+            "similarity": 0.134
+          }
+        ],
+        "nearestFirstBatch": [
+          {
+            "id": "S1-34",
+            "similarity": 0.065
+          },
+          {
+            "id": "S1-30",
+            "similarity": 0.032
+          }
+        ],
+        "authorDistinction": "Prior orthostatic questions evaluate pressure fall, symptomatic assessment/safety and generic hypertension. No targeted match for exaggerated upright systolic rise versus orthostatic hypertension consensus definition.",
+        "status": "author-reviewed lexical plus targeted clinical-objective screen; exact independent review pending"
+      }
+    },
+    {
+      "objectiveId": "S1-09",
+      "chapter": "Cardiovascular-System",
+      "topic": "Why recumbency worsens congestion by mobilizing dependent venous volume",
+      "stem": "An adult with established left-sided heart failure reports increased breathlessness within a few minutes of lying flat and improvement when upright. There has been no new drinking or infusion during this interval. Which immediate circulatory change best explains why posture can worsen symptoms?",
+      "options": {
+        "A": "Reduced gravitational pooling increases the venous blood returning toward the thorax, raising filling pressures in the compromised heart.",
+        "B": "Recumbency rapidly stimulates renal retention of enough new fluid to increase total circulating volume within minutes.",
+        "C": "Lying flat causes blood to pool more in dependent leg veins than when upright, abruptly reducing central volume.",
+        "D": "The change in position rapidly reduces pulmonary capillary pressure, increasing the tendency for fluid to enter the lungs."
+      },
+      "answer": "A",
+      "rationales": {
+        "A": "Supine posture can shift blood from dependent venous reservoirs toward the thorax. A compromised left ventricle may not accommodate the increased central filling volume without raising pulmonary pressures.",
+        "B": "Renal fluid retention is important in heart failure over time, but rapid redistribution can change central congestion without new fluid entering the body.",
+        "C": "Standing favors gravitational dependent pooling. Moving supine reduces that pooling and can raise thoracic blood volume.",
+        "D": "Higher, not lower, pulmonary capillary hydrostatic pressure favors congestion; the stated rapid postural change increases central filling in susceptible patients."
+      },
+      "source": {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1093/eurjhf/hfq045",
+        "sourceScope": "European Society of Cardiology Heart Failure Association scientific statement, Assessing and grading congestion in acute heart failure, orthopnoea section: supine mobilizes dependent venous reservoirs and increases thoracic venous return; NIH NHLBI symptom corroboration https://www.nhlbi.nih.gov/health/heart-failure/symptoms. Not a recommendation to provoke dyspnea or delay urgent assessment."
+      },
+      "scenario": true,
+      "origin": "original-practice",
+      "language": "en",
+      "difficulty": "unclassified-review-pending",
+      "releaseState": "held",
+      "duplicateScreen": {
+        "nearestCorpusMatches": [
+          {
+            "similarity": 0.319,
+            "path": "Chapters/Cardiovascular-System/Mock-Tests/Cardiovascular-System-Mock-01-120.md",
+            "id": "96-95"
+          },
+          {
+            "similarity": 0.319,
+            "path": "Chapters/Cardiovascular-System/Concepts/Cardiovascular-System-Master-Guide.md",
+            "id": "16-15"
+          },
+          {
+            "similarity": 0.274,
+            "path": "Chapters/Respiratory-System/Mock-Tests/Respiratory-System-Mock-03-120.md",
+            "id": "118-117"
+          },
+          {
+            "similarity": 0.274,
+            "path": "Chapters/Respiratory-System/MCQs/Day-02-Complete-Respiratory-Assessment-Diagnostics.md",
+            "id": "58-57"
+          },
+          {
+            "similarity": 0.237,
+            "path": "Chapters/Anatomy-and-Physiology/MCQs/Anatomy-and-Physiology-Topic-Wise-Starter-MCQs.md",
+            "id": "4-3"
+          }
+        ],
+        "nearestHeld1083Matches": [
+          {
+            "id": "norcet-mains-016-q038",
+            "topic": "Heart valve anatomy",
+            "similarity": 0.116
+          },
+          {
+            "id": "norcet-mains-022-q120",
+            "topic": "Heart valve anatomy",
+            "similarity": 0.099
+          }
+        ],
+        "nearestFirstBatch": [
+          {
+            "id": "S1-27",
+            "similarity": 0.028
+          },
+          {
+            "id": "S1-03",
+            "similarity": 0
+          }
+        ],
+        "authorDistinction": "Existing orthopnea items ask symptom name or general LV failure pulmonary capillary pressure. This asks the immediate position-induced central venous volume redistribution without new intake, which is not identical to symptom naming or general congestive mechanism.",
+        "status": "author-reviewed lexical plus targeted clinical-objective screen; exact independent review pending"
+      }
+    },
+    {
+      "objectiveId": "S1-18",
+      "chapter": "Neurological-System",
+      "topic": "Upper facial involvement cannot alone exclude acute stroke",
+      "stem": "A patient develops sudden unilateral facial weakness. Examination reveals a weaker eyebrow raise as well as a drooping mouth. A student suggests that forehead involvement rules out an acute cerebral stroke and therefore only peripheral facial palsy needs consideration. Which interpretation is most accurate?",
+      "options": {
+        "A": "Forehead involvement confirms a peripheral seventh-nerve disorder if lower facial weakness coexists.",
+        "B": "Forehead weakness can occur in central facial palsy after stroke; the finding alone cannot settle localization.",
+        "C": "Central facial palsy affects the upper face only, so the drooping mouth establishes a second disorder.",
+        "D": "Peripheral palsy usually spares the upper face; therefore this pattern confirms a central lesion."
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "Upper and lower facial weakness frequently occurs in peripheral palsy, but the pattern is not exclusive to peripheral disease.",
+        "B": "Clinical research demonstrates that upper facial weakness may accompany central palsy from acute ischemic stroke. Sudden neurological symptoms still require urgent evaluation.",
+        "C": "Central palsy often involves the contralateral lower face, with variable upper-face involvement. The two findings can have one underlying cause.",
+        "D": "Peripheral facial nerve dysfunction can involve upper and lower muscles. The pattern alone cannot confirm either cause."
+      },
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11767383/",
+        "sourceScope": "Wongwandee and Hongdusit 2025 primary cross-sectional study, abstract/conclusion: upper facial weakness can occur after acute ischemic stroke; no population incidence generalized. American Stroke Association warning signs urgency: https://www.stroke.org/en/about-stroke/stroke-symptoms. Classical peripheral pattern contextualized in https://www.ninds.nih.gov/health-information/disorders/bells-palsy."
+      },
+      "scenario": true,
+      "origin": "original-practice",
+      "language": "en",
+      "difficulty": "unclassified-review-pending",
+      "releaseState": "held",
+      "duplicateScreen": {
+        "nearestCorpusMatches": [
+          {
+            "similarity": 0.267,
+            "path": "Chapters/Hematology-and-Blood-Disorders/MCQs/07-Sickle-Cell-Disease-30-MCQs.md",
+            "id": "24-23"
+          },
+          {
+            "similarity": 0.25,
+            "path": "Chapters/Musculoskeletal-System/MCQs/04B-Musculoskeletal-History-and-Physical-Assessment-20-MCQs.md",
+            "id": "02-1"
+          },
+          {
+            "similarity": 0.237,
+            "path": "Evidence/Child-Health-Nursing/Mock-01/Part-02-Q025-Q048.md",
+            "id": "031-6"
+          },
+          {
+            "similarity": 0.237,
+            "path": "Chapters/Child-Health-Nursing/Mock-Tests/Child-Health-Nursing-Mock-01-120-Questions.md",
+            "id": "094-93"
+          },
+          {
+            "similarity": 0.224,
+            "path": "Chapters/Cardiovascular-System/Mock-Tests/Cardiovascular-System-Mock-02-120.md",
+            "id": "100-99"
+          }
+        ],
+        "nearestHeld1083Matches": [
+          {
+            "id": "norcet-mains-016-q076",
+            "topic": "FAST stroke warning",
+            "similarity": 0.153
+          },
+          {
+            "id": "norcet-mains-019-q110",
+            "topic": "FAST stroke warning",
+            "similarity": 0.137
+          }
+        ],
+        "nearestFirstBatch": [
+          {
+            "id": "S1-10",
+            "similarity": 0.1
+          },
+          {
+            "id": "S1-30",
+            "similarity": 0.034
+          }
+        ],
+        "authorDistinction": "Existing nervous-system Mock01 v2 Q011 asks localization when forehead is spared and lower face weak. This explicitly assesses limitations of that heuristic when upper face is weak, supported by primary ischemic stroke study.",
+        "status": "author-reviewed lexical plus targeted clinical-objective screen; exact independent review pending"
+      }
+    },
+    {
+      "objectiveId": "S1-28",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Serious young-infant illness classification despite normal temperature",
+      "stem": "A 5-day-old infant has recently become unable to feed effectively and moves only when stimulated during assessment. Axillary temperature is within the reference range. Under the Indian 2023 IMNCI medical-officer chart for young infants, which classification is supported?",
+      "options": {
+        "A": "Feeding problem without serious illness, since the temperature is normal.",
+        "B": "Local bacterial infection, since feeding has changed but there is no reported convulsion.",
+        "C": "No serious bacterial infection, provided respiratory rate is not elevated.",
+        "D": "Possible serious bacterial infection or very severe disease, requiring urgent attention and referral."
+      },
+      "answer": "D",
+      "rationales": {
+        "A": "Feeding difficulty needs assessment, but the accompanying markedly reduced spontaneous movement is an independent severe sign in the named chart.",
+        "B": "The chart’s local infection classification relies on local signs, not reduced movement and inadequate feeding alone; systemic severe illness must be considered.",
+        "C": "Other severe signs are sufficient for urgent classification. A normal temperature or respiratory rate does not override them.",
+        "D": "Not feeding well and movement only after stimulation are severe young-infant criteria in the cited Indian chart; urgent assessment and referral should not wait for fever."
+      },
+      "source": {
+        "url": "https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-Medical-Officers/IMNCI-Chart-booklet-Medical-Officer-2023.pdf#page=5",
+        "sourceScope": "India NHM 2023 medical officer IMNCI chart p5, young infant severe criteria and classification. The infant is within the young-infant age band; no treatment dose or pre-referral procedure specified."
+      },
+      "scenario": true,
+      "origin": "original-practice",
+      "language": "en",
+      "difficulty": "unclassified-review-pending",
+      "releaseState": "held",
+      "duplicateScreen": {
+        "nearestCorpusMatches": [
+          {
+            "similarity": 0.27,
+            "path": "Chapters/Child-Health-Nursing/MCQs/02A-IMNCI-Health-Worker-Classification-and-Follow-Up-20-MCQs.md",
+            "id": "16-15"
+          },
+          {
+            "similarity": 0.217,
+            "path": "Chapters/Respiratory-System/MCQs/Day-01-Complete-Respiratory-Anatomy-Physiology.md",
+            "id": "33-32"
+          },
+          {
+            "similarity": 0.214,
+            "path": "Chapters/Child-Health-Nursing/Mock-Tests/Child-Health-Nursing-Mock-Test-03-120-Original-MCQs.md",
+            "id": "014-13"
+          },
+          {
+            "similarity": 0.212,
+            "path": "Chapters/Neonatal-Nursing/Mock-Tests/Neonatal-Nursing-Mock-Test-04-120-Original-MCQs.md",
+            "id": "059-58"
+          },
+          {
+            "similarity": 0.208,
+            "path": "Evidence/Neonatal-Nursing/Mock04-20261227/Candidates/Part-03-Original-Candidates-Q041-Q060.md",
+            "id": "046-5"
+          }
+        ],
+        "nearestHeld1083Matches": [
+          {
+            "id": "norcet-mains-017-q114",
+            "topic": "Cold chain temperature",
+            "similarity": 0.125
+          },
+          {
+            "id": "norcet-mains-021-q084",
+            "topic": "Cold chain temperature",
+            "similarity": 0.125
+          }
+        ],
+        "nearestFirstBatch": [
+          {
+            "id": "S1-30",
+            "similarity": 0.238
+          },
+          {
+            "id": "S1-34",
+            "similarity": 0.035
+          }
+        ],
+        "authorDistinction": "Prior neonatal illness scenarios concern diagnosed infections, hypothermia or critical illness treatment; this item classifies severe signs under named Indian young-infant chart even in absence of abnormal temperature. Targeted movement-only-with-stimulation search found no exact existing stem/option.",
+        "status": "author-reviewed lexical plus targeted clinical-objective screen; exact independent review pending"
+      }
+    },
+    {
+      "objectiveId": "S1-29",
+      "chapter": "Neonatal-Nursing",
+      "topic": "Correct breast attachment does not itself establish effective milk transfer",
+      "stem": "A term infant at a routine breastfeeding assessment appears deeply attached, with the chin close to the breast and the lower lip turned outward. The mother reports long sessions. The nurse observes many rapid shallow sucking movements with little apparent swallowing. Which interpretation best guides further assessment?",
+      "options": {
+        "A": "Good attachment makes prolonged feeding a reliable indicator of milk intake, so no separate suckling assessment is needed.",
+        "B": "Long feeding sessions establish excess milk transfer, even though swallowing appears limited.",
+        "C": "Attachment may look appropriate while milk transfer remains inefficient; assess the sucking-and-swallowing pattern and feeding adequacy.",
+        "D": "The signs establish a failed attachment because effective attachment always requires the mother to report a short feeding duration."
+      },
+      "answer": "C",
+      "rationales": {
+        "A": "Attachment position is one assessment component. Feeding duration does not independently establish the quantity transferred.",
+        "B": "Long sessions may occur when transfer is inadequate; visible swallowing and feeding adequacy provide more relevant information.",
+        "C": "The Indian NSSK manual specifically separates attachment from assessment of effective sucking and swallowing. Further feeding assessment is appropriate when transfer signs are inadequate.",
+        "D": "The attachment signs described can be good. Duration is not a criterion that independently establishes failed attachment."
+      },
+      "source": {
+        "url": "https://www.nhm.gov.in/images/pdf/programmes/child-health/guidelines/NSSK/NSSK-Resource-Manual.pdf#page=56",
+        "sourceScope": "NHM NSSK Resource Manual p56, next step after good attachment is assessing effective suckling/swallowing. Corroborating 2023 IMNCI facilitator guide p52 https://nhm.gov.in/images/pdf/programmes/child-health/guidelines/IMNCI-Module-2023-For-Medical-Officers/IMNCI-Facilitator-Guide-Medical-Officer-2023.pdf#page=52. No claim of low supply from single observation."
+      },
+      "scenario": true,
+      "origin": "original-practice",
+      "language": "en",
+      "difficulty": "unclassified-review-pending",
+      "releaseState": "held",
+      "duplicateScreen": {
+        "nearestCorpusMatches": [
+          {
+            "similarity": 0.228,
+            "path": "Chapters/Child-Health-Nursing/MCQs/03E-Cleft-Lip-and-Palate-20-MCQs.md",
+            "id": "3-2"
+          },
+          {
+            "similarity": 0.219,
+            "path": "Evidence/Integumentary-System-and-Burns/Cycle-03-Bank03-Benign-Skin-Lesions-and-Cutaneous-Tumors-24-Candidates.md",
+            "id": "63-14"
+          },
+          {
+            "similarity": 0.219,
+            "path": "Chapters/Integumentary-System-and-Burns/MCQs/11-Benign-Skin-Lesions-and-Cutaneous-Tumors-24-MCQs.md",
+            "id": "63-14"
+          },
+          {
+            "similarity": 0.219,
+            "path": "Chapters/Biochemistry-and-Pathology/Mock-Tests/Biochemistry-and-Pathology-Mock-02-120-Questions.md",
+            "id": "110-109"
+          },
+          {
+            "similarity": 0.204,
+            "path": "Chapters/Child-Health-Nursing/MCQs/03E-Cleft-Lip-and-Palate-20-MCQs.md",
+            "id": "2-1"
+          }
+        ],
+        "nearestHeld1083Matches": [
+          {
+            "id": "norcet-mains-021-q095",
+            "topic": "Sensitivity definition",
+            "similarity": 0.091
+          },
+          {
+            "id": "norcet-mains-024-q100",
+            "topic": "SBAR communication",
+            "similarity": 0.088
+          }
+        ],
+        "nearestFirstBatch": [
+          {
+            "id": "S1-34",
+            "similarity": 0.031
+          },
+          {
+            "id": "S1-10",
+            "similarity": 0.03
+          }
+        ],
+        "authorDistinction": "Existing neonatal Q04 tests attachment sign, Q06 identifies one milk-transfer sign, Q15 computes weight loss, Neonatal Mock05 Q025 concerns timing of bottle introduction. This asks whether good attachment and long duration can establish effective transfer when suck/swallow observations conflict. Independent reviewer should decide if overlap is substantive.",
+        "status": "author-reviewed lexical plus targeted clinical-objective screen; exact independent review pending"
+      }
+    },
+    {
+      "objectiveId": "S1-38",
+      "chapter": "Nursing-Research-and-Statistics",
+      "topic": "Partial withdrawal from longitudinal research under ICMR ethics guidelines",
+      "stem": "A participant in an approved longitudinal biospecimen and health-record study asks to stop future follow-up visits and additional sample collection, while explicitly allowing already-collected material to be used as described in the original consent. Which interpretation follows the ICMR 2017 ethics guidance?",
+      "options": {
+        "A": "The decision is invalid unless the participant requests withdrawal of all previously collected data and specimens.",
+        "B": "The participant has requested partial withdrawal; document the changed permission and respect its scope under the approved protocol.",
+        "C": "Signed original consent allows future follow-ups to continue until the study ends unless the investigator approves a full withdrawal.",
+        "D": "The request is a blanket withdrawal of all permissions because a participant cannot distinguish future procedures from previous collection."
+      },
+      "answer": "B",
+      "rationales": {
+        "A": "The ICMR guidelines recognize withdrawal from one component of a longitudinal study. Withdrawal need not be an all-or-nothing request.",
+        "B": "The participant is refusing continued components but has not revoked previously allowed use in this case. Document the exact scope, respect it, and follow approved consent and ethics committee governance.",
+        "C": "A prior signed consent does not cancel the person's right to stop future participation. Disclosure and voluntary agreement continue over time.",
+        "D": "A component-specific withdrawal is possible. The scenario explicitly distinguishes future collection from authorized existing material; do not presume broader deletion or use permissions."
+      },
+      "source": {
+        "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Ethical_Guidelines_2017.pdf#page=146",
+        "sourceScope": "ICMR National Ethical Guidelines for Biomedical and Health Research Involving Human Participants 2017, biological materials/biobanking/datasets, PDF p146 partial withdrawal from longitudinal follow-up/data collection. No universal claim on disposition of prior samples; follow participant's specified permissions, approved protocol and ethics governance."
+      },
+      "scenario": true,
+      "origin": "original-practice",
+      "language": "en",
+      "difficulty": "unclassified-review-pending",
+      "releaseState": "held",
+      "duplicateScreen": {
+        "nearestCorpusMatches": [
+          {
+            "similarity": 0.315,
+            "path": "Chapters/Nursing-Research-and-Statistics/Mock-Tests/Nursing-Research-and-Statistics-Mock-03-120-Original-MCQs.md",
+            "id": "061-60"
+          },
+          {
+            "similarity": 0.312,
+            "path": "Evidence/Professional-Ethics-Law-and-Informatics/Mock03-20261227/Candidates/Part-05-Original-Candidates-Q081-Q100.md",
+            "id": "084-3"
+          },
+          {
+            "similarity": 0.312,
+            "path": "Chapters/Professional-Ethics-Law-and-Informatics/Mock-Tests/Professional-Ethics-Law-and-Informatics-Mock-03-120-Questions.md",
+            "id": "093-92"
+          },
+          {
+            "similarity": 0.277,
+            "path": "Evidence/Professional-Ethics-Law-and-Informatics/Mock03-20261227/Candidates/Part-05-Original-Candidates-Q081-Q100.md",
+            "id": "081-0"
+          },
+          {
+            "similarity": 0.277,
+            "path": "Chapters/Professional-Ethics-Law-and-Informatics/Mock-Tests/Professional-Ethics-Law-and-Informatics-Mock-03-120-Questions.md",
+            "id": "094-93"
+          }
+        ],
+        "nearestHeld1083Matches": [
+          {
+            "id": "norcet-mains-021-q147",
+            "topic": "CPR chest compression depth",
+            "similarity": 0.086
+          },
+          {
+            "id": "norcet-mains-025-q064",
+            "topic": "Randomised controlled trial",
+            "similarity": 0.086
+          }
+        ],
+        "nearestFirstBatch": [
+          {
+            "id": "S1-30",
+            "similarity": 0.064
+          },
+          {
+            "id": "S1-36",
+            "similarity": 0.051
+          }
+        ],
+        "authorDistinction": "Existing research questions concern full withdrawal after enrollment or CIOMS biobank future-use permission. This is source-specific partial withdrawal of future collection/followup with continued existing material permission under ICMR, a distinct scope decision.",
+        "status": "author-reviewed lexical plus targeted clinical-objective screen; exact independent review pending"
+      }
+    }
+  ],
+  "structuralAuthorChecks": {
+    "count": 6,
+    "uniqueObjectives": 6,
+    "priorOverlap": false,
+    "allKeys": true,
+    "allSources": true,
+    "answerCounts": {
+      "A": 2,
+      "B": 2,
+      "D": 1,
+      "C": 1
+    },
+    "rationaleCount": 24,
+    "held": true
+  }
+}
