@@ -1,0 +1,2332 @@
+{
+  "manifest": {
+    "mockId": "norcet-preliminary-mock-04",
+    "mockNumber": 4,
+    "examName": "AIIMS NORCET Preliminary (Stage I)",
+    "examProfileId": "norcet-preliminary",
+    "purpose": "mock",
+    "officialPatternSource": "All India Institute of Medical Sciences (AIIMS), New Delhi — NORCET-11 Notice No. 103/2026 dated 24 July 2026 (pattern carried forward from NORCET 6–11)",
+    "mode": "Computer-Based Test (CBT)",
+    "nature": "Qualifying only (not counted for final merit list)",
+    "language": "en",
+    "languageNote": "English only as requested and conducted in AIIMS NORCET.",
+    "totalQuestions": 100,
+    "totalMarks": 100,
+    "durationMinutes": 90,
+    "markingScheme": {
+      "correct": 1,
+      "incorrect": -0.3333,
+      "incorrectFraction": "-1/3",
+      "unattempted": 0
+    },
+    "qualifyingCriteria": {
+      "UR_EWS_percentile": 50,
+      "OBC_percentile": 45,
+      "SC_ST_percentile": 40,
+      "PwBD_relaxation_percentile": 5
+    },
+    "sectionalLocking": true,
+    "sections": [
+      {
+        "sectionId": "sec-1-gk-aptitude",
+        "title": "Section 1: General Knowledge & Aptitude",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m04-q001",
+          "norcet-pre-m04-q002",
+          "norcet-pre-m04-q003",
+          "norcet-pre-m04-q004",
+          "norcet-pre-m04-q005",
+          "norcet-pre-m04-q006",
+          "norcet-pre-m04-q007",
+          "norcet-pre-m04-q008",
+          "norcet-pre-m04-q009",
+          "norcet-pre-m04-q010",
+          "norcet-pre-m04-q011",
+          "norcet-pre-m04-q012",
+          "norcet-pre-m04-q013",
+          "norcet-pre-m04-q014",
+          "norcet-pre-m04-q015",
+          "norcet-pre-m04-q016",
+          "norcet-pre-m04-q017",
+          "norcet-pre-m04-q018",
+          "norcet-pre-m04-q019",
+          "norcet-pre-m04-q020"
+        ]
+      },
+      {
+        "sectionId": "sec-2-fon-anat-micro-nutr",
+        "title": "Section 2: Nursing Subjects I (Fundamentals, Anatomy & Physiology, Microbiology & Nutrition)",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m04-q021",
+          "norcet-pre-m04-q022",
+          "norcet-pre-m04-q023",
+          "norcet-pre-m04-q024",
+          "norcet-pre-m04-q025",
+          "norcet-pre-m04-q026",
+          "norcet-pre-m04-q027",
+          "norcet-pre-m04-q028",
+          "norcet-pre-m04-q029",
+          "norcet-pre-m04-q030",
+          "norcet-pre-m04-q031",
+          "norcet-pre-m04-q032",
+          "norcet-pre-m04-q033",
+          "norcet-pre-m04-q034",
+          "norcet-pre-m04-q035",
+          "norcet-pre-m04-q036",
+          "norcet-pre-m04-q037",
+          "norcet-pre-m04-q038",
+          "norcet-pre-m04-q039",
+          "norcet-pre-m04-q040"
+        ]
+      },
+      {
+        "sectionId": "sec-3-msn-pharmacology",
+        "title": "Section 3: Nursing Subjects II (Medical-Surgical Nursing & Pharmacology)",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m04-q041",
+          "norcet-pre-m04-q042",
+          "norcet-pre-m04-q043",
+          "norcet-pre-m04-q044",
+          "norcet-pre-m04-q045",
+          "norcet-pre-m04-q046",
+          "norcet-pre-m04-q047",
+          "norcet-pre-m04-q048",
+          "norcet-pre-m04-q049",
+          "norcet-pre-m04-q050",
+          "norcet-pre-m04-q051",
+          "norcet-pre-m04-q052",
+          "norcet-pre-m04-q053",
+          "norcet-pre-m04-q054",
+          "norcet-pre-m04-q055",
+          "norcet-pre-m04-q056",
+          "norcet-pre-m04-q057",
+          "norcet-pre-m04-q058",
+          "norcet-pre-m04-q059",
+          "norcet-pre-m04-q060"
+        ]
+      },
+      {
+        "sectionId": "sec-4-obg-pediatrics",
+        "title": "Section 4: Nursing Subjects III (Obstetrics & Gynaecological Nursing & Pediatric Nursing)",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m04-q061",
+          "norcet-pre-m04-q062",
+          "norcet-pre-m04-q063",
+          "norcet-pre-m04-q064",
+          "norcet-pre-m04-q065",
+          "norcet-pre-m04-q066",
+          "norcet-pre-m04-q067",
+          "norcet-pre-m04-q068",
+          "norcet-pre-m04-q069",
+          "norcet-pre-m04-q070",
+          "norcet-pre-m04-q071",
+          "norcet-pre-m04-q072",
+          "norcet-pre-m04-q073",
+          "norcet-pre-m04-q074",
+          "norcet-pre-m04-q075",
+          "norcet-pre-m04-q076",
+          "norcet-pre-m04-q077",
+          "norcet-pre-m04-q078",
+          "norcet-pre-m04-q079",
+          "norcet-pre-m04-q080"
+        ]
+      },
+      {
+        "sectionId": "sec-5-chn-psych-mgmt-emerg",
+        "title": "Section 5: Nursing Subjects IV (Community Health, Psychiatric Nursing, Management/Research & Emergency Nursing)",
+        "durationMinutes": 18,
+        "questionCount": 20,
+        "questionIds": [
+          "norcet-pre-m04-q081",
+          "norcet-pre-m04-q082",
+          "norcet-pre-m04-q083",
+          "norcet-pre-m04-q084",
+          "norcet-pre-m04-q085",
+          "norcet-pre-m04-q086",
+          "norcet-pre-m04-q087",
+          "norcet-pre-m04-q088",
+          "norcet-pre-m04-q089",
+          "norcet-pre-m04-q090",
+          "norcet-pre-m04-q091",
+          "norcet-pre-m04-q092",
+          "norcet-pre-m04-q093",
+          "norcet-pre-m04-q094",
+          "norcet-pre-m04-q095",
+          "norcet-pre-m04-q096",
+          "norcet-pre-m04-q097",
+          "norcet-pre-m04-q098",
+          "norcet-pre-m04-q099",
+          "norcet-pre-m04-q100"
+        ]
+      }
+    ],
+    "difficultyEvaluation": {
+      "scale": "JustMockAI Six-Level Standard (L1 Very Easy to L6 Expert)",
+      "overallLevel": "L5",
+      "overallLabel": "Very Hard",
+      "questionLevelDistribution": {
+        "medium": 40,
+        "difficult": 59,
+        "easy": 1
+      },
+      "rationale": "High-acuity, senior-level NORCET screening mock featuring Winter's formula, FENa, corrected sodium, norepinephrine mcg/kg/min, HIT, Torsades, AFE, CCHD, ODS, PPHN, SBP, biostatistics (PPV, NNT, OR 95% CI), and non-parametric inference under 18-minute locked sectional timing."
+    },
+    "reviewStatus": {
+      "reviewed": false,
+      "approved": false,
+      "published": false,
+      "note": "Pending independent academic, editorial, originality, and CI schema validation before integration."
+    },
+    "questionIds": [
+      "norcet-pre-m04-q001",
+      "norcet-pre-m04-q002",
+      "norcet-pre-m04-q003",
+      "norcet-pre-m04-q004",
+      "norcet-pre-m04-q005",
+      "norcet-pre-m04-q006",
+      "norcet-pre-m04-q007",
+      "norcet-pre-m04-q008",
+      "norcet-pre-m04-q009",
+      "norcet-pre-m04-q010",
+      "norcet-pre-m04-q011",
+      "norcet-pre-m04-q012",
+      "norcet-pre-m04-q013",
+      "norcet-pre-m04-q014",
+      "norcet-pre-m04-q015",
+      "norcet-pre-m04-q016",
+      "norcet-pre-m04-q017",
+      "norcet-pre-m04-q018",
+      "norcet-pre-m04-q019",
+      "norcet-pre-m04-q020",
+      "norcet-pre-m04-q021",
+      "norcet-pre-m04-q022",
+      "norcet-pre-m04-q023",
+      "norcet-pre-m04-q024",
+      "norcet-pre-m04-q025",
+      "norcet-pre-m04-q026",
+      "norcet-pre-m04-q027",
+      "norcet-pre-m04-q028",
+      "norcet-pre-m04-q029",
+      "norcet-pre-m04-q030",
+      "norcet-pre-m04-q031",
+      "norcet-pre-m04-q032",
+      "norcet-pre-m04-q033",
+      "norcet-pre-m04-q034",
+      "norcet-pre-m04-q035",
+      "norcet-pre-m04-q036",
+      "norcet-pre-m04-q037",
+      "norcet-pre-m04-q038",
+      "norcet-pre-m04-q039",
+      "norcet-pre-m04-q040",
+      "norcet-pre-m04-q041",
+      "norcet-pre-m04-q042",
+      "norcet-pre-m04-q043",
+      "norcet-pre-m04-q044",
+      "norcet-pre-m04-q045",
+      "norcet-pre-m04-q046",
+      "norcet-pre-m04-q047",
+      "norcet-pre-m04-q048",
+      "norcet-pre-m04-q049",
+      "norcet-pre-m04-q050",
+      "norcet-pre-m04-q051",
+      "norcet-pre-m04-q052",
+      "norcet-pre-m04-q053",
+      "norcet-pre-m04-q054",
+      "norcet-pre-m04-q055",
+      "norcet-pre-m04-q056",
+      "norcet-pre-m04-q057",
+      "norcet-pre-m04-q058",
+      "norcet-pre-m04-q059",
+      "norcet-pre-m04-q060",
+      "norcet-pre-m04-q061",
+      "norcet-pre-m04-q062",
+      "norcet-pre-m04-q063",
+      "norcet-pre-m04-q064",
+      "norcet-pre-m04-q065",
+      "norcet-pre-m04-q066",
+      "norcet-pre-m04-q067",
+      "norcet-pre-m04-q068",
+      "norcet-pre-m04-q069",
+      "norcet-pre-m04-q070",
+      "norcet-pre-m04-q071",
+      "norcet-pre-m04-q072",
+      "norcet-pre-m04-q073",
+      "norcet-pre-m04-q074",
+      "norcet-pre-m04-q075",
+      "norcet-pre-m04-q076",
+      "norcet-pre-m04-q077",
+      "norcet-pre-m04-q078",
+      "norcet-pre-m04-q079",
+      "norcet-pre-m04-q080",
+      "norcet-pre-m04-q081",
+      "norcet-pre-m04-q082",
+      "norcet-pre-m04-q083",
+      "norcet-pre-m04-q084",
+      "norcet-pre-m04-q085",
+      "norcet-pre-m04-q086",
+      "norcet-pre-m04-q087",
+      "norcet-pre-m04-q088",
+      "norcet-pre-m04-q089",
+      "norcet-pre-m04-q090",
+      "norcet-pre-m04-q091",
+      "norcet-pre-m04-q092",
+      "norcet-pre-m04-q093",
+      "norcet-pre-m04-q094",
+      "norcet-pre-m04-q095",
+      "norcet-pre-m04-q096",
+      "norcet-pre-m04-q097",
+      "norcet-pre-m04-q098",
+      "norcet-pre-m04-q099",
+      "norcet-pre-m04-q100"
+    ]
+  },
+  "questions": [
+    {
+      "id": "norcet-pre-m04-q001",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-indian-polity",
+      "topicId": "constitutional-bodies",
+      "objective": "Distinguish the constitutional mandate of the Comptroller and Auditor General (CAG).",
+      "difficulty": "medium",
+      "text": "Under which Article of the Constitution of India is the office of the Comptroller and Auditor General (CAG) established to audit Union and State public expenditure?",
+      "options": [
+        "Article 324",
+        "Article 148",
+        "Article 124",
+        "Article 280"
+      ],
+      "answer": 1,
+      "rationale": "Article 148 establishes the independent office of the Comptroller and Auditor General of India, responsible for auditing Consolidated Funds and public accounts.",
+      "optionRationales": [
+        "Article 324 establishes the Election Commission.",
+        "Correct. Article 148 governs the CAG of India.",
+        "Article 124 establishes the Supreme Court of India.",
+        "Article 280 establishes the Finance Commission."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Constitution of India, Part V, Article 148"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q002",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-health-law",
+      "topicId": "epidemic-act",
+      "objective": "Identify India's historic statutory law authorizing emergency public health containment.",
+      "difficulty": "difficult",
+      "text": "Originally enacted in 1897 to combat bubonic plague in Bombay, which Indian statute empowers State and Central Governments to prescribe temporary measures during dangerous epidemic outbreaks?",
+      "options": [
+        "Clinical Establishments Act, 2010",
+        "Epidemic Diseases Act, 1897",
+        "Food Safety and Standards Act, 2006",
+        "Drugs and Cosmetics Act, 1940"
+      ],
+      "answer": 1,
+      "rationale": "The Epidemic Diseases Act, 1897 enables governments to issue emergency regulations (quarantine, travel screening, containment) during dangerous epidemic outbreaks.",
+      "optionRationales": [
+        "CEA 2010 regulates facility registration and minimum standards.",
+        "Correct. The Epidemic Diseases Act, 1897 empowers outbreak containment regulations.",
+        "FSSA 2006 governs food safety regulation.",
+        "Drugs and Cosmetics Act governs drug quality and manufacturing."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Ministry of Health and Family Welfare / Legislative Department, India"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q003",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-international-orgs",
+      "topicId": "global-health-treaties",
+      "objective": "Recall the focus of the WHO Framework Convention on Tobacco Control (FCTC).",
+      "difficulty": "medium",
+      "text": "The WHO Framework Convention on Tobacco Control (FCTC), the first international treaty negotiated under WHO auspices, entered into force in which year?",
+      "options": [
+        "2005",
+        "2000",
+        "1995",
+        "2012"
+      ],
+      "answer": 0,
+      "rationale": "Adopted in 2003, the WHO FCTC officially entered into force on 27 February 2005, establishing binding global tobacco-control standards (MPOWER).",
+      "optionRationales": [
+        "Correct. The WHO FCTC entered into force in February 2005.",
+        "2000 was during early intergovernmental negotiations.",
+        "1995 precedes negotiation of the treaty.",
+        "2012 is seven years after entry into force."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "WHO Framework Convention on Tobacco Control (FCTC)"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q004",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-science",
+      "topicId": "nobel-medicine-concepts",
+      "objective": "Identify the physiological oxygen-sensing principle recognized in Nobel medicine.",
+      "difficulty": "difficult",
+      "text": "Under hypoxic conditions, which transcription factor stabilizes inside human cells to upregulate erythropoietin (EPO) production and angiogenesis?",
+      "options": [
+        "Hypoxia-inducible factor 1-alpha (HIF-1α)",
+        "Insulin-like growth factor 1",
+        "Tumor necrosis factor-alpha",
+        "C-reactive protein"
+      ],
+      "answer": 0,
+      "rationale": "Under normoxia, HIF-1α is hydroxylated and degraded via VHL. Under hypoxia, HIF-1α stabilizes, dimerizes, and drives transcription of EPO and VEGF genes.",
+      "optionRationales": [
+        "Correct. HIF-1α is the master cellular oxygen-sensing transcription factor.",
+        "IGF-1 mediates growth hormone anabolic effects.",
+        "TNF-α is a pro-inflammatory cytokine.",
+        "CRP is an acute-phase hepatic inflammatory marker."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Nobel Prize in Physiology or Medicine 2019; Molecular Physiology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q005",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-indian-history",
+      "topicId": "public-health-committees",
+      "objective": "Recall the committee that recommended multipurpose health workers in India.",
+      "difficulty": "difficult",
+      "text": "Which Government of India health committee (1973) recommended replacing unipurpose field staff with Multipurpose Health Workers (Male and Female) to deliver integrated primary care?",
+      "options": [
+        "Bhore Committee",
+        "Kartar Singh Committee",
+        "Mudaliar Committee",
+        "Junglewalla Committee"
+      ],
+      "answer": 1,
+      "rationale": "The Kartar Singh Committee (1973) formally proposed converting separate malaria, smallpox, and family-planning field staff into integrated Multipurpose Health Workers (MPHW).",
+      "optionRationales": [
+        "Bhore Committee (1946) designed the three-tier PHC system.",
+        "Correct. Kartar Singh Committee (1973) created the Multipurpose Worker cadre.",
+        "Mudaliar Committee (1962) focused on strengthening existing PHCs.",
+        "Junglewalla Committee (1967) focused on integration of health services and abolishing private practice."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "MoHFW India – Committee on Multipurpose Workers (1973)"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q006",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-geography",
+      "topicId": "indian-wetlands-ramsar",
+      "objective": "Identify the unique floating national park located on Loktak Lake.",
+      "difficulty": "medium",
+      "text": "Keibul Lamjao National Park, known globally as the only floating national park and habitat of the endangered Sangai deer, lies on Loktak Lake in which Indian state?",
+      "options": [
+        "Nagaland",
+        "Mizoram",
+        "Tripura",
+        "Manipur"
+      ],
+      "answer": 3,
+      "rationale": "Keibul Lamjao National Park floats on biomass mats ('phumdis') in Loktak Lake in Bishnupur district, Manipur.",
+      "optionRationales": [
+        "Nagaland hosts Intanki National Park.",
+        "Mizoram hosts Dampa Tiger Reserve.",
+        "Tripura hosts Clouded Leopard National Park.",
+        "Correct. Keibul Lamjao National Park is located on Loktak Lake in Manipur."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Ministry of Environment, Forest and Climate Change (MoEFCC) Ramsar Sites"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q007",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-science",
+      "topicId": "biochemistry-pcr",
+      "objective": "Identify the thermostable DNA polymerase enabling modern PCR amplification.",
+      "difficulty": "medium",
+      "text": "Why is Taq DNA polymerase, originally isolated from the thermophilic bacterium Thermus aquaticus, critical for standard Polymerase Chain Reaction (PCR)?",
+      "options": [
+        "It cuts DNA at specific palindromic sites",
+        "It withstands high denaturation temperatures (~94–95°C) without losing enzymatic activity",
+        "It converts viral RNA directly into lipid",
+        "It prevents bacterial conjugation"
+      ],
+      "answer": 1,
+      "rationale": "PCR requires repeated heating to ~94–95°C to separate DNA strands. Thermostable Taq polymerase remains functional across cycles without needing replenishment.",
+      "optionRationales": [
+        "Restriction endonucleases cleave palindromic DNA sequences.",
+        "Correct. Thermostability allows continuous automated thermal cycling.",
+        "Taq polymerase synthesizes DNA, not lipids.",
+        "Unrelated to conjugation."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "NCERT Biotechnology Principles; Standard Molecular Diagnostics"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q008",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-indian-polity",
+      "topicId": "writs-habeas-corpus",
+      "objective": "Identify the writ restraining a lower authority from exceeding its jurisdiction.",
+      "difficulty": "difficult",
+      "text": "Under Articles 32 and 226 of the Constitution of India, which prerogative writ is issued by a higher court to compel a public official or body to perform a mandatory public duty it has failed to execute?",
+      "options": [
+        "Certiorari",
+        "Habeas Corpus",
+        "Mandamus",
+        "Quo Warranto"
+      ],
+      "answer": 2,
+      "rationale": "Mandamus ('we command') orders a public authority to carry out a statutory/public duty imposed by law.",
+      "optionRationales": [
+        "Certiorari quashes an unlawful order already passed by a lower court/tribunal.",
+        "Habeas Corpus protects against unlawful detention.",
+        "Correct. Mandamus compels performance of a mandatory public duty.",
+        "Quo Warranto challenges a person's legal right to hold a public office."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Constitution of India – Writ Jurisdiction (Articles 32 & 226)"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q009",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-environment",
+      "topicId": "international-climate",
+      "objective": "Identify the international treaty dedicated to phasing out ozone-depleting substances.",
+      "difficulty": "medium",
+      "text": "Which international environmental protocol signed in 1987 successfully phased out chlorofluorocarbons (CFCs) to protect the stratospheric ozone layer?",
+      "options": [
+        "Kyoto Protocol",
+        "Stockholm Convention",
+        "Montreal Protocol",
+        "Basel Convention"
+      ],
+      "answer": 2,
+      "rationale": "The Montreal Protocol (1987) regulates and phases out production of ozone-depleting substances including CFCs and halons.",
+      "optionRationales": [
+        "The Kyoto Protocol (1997) targeted greenhouse gas emissions.",
+        "The Stockholm Convention targets persistent organic pollutants (POPs).",
+        "Correct. The Montreal Protocol (1987) protects the stratospheric ozone layer.",
+        "The Basel Convention controls transboundary movement of hazardous wastes."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "UNEP – Montreal Protocol on Substances that Deplete the Ozone Layer"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q010",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "gk-health-schemes",
+      "topicId": "ncd-portal",
+      "objective": "Identify India's flagship programme for universal screening of hypertension, diabetes, and three common cancers.",
+      "difficulty": "medium",
+      "text": "Under India's National Programme for Prevention and Control of Non-Communicable Diseases (NP-NCD), population-based screening of adults aged ≥30 years explicitly covers hypertension, diabetes, and which three common cancers?",
+      "options": [
+        "Prostate, renal, and thyroid",
+        "Ovarian, gastric, and skin",
+        "Lung, liver, and pancreatic",
+        "Oral, breast, and cervical"
+      ],
+      "answer": 3,
+      "rationale": "NP-NCD population-based screening via ASHAs, ANMs, and Ayushman Arogya Mandirs focuses on hypertension, diabetes, oral cancer, breast cancer, and cervical cancer.",
+      "optionRationales": [
+        "Not targeted under NP-NCD population screening.",
+        "Not the three standardized NP-NCD screening cancers.",
+        "Not the three cancers in population-based NP-NCD screening.",
+        "Correct. Oral, breast, and cervical cancers are the three targeted NCD screening cancers."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "MoHFW India – NP-NCD Operational Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q011",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "ci-si-difference",
+      "objective": "Apply the 2-year CI−SI shortcut formula accurately.",
+      "difficulty": "difficult",
+      "text": "What is the exact difference between compound interest (compounded annually) and simple interest on INR 12,800 at 5% per annum for 2 years?",
+      "options": [
+        "INR 64",
+        "INR 40",
+        "INR 24",
+        "INR 32"
+      ],
+      "answer": 3,
+      "rationale": "For 2 years, CI − SI = P × (R / 100)² = 12,800 × (0.05)² = 12,800 × 0.0025 = INR 32.",
+      "optionRationales": [
+        "INR 64 doubles the exact difference.",
+        "INR 40 overestimates by INR 8.",
+        "INR 24 underestimates the difference.",
+        "Correct. 12,800 × (5/100)² = INR 32."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original quantitative calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q012",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "three-worker-rate",
+      "objective": "Calculate combined completion time for three independent work rates.",
+      "difficulty": "medium",
+      "text": "Three maintenance teams can sanitize an OT block in 10 days, 15 days, and 30 days respectively when working alone. Working simultaneously, in how many days will they complete the job?",
+      "options": [
+        "6 days",
+        "4 days",
+        "7.5 days",
+        "5 days"
+      ],
+      "answer": 3,
+      "rationale": "Combined daily rate = 1/10 + 1/15 + 1/30 = (3 + 2 + 1) / 30 = 6/30 = 1/5 job/day → 5 days.",
+      "optionRationales": [
+        "6 days underestimates combined output.",
+        "4 days corresponds to a combined rate of 1/4.",
+        "7.5 days ignores the third team.",
+        "Correct. 6/30 = 1/5 per day → 5 days."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original quantitative calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q013",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "relative-speed-opposite",
+      "objective": "Compute crossing time of two trains moving in opposite directions.",
+      "difficulty": "difficult",
+      "text": "Two trains of lengths 200 m and 175 m travel toward each other on parallel tracks at 42 km/h and 48 km/h respectively. How many seconds will they take to completely pass each other from first contact?",
+      "options": [
+        "20 seconds",
+        "15 seconds",
+        "12 seconds",
+        "18 seconds"
+      ],
+      "answer": 1,
+      "rationale": "Relative speed = 42 + 48 = 90 km/h = 90 × (5/18) = 25 m/s. Combined length = 200 + 175 = 375 m. Time = 375 ÷ 25 = 15 seconds.",
+      "optionRationales": [
+        "20 seconds corresponds to 500 m.",
+        "Correct. 375 m ÷ 25 m/s = 15 seconds.",
+        "12 seconds covers only 300 m at 25 m/s.",
+        "18 seconds corresponds to 450 m."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original quantitative calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q014",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "loss-to-profit-sp",
+      "objective": "Find target selling price for desired profit given a loss-making sale price.",
+      "difficulty": "medium",
+      "text": "By selling a pulse oximeter for INR 680, a vendor incurs a 15% loss. At what price must it be sold to earn a 20% profit?",
+      "options": [
+        "INR 1,020",
+        "INR 880",
+        "INR 960",
+        "INR 920"
+      ],
+      "answer": 2,
+      "rationale": "Cost price = 680 ÷ 0.85 = INR 800. Target selling price for 20% profit = 800 × 1.20 = INR 960.",
+      "optionRationales": [
+        "INR 1,020 yields a 27.5% profit.",
+        "INR 880 produces only a 10% profit.",
+        "Correct. CP = INR 800; SP at +20% = INR 960.",
+        "INR 920 produces a 15% profit."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original quantitative calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q015",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "ages-ratio",
+      "objective": "Solve simultaneous linear equations involving past age ratio and current sum.",
+      "difficulty": "medium",
+      "text": "Five years ago, the ratio of the ages of two sisters was 3 : 4. If the sum of their PRESENT ages is 45 years, what are their present ages?",
+      "options": [
+        "20 and 25 years",
+        "15 and 30 years",
+        "21 and 24 years",
+        "18 and 27 years"
+      ],
+      "answer": 0,
+      "rationale": "Five years ago, sum = 45 − 10 = 35 years. With ratio 3:4, 7x = 35 → x = 5. Ages 5 years ago: 15 and 20 → Present ages: 20 and 25 years.",
+      "optionRationales": [
+        "Correct. 20 + 25 = 45, and 5 years ago 15:20 = 3:4.",
+        "5 years ago their ages would be 10 and 25 (2:5).",
+        "5 years ago their ages would be 16 and 19 (not 3:4).",
+        "5 years ago their ages would be 13 and 22 (not 3:4)."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original quantitative calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q016",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-quant",
+      "topicId": "two-dice-probability",
+      "objective": "Calculate probability of obtaining a specific sum with two fair dice.",
+      "difficulty": "medium",
+      "text": "When two fair six-sided dice are rolled simultaneously, what is the probability that the sum of the two faces equals exactly 7?",
+      "options": [
+        "1/12",
+        "5/36",
+        "1/6",
+        "1/9"
+      ],
+      "answer": 2,
+      "rationale": "Total outcomes = 36. Favorable pairs summing to 7: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) = 6 pairs. Probability = 6/36 = 1/6.",
+      "optionRationales": [
+        "1/12 (3/36) corresponds to sum 4 or 10.",
+        "5/36 corresponds to sum 6 or 8.",
+        "Correct. 6 favorable outcomes / 36 total = 1/6.",
+        "1/9 (4/36) corresponds to sum 5 or 9."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original quantitative calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q017",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-reasoning",
+      "topicId": "series-2n-plus-2",
+      "objective": "Extend a recursive doubling-plus-constant number sequence.",
+      "difficulty": "medium",
+      "text": "Find the missing number in the sequence: 1, 4, 10, 22, 46, ?",
+      "options": [
+        "94",
+        "96",
+        "84",
+        "92"
+      ],
+      "answer": 0,
+      "rationale": "Rule: next = (previous × 2) + 2 → 1×2+2=4, 4×2+2=10, 10×2+2=22, 22×2+2=46, 46×2+2=94.",
+      "optionRationales": [
+        "Correct. (46 × 2) + 2 = 94.",
+        "96 adds 4 instead of 2.",
+        "84 breaks the doubling-plus-2 rule.",
+        "92 omits adding 2 after doubling 46."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original logical reasoning item verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q018",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-reasoning",
+      "topicId": "logical-deduction",
+      "objective": "Evaluate contrapositive equivalence in conditional statements.",
+      "difficulty": "difficult",
+      "text": "Given the true premise: 'If a patient has tension pneumothorax, immediate decompression is required.' Which statement is LOGICALLY EQUIVALENT (contrapositive)?",
+      "options": [
+        "If a patient does NOT have tension pneumothorax, decompression is never needed.",
+        "If immediate decompression is required, the patient has tension pneumothorax.",
+        "Tension pneumothorax never requires decompression.",
+        "If immediate decompression is NOT required, the patient does NOT have tension pneumothorax."
+      ],
+      "answer": 3,
+      "rationale": "The contrapositive of (P → Q) is (¬Q → ¬P), which always shares the exact truth value of the original implication.",
+      "optionRationales": [
+        "This is the inverse (¬P → ¬Q), not logically guaranteed.",
+        "This is the converse (Q → P), which is not logically equivalent.",
+        "Directly contradicts the premise.",
+        "Correct. (¬Q → ¬P) is the valid contrapositive."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original logical reasoning item"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q019",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-reasoning",
+      "topicId": "data-sufficiency",
+      "objective": "Evaluate whether a clinical coding pattern holds uniformly.",
+      "difficulty": "medium",
+      "text": "In a hospital code, 'PULSE' is written as 'QVMTF'. How is 'HEART' encoded using the same rule?",
+      "options": [
+        "IFBSU",
+        "GDBQS",
+        "IEBSU",
+        "IFCSU"
+      ],
+      "answer": 0,
+      "rationale": "Each letter shifts forward by +1 position in the alphabet: P→Q, U→V, L→M, S→T, E→F (QVMTF). Applying +1 to HEART gives H→I, E→F, A→B, R→S, T→U = IFBSU.",
+      "optionRationales": [
+        "Correct. Every letter shifts forward by +1 → IFBSU.",
+        "GDBQS shifts backward by −1.",
+        "IEBSU fails to shift E to F.",
+        "IFCSU incorrectly shifts B to C."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original logical reasoning item"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q020",
+      "sectionId": "sec-1-gk-aptitude",
+      "chapterId": "apt-reasoning",
+      "topicId": "calendar-odd-days",
+      "objective": "Calculate the weekday after a fixed number of days using modular arithmetic.",
+      "difficulty": "medium",
+      "text": "If a hospital accreditation inspection falls on a Tuesday, what day of the week will occur exactly 100 days later?",
+      "options": [
+        "Thursday",
+        "Wednesday",
+        "Saturday",
+        "Friday"
+      ],
+      "answer": 0,
+      "rationale": "100 ÷ 7 = 14 remainder 2 odd days. Tuesday + 2 days = Thursday.",
+      "optionRationales": [
+        "Correct. 100 mod 7 = 2 → Tuesday + 2 = Thursday.",
+        "Wednesday is +1 odd day (99 days later).",
+        "Saturday is +4 odd days.",
+        "Friday is +3 odd days."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original logical reasoning item verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q021",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-hemodynamics",
+      "topicId": "cvp-normal",
+      "objective": "Interpret Central Venous Pressure (CVP) readings and phlebostatic axis leveling.",
+      "difficulty": "difficult",
+      "text": "A CVP pressure transducer must be leveled at the phlebostatic axis (4th intercostal space, midaxillary line) to obtain accurate right atrial pressure. What happens to the CVP reading if the transducer is accidentally positioned 10 cm BELOW the phlebostatic axis?",
+      "options": [
+        "Immediate reversal of arterial waveform",
+        "Falsely low reading",
+        "Falsely elevated reading",
+        "No effect on the waveform or value"
+      ],
+      "answer": 2,
+      "rationale": "Hydrostatic pressure above the lowered transducer adds weight to the column, producing a falsely HIGH pressure reading (~0.74 mmHg per 1 cm below the reference level).",
+      "optionRationales": [
+        "Positioning does not invert the arterial waveform.",
+        "Placing the transducer ABOVE the phlebostatic axis gives a falsely low reading.",
+        "Correct. A lowered transducer reads falsely high due to added hydrostatic pressure.",
+        "Vertical transducer error directly distorts pressure measurements."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "AACN / Standard Critical Care Hemodynamic Monitoring"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q022",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-airway",
+      "topicId": "tracheostomy-dislodgement",
+      "objective": "Prioritize immediate nursing action for fresh tracheostomy tube accidental dislodgement.",
+      "difficulty": "difficult",
+      "text": "Forty-eight hours after surgical tracheostomy placement (immature stoma), a patient coughs violently and completely expels the tracheostomy tube. What is the FIRST safe priority action?",
+      "options": [
+        "Call the emergency airway team, cover the stoma occlusively if ventilating via upper airway, and assist ventilation with bag-valve-mask/oxygen",
+        "Leave the room to fetch a spare dressing trolley",
+        "Insert a rigid metal suction catheter blindly through the stoma",
+        "Forcefully attempt to push the dislodged tube back into the neck blindly"
+      ],
+      "answer": 0,
+      "rationale": "Before the stoma matures (~7–10 days), blind reinsertion risks creating a false passage into mediastinal tissues. Activate emergency airway help and oxygenate/ventilate via upper airway (covering the stoma) until an experienced provider secures the airway.",
+      "optionRationales": [
+        "Correct. Summon emergency airway support and oxygenate safely rather than blindly forcing reinsertion.",
+        "Never abandon an airway emergency.",
+        "Blindly probing an immature tract with rigid catheters risks trauma.",
+        "Blind forceful reinsertion into an immature stoma can cause fatal false-tract creation and subcutaneous emphysema."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Critical Care & Tracheostomy Emergency Protocol"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q023",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-infection-control",
+      "topicId": "needle-stick-pep",
+      "objective": "Apply immediate post-exposure prophylaxis (PEP) steps after a high-risk needlestick injury.",
+      "difficulty": "difficult",
+      "text": "A nursing officer sustains a deep needlestick injury with a hollow-bore needle visibly contaminated with blood from an HIV-positive patient. What is the recommended MAXIMUM window to initiate HIV Post-Exposure Prophylaxis (PEP) for effectiveness?",
+      "options": [
+        "Within 72 hours (ideally within 2 hours)",
+        "Only after 6-week ELISA seroconversion",
+        "Within 14 days",
+        "Within 7 days"
+      ],
+      "answer": 0,
+      "rationale": "Wash immediately with soap and water (do NOT squeeze/milk the wound). Start 3-drug antiretroviral PEP as soon as possible—ideally within 2 hours and NO later than 72 hours post-exposure—for 28 days.",
+      "optionRationales": [
+        "Correct. Initiate HIV PEP ideally within 2 hours and strictly within 72 hours.",
+        "Waiting for seroconversion defeats the entire purpose of PEP.",
+        "Too late to prevent systemic viral establishment.",
+        "Starting at 7 days misses the critical pre-integration window."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "NACO / MoHFW India HIV Post-Exposure Prophylaxis Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q024",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-vascular",
+      "topicId": "extravasation-vesicant",
+      "objective": "Prioritize immediate management of vesicant chemotherapy extravasation.",
+      "difficulty": "difficult",
+      "text": "During peripheral IV infusion of doxorubicin (a potent vesicant anthracycline), the patient reports acute burning pain and swelling appears around the cannula site. What is the FIRST priority step?",
+      "options": [
+        "Finish the last 5 mL of drug rapidly before removing IV",
+        "Stop the infusion immediately, leave the cannula in place briefly to aspirate residual drug, notify the physician, and apply prescribed antidote/cold compress",
+        "Apply warm moist heat immediately for doxorubicin",
+        "Flush the cannula vigorously with 20 mL normal saline"
+      ],
+      "answer": 1,
+      "rationale": "Stopping the infusion immediately minimizes tissue necrosis. Aspirating through the existing cannula removes extravasated vesicant; doxorubicin uses cold compresses and topical/IV dexrazoxane (whereas vinca alkaloids use warm compresses + hyaluronidase).",
+      "optionRationales": [
+        "Continuing the infusion causes severe tissue sloughing and ulceration.",
+        "Correct. Halt immediately, aspirate gently through the catheter, elevate, and initiate drug-specific protocol.",
+        "Warm compresses worsen tissue damage from anthracyclines (used for vinca alkaloids instead).",
+        "Flushing forces even more vesicant into surrounding tissues."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "ONS (Oncology Nursing Society) Extravasation Management Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q025",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-ventilation",
+      "topicId": "ett-cuff-pressure",
+      "objective": "Recall safe endotracheal tube (ETT) cuff pressure limits preventing tracheal necrosis.",
+      "difficulty": "difficult",
+      "text": "What is the recommended target endotracheal tube (ETT) cuff pressure range in mechanically ventilated adults to prevent BOTH aspiration and tracheal mucosal ischemia?",
+      "options": [
+        "5 – 10 cmH2O",
+        "60 – 80 cmH2O",
+        "20 – 30 cmH2O",
+        "45 – 55 cmH2O"
+      ],
+      "answer": 2,
+      "rationale": "Maintaining cuff pressure at 20–30 cmH2O seals the airway against microaspiration without exceeding tracheal mucosal capillary perfusion pressure (~30 cmH2O).",
+      "optionRationales": [
+        "Too low—allows microaspiration and air leak.",
+        "Severely excessive; rapidly damages tracheal cartilage.",
+        "Correct. 20–30 cmH2O prevents both aspiration and tracheal stenosis/necrosis.",
+        "Exceeds capillary perfusion pressure, causing ischemic necrosis."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "AARC / Critical Care Mechanical Ventilation Standards"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q026",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-medication",
+      "topicId": "norepinephrine-calc",
+      "objective": "Calculate a high-alert weight-based norepinephrine infusion rate in mL/hr.",
+      "difficulty": "difficult",
+      "text": "Norepinephrine is ordered at 0.1 mcg/kg/min for a 70 kg patient in septic shock. The standard premixed bag contains 4 mg in 250 mL of D5W. At what exact rate (mL/hr) should the smart pump run?",
+      "options": [
+        "21.00 mL/hr",
+        "16.50 mL/hr",
+        "26.25 mL/hr",
+        "32.50 mL/hr"
+      ],
+      "answer": 2,
+      "rationale": "Concentration = 4,000 mcg ÷ 250 mL = 16 mcg/mL. Required dose/hr = 0.1 × 70 × 60 = 420 mcg/hr. Rate = 420 ÷ 16 = 26.25 mL/hr.",
+      "optionRationales": [
+        "21.00 mL/hr delivers 0.08 mcg/kg/min.",
+        "16.50 mL/hr delivers ~0.063 mcg/kg/min.",
+        "Correct. 420 mcg/hr ÷ 16 mcg/mL = 26.25 mL/hr.",
+        "32.50 mL/hr delivers ~0.124 mcg/kg/min."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original high-alert vasoactive calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q027",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-monitoring",
+      "topicId": "capnography-etco2",
+      "objective": "Recognize immediate loss of end-tidal CO2 waveform in an intubated patient.",
+      "difficulty": "difficult",
+      "text": "Immediately after intubation, the waveform capnography (ETCO2) monitor shows a flat line (zero CO2) despite chest-wall movement sounds. What is the MOST critical immediate concern?",
+      "options": [
+        "Mild bronchospasm only",
+        "Expected response to propofol",
+        "Esophageal intubation or complete endotracheal tube dislodgement/circuit disconnect",
+        "Normal alveolar hyperventilation"
+      ],
+      "answer": 2,
+      "rationale": "Absent ETCO2 waveform immediately post-intubation is esophageal intubation until proven otherwise (also check cardiac arrest or circuit disconnect). Re-verify and re-intubate immediately.",
+      "optionRationales": [
+        "Bronchospasm produces a characteristic 'shark-fin' upsloping capnograph.",
+        "Propofol does not abolish exhaled CO2.",
+        "Correct. Zero/absent ETCO2 indicates misplaced (esophageal) tube, disconnect, or loss of perfusion.",
+        "Hyperventilation lowers ETCO2 (e.g., 25–30 mmHg), never completely flat zero."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "AHA / ASA Airway Confirmation Standards"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q028",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "fon-vap-bundle",
+      "topicId": "hob-elevation",
+      "objective": "Identify the optimal head-of-bed elevation angle in the Ventilator-Associated Pneumonia (VAP) prevention bundle.",
+      "difficulty": "medium",
+      "text": "Unless medically contraindicated, what head-of-bed (HOB) elevation angle is recommended in ICU Ventilator-Associated Pneumonia (VAP) prevention bundles?",
+      "options": [
+        "90° vertical",
+        "0° flat supine",
+        "10° – 15°",
+        "30° – 45°"
+      ],
+      "answer": 3,
+      "rationale": "30°–45° semi-recumbent elevation significantly reduces microaspiration of oropharyngeal and gastric secretions in ventilated patients.",
+      "optionRationales": [
+        "90° is impractical and increases sacral shear injury.",
+        "Flat supine maximizes aspiration and VAP risk.",
+        "10°–15° is insufficient to prevent reflux.",
+        "Correct. 30°–45° elevation is the evidence-based VAP bundle standard."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "IHI / CDC VAP Prevention Bundle Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q029",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-cardio",
+      "topicId": "frank-starling",
+      "objective": "Apply the Frank–Starling law of the heart to fluid resuscitation.",
+      "difficulty": "medium",
+      "text": "According to the Frank–Starling law of the heart, increasing ventricular end-diastolic volume (preload) up to the optimal physiologic limit directly causes:",
+      "options": [
+        "Zero change in cardiac output",
+        "An increase in stroke volume via greater myocardial fiber stretch and contractility",
+        "A decrease in stroke volume",
+        "Immediate AV nodal block"
+      ],
+      "answer": 1,
+      "rationale": "Stretching myocardial sarcomeres toward optimal overlap increases the force of ventricular contraction and stroke volume—until overstretching in heart failure reduces output.",
+      "optionRationales": [
+        "Cardiac output = HR × SV, so SV rises.",
+        "Correct. Optimal preload stretch enhances force of contraction and stroke volume.",
+        "Stroke volume increases, not decreases, along the ascending limb of the curve.",
+        "Unrelated to AV node conduction."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Cardiovascular Physiology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q030",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-renal",
+      "topicId": "gfr-regulation",
+      "objective": "Predict how afferent versus efferent arteriolar constriction alters GFR.",
+      "difficulty": "difficult",
+      "text": "In renal physiology, selective mild-to-moderate constriction of the EFFERENT glomerular arteriole (e.g., mediated by low-level angiotensin II) initially produces which effect on Glomerular Filtration Rate (GFR)?",
+      "options": [
+        "Increases GFR by raising glomerular capillary hydrostatic pressure",
+        "Dilutes urine to pure water",
+        "Stops renal tubular secretion",
+        "Decreases GFR immediately to zero"
+      ],
+      "answer": 0,
+      "rationale": "Constricting the outflow (efferent) arteriole backs up blood inside the glomerular capillary tuft, raising hydrostatic pressure and maintaining/increasing GFR during low-flow states (why ACE inhibitors can drop GFR in bilateral renal artery stenosis).",
+      "optionRationales": [
+        "Correct. Outflow resistance elevates glomerular hydrostatic pressure, supporting GFR.",
+        "Not directly tied to efferent tone alone.",
+        "Tubular secretion continues.",
+        "Severe afferent constriction decreases GFR, not mild efferent constriction."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Renal Physiology (Guyton & Hall)"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q031",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-nervous",
+      "topicId": "circle-of-willis",
+      "objective": "Identify the most common arterial location for saccular (berry) cerebral aneurysms.",
+      "difficulty": "difficult",
+      "text": "Within the Circle of Willis, which arterial junction is the single most common site for saccular (berry) aneurysms leading to subarachnoid hemorrhage?",
+      "options": [
+        "Anterior communicating artery (AComA) / anterior cerebral junction",
+        "Subclavian artery",
+        "Inferior mesenteric artery",
+        "Basilar–vertebral junction"
+      ],
+      "answer": 0,
+      "rationale": "The anterior communicating artery (AComA) junction accounts for ~30%–35% of saccular berry aneurysms, followed by the posterior communicating (PComA) and MCA bifurcations.",
+      "optionRationales": [
+        "Correct. Anterior communicating artery is the most frequent site of berry aneurysms.",
+        "Not part of the Circle of Willis.",
+        "Mesenteric arteries supply the gut, not the Circle of Willis.",
+        "Posterior circulation aneurysms represent only ~10%–15% of cases."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Neuroanatomy & Cerebrovascular Pathology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q032",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-respiratory",
+      "topicId": "vq-ratio",
+      "objective": "Differentiate high V/Q (dead space) from low V/Q (shunt) mismatch.",
+      "difficulty": "difficult",
+      "text": "An acute massive pulmonary embolism completely blocks perfusion to a ventilated lung segment. How does this alter the ventilation–perfusion (V/Q) ratio in that affected segment?",
+      "options": [
+        "PaO2 increases to 200 mmHg on room air",
+        "V/Q approaches infinity (alveolar dead space)",
+        "V/Q remains unchanged at 0.8",
+        "V/Q decreases toward zero (physiologic shunt)"
+      ],
+      "answer": 1,
+      "rationale": "Normal perfusion drops toward zero while ventilation continues (V > 0, Q → 0), driving V/Q → ∞ (alveolar dead space ventilation).",
+      "optionRationales": [
+        "PE causes hypoxemia, not hyperoxia.",
+        "Correct. Blocked blood flow with intact ventilation creates dead space (V/Q → ∞).",
+        "0.8 is the normal global lung V/Q ratio.",
+        "Airway obstruction (mucus plug, pneumonia) causes shunt (V/Q → 0), not PE."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Pulmonary Physiology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q033",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-endocrine",
+      "topicId": "parathyroid-action",
+      "objective": "Identify the direct physiological action of Parathyroid Hormone (PTH) on the kidney and bone.",
+      "difficulty": "medium",
+      "text": "Parathyroid hormone (PTH) raises serum calcium levels primarily by promoting osteoclastic bone resorption, increasing renal calcium reabsorption, and doing which of the following to renal phosphate handling?",
+      "options": [
+        "Inhibiting renal phosphate reabsorption (increasing urinary phosphate excretion)",
+        "Stimulating calcitonin secretion",
+        "Blocking 1α-hydroxylase activation of Vitamin D",
+        "Promoting massive renal phosphate retention"
+      ],
+      "answer": 0,
+      "rationale": "PTH increases serum Ca²⁺ while lowering serum phosphate ('phosphate-trashing hormone') and activates renal 1α-hydroxylase to produce active calcitriol (1,25-(OH)2D3).",
+      "optionRationales": [
+        "Correct. PTH causes phosphaturia (inhibits PCT phosphate reabsorption).",
+        "Calcitonin opposes PTH.",
+        "PTH stimulates 1α-hydroxylase.",
+        "PTH decreases, not increases, serum phosphate."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Human Endocrine Physiology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q034",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "anat-immunology",
+      "topicId": "cd4-cd8",
+      "objective": "Distinguish MHC Class I versus MHC Class II antigen presentation.",
+      "difficulty": "difficult",
+      "text": "Which T-lymphocyte subset recognizes endogenous intracellular viral antigens presented specifically on MHC Class I molecules to induce target-cell apoptosis?",
+      "options": [
+        "CD4⁺ Helper T-cells",
+        "CD8⁺ Cytotoxic T-cells",
+        "B-lymphocytes",
+        "Neutrophils"
+      ],
+      "answer": 1,
+      "rationale": "Mnemonic: CD8 × MHC-I = 8; CD4 × MHC-II = 8. CD8⁺ cytotoxic T-cells recognize MHC Class I peptides and kill virus-infected or tumor cells via perforin/granzyme.",
+      "optionRationales": [
+        "CD4⁺ helper T-cells recognize exogenous antigens on MHC Class II.",
+        "Correct. CD8⁺ cytotoxic T-cells bind MHC Class I.",
+        "B-cells produce antibodies and express surface Ig.",
+        "Neutrophils are innate phagocytes without TCR/MHC restriction."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Medical Immunology Reference"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q035",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "micro-antibiotic-res",
+      "topicId": "mrsa-mechanism",
+      "objective": "Identify the genetic mechanism conferring methicillin resistance in MRSA.",
+      "difficulty": "difficult",
+      "text": "Resistance to beta-lactam antibiotics in Methicillin-Resistant Staphylococcus aureus (MRSA) is mediated by the mecA gene encoding which altered target protein?",
+      "options": [
+        "Penicillin-binding protein 2a (PBP2a) with low affinity for beta-lactams",
+        "50S ribosomal methylase",
+        "Altered DNA gyrase",
+        "Altered folic acid synthase"
+      ],
+      "answer": 0,
+      "rationale": "The mecA gene produces PBP2a, which maintains bacterial cell-wall synthesis while refusing to bind beta-lactam drugs (penicillins, most cephalosporins).",
+      "optionRationales": [
+        "Correct. Altered PBP2a encoded by mecA drives MRSA resistance.",
+        "50S ribosomal methylation drives macrolide/clindamycin resistance.",
+        "DNA gyrase mutations mediate fluoroquinolone resistance.",
+        "Altered dihydropteroate synthase drives sulfonamide resistance."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Medical Microbiology – Antimicrobial Resistance"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q036",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "micro-fungi",
+      "topicId": "cryptococcus-stain",
+      "objective": "Identify the rapid diagnostic microscopy stain for Cryptococcal meningitis in HIV.",
+      "difficulty": "difficult",
+      "text": "An immunocompromised patient with advanced HIV/AIDS (CD4 count 40 cells/mm³) presents with subacute headache and fever. Which cerebrospinal fluid (CSF) stain directly outlines the thick halo-like polysaccharide capsule of Cryptococcus neoformans?",
+      "options": [
+        "Gram-negative crystal violet alone",
+        "Ziehl–Neelsen stain",
+        "Methylene blue alone",
+        "India ink preparation"
+      ],
+      "answer": 3,
+      "rationale": "India ink negatively stains the background dark while leaving the wide, unstained clear polysaccharide capsule of Cryptococcus neoformans sharply visible (alongside CrAg antigen testing).",
+      "optionRationales": [
+        "Gram stain poorly outlines the polysaccharide capsule.",
+        "Ziehl–Neelsen identifies acid-fast bacilli like TB.",
+        "Methylene blue does not demonstrate the classic negative halo.",
+        "Correct. India ink shows a classic clear halo around encapsulated Cryptococcus yeast."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Medical Microbiology – Opportunistic Mycoses"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q037",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "micro-toxins",
+      "topicId": "botulinum-vs-tetanus",
+      "objective": "Contrast the paralytic mechanisms of botulinum toxin and tetanospasmin.",
+      "difficulty": "difficult",
+      "text": "Why does Clostridium botulinum toxin produce FLACCID descending paralysis whereas Clostridium tetani (tetanospasmin) produces SPASTIC rigidity and lockjaw?",
+      "options": [
+        "Both toxins act exclusively on cerebellar Purkinje cells",
+        "Botulinum blocks inhibitory GABA/glycine; tetanus blocks acetylcholine",
+        "Both toxins destroy skeletal myosin fibers directly",
+        "Botulinum blocks acetylcholine release at the neuromuscular junction; tetanus blocks inhibitory GABA/glycine release in the spinal cord"
+      ],
+      "answer": 3,
+      "rationale": "Botulinum toxin prevents presynaptic ACh exocytosis → flaccid paralysis. Tetanospasmin travels retrogradely to inhibitory interneurons blocking GABA/glycine → unopposed motor firing and spastic paralysis.",
+      "optionRationales": [
+        "Both primarily target synaptic SNARE proteins at NMJ or spinal interneurons.",
+        "This reverses the exact mechanisms of the two toxins.",
+        "Neither directly degrades myosin.",
+        "Correct. Botulinum inhibits ACh (flaccid); tetanospasmin inhibits GABA/glycine (spastic)."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Medical Microbiology & Neurobiology"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q038",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "nutr-biochemistry",
+      "topicId": "pellagra-3ds",
+      "objective": "Identify the deficient vitamin and amino acid precursor in pellagra.",
+      "difficulty": "medium",
+      "text": "Chronic maize-heavy diets deficient in both niacin (Vitamin B3) and which essential amino acid precursor predispose patients to pellagra (dermatitis, diarrhea, dementia)?",
+      "options": [
+        "Phenylalanine",
+        "Tryptophan",
+        "Leucine",
+        "Lysine"
+      ],
+      "answer": 1,
+      "rationale": "The human liver synthesizes niacin endogenously from the essential amino acid tryptophan (requiring B2 and B6 as cofactors); maize is low in bioavailable niacin and tryptophan.",
+      "optionRationales": [
+        "Phenylalanine converts to tyrosine.",
+        "Correct. Tryptophan is the endogenous precursor of niacin (Vitamin B3).",
+        "Leucine is a branched-chain amino acid.",
+        "Lysine is not the niacin precursor."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Nutrition & Biochemistry Reference"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q039",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "nutr-critical",
+      "topicId": "tpn-safety",
+      "objective": "Select the immediate emergency backup step when a Total Parenteral Nutrition (TPN) bag runs dry unexpectedly.",
+      "difficulty": "medium",
+      "text": "A patient receiving continuous high-dextrose central Total Parenteral Nutrition (TPN) runs out of the current bag before the pharmacy delivers the next bag. Which infusion should the nurse hang temporarily through the same central line?",
+      "options": [
+        "Plain sterile water for injection",
+        "Ringer's Lactate",
+        "10% Dextrose in Water (D10W)",
+        "0.9% Sodium Chloride (Normal Saline)"
+      ],
+      "answer": 2,
+      "rationale": "Abrupt cessation of concentrated TPN causes profound rebound hypoglycemia due to high endogenous insulin levels. Hanging D10W temporarily at the same rate prevents dangerous hypoglycemia.",
+      "optionRationales": [
+        "Sterile water IV causes massive intravascular hemolysis.",
+        "RL contains no dextrose.",
+        "Correct. Temporary D10W prevents abrupt rebound hypoglycemia.",
+        "Normal saline contains zero dextrose and cannot prevent rebound hypoglycemia."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "ASPEN Parenteral Nutrition Safety Consensus"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q040",
+      "sectionId": "sec-2-fon-anat-micro-nutr",
+      "chapterId": "nutr-deficiencies",
+      "topicId": "thiamine-before-dextrose",
+      "objective": "Prioritize safe sequence of thiamine and dextrose administration in malnourished/alcoholic patients.",
+      "difficulty": "difficult",
+      "text": "A malnourished patient with chronic alcohol use disorder arrives obtunded with blood glucose 42 mg/dL. To prevent precipitating acute Wernicke's encephalopathy, which nutrient should be administered BEFORE or CONCURRENTLY WITH IV 50% dextrose?",
+      "options": [
+        "High-dose IV Vitamin C",
+        "IV Vitamin K",
+        "Oral calcium carbonate",
+        "IV Thiamine (Vitamin B1)"
+      ],
+      "answer": 3,
+      "rationale": "Glucose metabolism consumes thiamine as a pyruvate dehydrogenase cofactor. Giving IV dextrose alone to a thiamine-depleted patient can trigger acute irreversible Wernicke's encephalopathy.",
+      "optionRationales": [
+        "Vitamin C does not prevent Wernicke's encephalopathy.",
+        "Vitamin K addresses coagulopathy, not glucose metabolism.",
+        "Calcium is unrelated.",
+        "Correct. Give IV thiamine before or with dextrose (do not delay life-saving dextrose)."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Emergency Medicine & Clinical Nutrition"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q041",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-abg",
+      "topicId": "winters-formula",
+      "objective": "Apply Winter's formula to detect a mixed respiratory disorder in metabolic acidosis.",
+      "difficulty": "difficult",
+      "text": "A patient with severe metabolic acidosis has HCO3⁻ = 12 mEq/L. Using Winter's formula [Expected PaCO2 = (1.5 × HCO3⁻) + 8 ± 2], what expected PaCO2 range indicates appropriate isolated respiratory compensation?",
+      "options": [
+        "34 – 38 mmHg",
+        "24 – 28 mmHg",
+        "16 – 20 mmHg",
+        "42 – 46 mmHg"
+      ],
+      "answer": 1,
+      "rationale": "(1.5 × 12) + 8 = 18 + 8 = 26 mmHg ± 2 → 24 to 28 mmHg. A PaCO2 above 28 suggests a concomitant respiratory acidosis; below 24 suggests concomitant respiratory alkalosis.",
+      "optionRationales": [
+        "34–38 mmHg indicates inadequate compensation (concomitant respiratory acidosis).",
+        "Correct. Expected compensated PaCO2 is 24–28 mmHg.",
+        "16–20 mmHg would reflect excessive hyperventilation (superimposed respiratory alkalosis).",
+        "42–46 mmHg indicates severe coexisting respiratory acidosis."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original ABG compensation calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q042",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-cardiac",
+      "topicId": "inferior-mi-nitrate",
+      "objective": "Recognize right ventricular MI contraindication to nitroglycerin.",
+      "difficulty": "difficult",
+      "text": "A patient presents with acute inferior ST-elevation MI (ST elevation in leads II, III, aVF) and suspected right ventricular infarction (elevated V4R, clear lungs, JVD, BP 86/54 mmHg). Which medication is CONTRAINDICATED due to risk of severe hypotension?",
+      "options": [
+        "Chewable aspirin",
+        "Sublingual or IV nitroglycerin",
+        "Careful isotonic IV fluid bolus",
+        "Urgent PCI activation"
+      ],
+      "answer": 1,
+      "rationale": "Right ventricular MI is exquisitely preload-dependent; nitroglycerin causes potent venodilation that slashes RV preload and precipitates refractory shock.",
+      "optionRationales": [
+        "Aspirin remains essential antiplatelet therapy.",
+        "Correct. Avoid nitrates (and aggressive diuretics) in preload-dependent RV infarction.",
+        "Gentle isotonic fluids actually support RV filling pressure.",
+        "Primary PCI is the definitive reperfusion goal."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "AHA/ACC STEMI Management Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q043",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-respiratory",
+      "topicId": "ards-berlin",
+      "objective": "Apply lung-protective low-tidal-volume ventilation targets in ARDS.",
+      "difficulty": "difficult",
+      "text": "According to ARDSNet lung-protective mechanical ventilation guidelines, what is the target tidal volume (Vt) for a patient with severe ARDS to minimize barotrauma and volutrauma?",
+      "options": [
+        "15 mL/kg predicted body weight",
+        "6 mL/kg predicted (ideal) body weight",
+        "10 mL/kg actual body weight",
+        "12 mL/kg actual body weight"
+      ],
+      "answer": 1,
+      "rationale": "ARDSNet uses low tidal volume (6 mL/kg PREDICTED body weight based on height and sex, NOT actual weight) plus plateau pressure ≤30 cmH2O and appropriate PEEP.",
+      "optionRationales": [
+        "15 mL/kg causes severe volutrauma.",
+        "Correct. 6 mL/kg predicted body weight is the mortality-reducing ARDSNet target.",
+        "10 mL/kg is too large for stiff, non-compliant ARDS lungs.",
+        "12 mL/kg dramatically increases ventilator-induced lung injury and mortality."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "ARDSNet / ATS/ESICM ARDS Clinical Practice Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q044",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-electrolytes",
+      "topicId": "corrected-sodium",
+      "objective": "Calculate corrected serum sodium in severe hyperglycemia (pseudohyponatremia).",
+      "difficulty": "difficult",
+      "text": "A patient with hyperosmolar hyperglycemic state (HHS) has measured serum Na⁺ = 128 mEq/L and blood glucose = 600 mg/dL. Using [Corrected Na⁺ = Measured Na⁺ + 1.6 × ((Glucose − 100) / 100)], what is the corrected sodium?",
+      "options": [
+        "142 mEq/L",
+        "131 mEq/L",
+        "134 mEq/L",
+        "136 mEq/L"
+      ],
+      "answer": 3,
+      "rationale": "128 + 1.6 × ((600 − 100) / 100) = 128 + 1.6 × 5 = 128 + 8 = 136 mEq/L.",
+      "optionRationales": [
+        "142 mEq/L overcorrects.",
+        "131 mEq/L adds only 3 mEq/L.",
+        "134 mEq/L adds 6 instead of 8 mEq/L.",
+        "Correct. 128 + 8 = 136 mEq/L."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original clinical calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q045",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-renal",
+      "topicId": "fena-prerenal",
+      "objective": "Calculate and interpret Fractional Excretion of Sodium (FENa) to distinguish prerenal AKI.",
+      "difficulty": "difficult",
+      "text": "A dehydrated patient with AKI has urine Na⁺ = 10 mEq/L, plasma Na⁺ = 140 mEq/L, plasma Cr = 2.0 mg/dL, and urine Cr = 100 mg/dL. What is the FENa [(UNa × PCr) ÷ (PNa × UCr) × 100] and its interpretation?",
+      "options": [
+        "0.14% — suggestive of prerenal azotemia",
+        "1.4% — suggestive of prerenal azotemia",
+        "14% — normal value",
+        "4.2% — suggestive of acute tubular necrosis"
+      ],
+      "answer": 0,
+      "rationale": "FENa = (10 × 2.0) ÷ (140 × 100) × 100 = 20 ÷ 140 = 0.14%. FENa < 1% indicates intact tubular sodium reabsorption typical of prerenal AKI.",
+      "optionRationales": [
+        "Correct. FENa 0.14% (<1%) reflects prerenal hypoperfusion.",
+        "Decimal placement error (10× too high).",
+        "Incorrect decimal error (100× too high).",
+        "Incorrect calculation."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original nephrology calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q046",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-electrolytes",
+      "topicId": "hyponatremia-ods",
+      "objective": "Prevent osmotic demyelination syndrome (ODS) during severe hyponatremia correction.",
+      "difficulty": "difficult",
+      "text": "A patient with chronic severe hyponatremia (Na⁺ 112 mEq/L) is being corrected carefully with IV saline. Why must serum sodium correction generally NOT exceed 6–8 mEq/L in any 24-hour period?",
+      "options": [
+        "Fast correction prevents insulin secretion",
+        "Overly rapid correction risks irreversible osmotic demyelination syndrome (central pontine myelinolysis)",
+        "Slower correction causes acute renal calculi",
+        "Faster correction causes acute hyperkalemia"
+      ],
+      "answer": 1,
+      "rationale": "In chronic hyponatremia, brain cells adapt by losing organic osmolytes. Correcting Na⁺ too rapidly pulls water abruptly out of adapted glial/axonal cells, causing devastating osmotic demyelination syndrome (ODS).",
+      "optionRationales": [
+        "Unrelated to insulin release.",
+        "Correct. Limiting rise to ≤6–8 mEq/L per 24 hr prevents osmotic demyelination syndrome.",
+        "Unrelated to renal stones.",
+        "Potassium is not the primary fatal hazard of rapid Na⁺ correction."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "European & US Hyponatremia Clinical Practice Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q047",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-neurology",
+      "topicId": "guillain-barre-monitor",
+      "objective": "Prioritize life-saving bedside respiratory monitoring in Guillain–Barré syndrome.",
+      "difficulty": "medium",
+      "text": "A patient admitted with rapidly ascending weakness (Guillain–Barré syndrome) is stable on room air. Which serial bedside measurement best detects impending neuromuscular respiratory failure BEFORE SpO2 drops?",
+      "options": [
+        "Blood glucose every 12 hours",
+        "Serum creatinine once weekly",
+        "Serial Forced Vital Capacity (FVC) and Negative Inspiratory Force (NIF)",
+        "Daily pupil size alone"
+      ],
+      "answer": 2,
+      "rationale": "Pulse oximetry falls late in neuromuscular failure. Tracking FVC (intubate typically if <15–20 mL/kg) and NIF (< −20 to −30 cmH2O) catches diaphragm fatigue early.",
+      "optionRationales": [
+        "Blood glucose does not monitor ventilatory mechanics.",
+        "Creatinine evaluates renal status, not diaphragm strength.",
+        "Correct. Serial FVC and NIF directly monitor respiratory muscle reserve.",
+        "Pupils remain normal until severe late hypoxia."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Neurocritical Care Nursing Reference"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q048",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-gi",
+      "topicId": "sbp-diagnostic",
+      "objective": "Identify the ascitic fluid neutrophil cutoff diagnosing Spontaneous Bacterial Peritonitis (SBP).",
+      "difficulty": "difficult",
+      "text": "In a cirrhotic patient with ascites and fever undergoing diagnostic paracentesis, which ascitic fluid absolute polymorphonuclear (PMN/neutrophil) count confirms Spontaneous Bacterial Peritonitis (SBP)?",
+      "options": [
+        "≥ 1,000 cells/mm³",
+        "≥ 100 cells/mm³",
+        "≥ 50 cells/mm³",
+        "≥ 250 cells/mm³"
+      ],
+      "answer": 3,
+      "rationale": "PMN count ≥250 cells/mm³ in ascitic fluid establishes SBP even before culture results return, requiring empiric IV 3rd-generation cephalosporin (e.g., cefotaxime) plus IV albumin.",
+      "optionRationales": [
+        "Waiting for ≥1,000 misses earlier life-threatening SBP cases.",
+        "100 cells/mm³ is below the cutoff.",
+        "50 cells/mm³ is below the diagnostic cutoff.",
+        "Correct. Ascitic PMN ≥250/mm³ confirms SBP."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "AASLD Ascites & SBP Practice Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q049",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-dosage",
+      "topicId": "peds-ceftriaxone-calc",
+      "objective": "Calculate a divided pediatric IV antibiotic volume accurately.",
+      "difficulty": "medium",
+      "text": "Ceftriaxone is ordered at 50 mg/kg/day divided every 12 hours (two equal doses) for an 18 kg child. The reconstituted vial concentration is 100 mg/mL. How many mL should be given per SINGLE dose?",
+      "options": [
+        "4.50 mL",
+        "9.00 mL",
+        "2.25 mL",
+        "6.00 mL"
+      ],
+      "answer": 0,
+      "rationale": "Daily dose = 50 × 18 = 900 mg/day. Single Q12H dose = 900 ÷ 2 = 450 mg. Volume = 450 ÷ 100 mg/mL = 4.50 mL.",
+      "optionRationales": [
+        "Correct. 450 mg per dose ÷ 100 mg/mL = 4.50 mL.",
+        "9.00 mL delivers the entire daily dose (900 mg) at once.",
+        "2.25 mL delivers only 225 mg.",
+        "6.00 mL delivers 600 mg."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Original pediatric dosage calculation verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q050",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-burns",
+      "topicId": "modified-brooke",
+      "objective": "Calculate initial 8-hour burn resuscitation using the Modified Brooke formula.",
+      "difficulty": "difficult",
+      "text": "Using the Modified Brooke / modern ABA consensus formula (2 mL × kg × %TBSA) for an 80 kg adult with 25% TBSA burns, how much crystalloid should be infused during the FIRST 8 hours?",
+      "options": [
+        "2,000 mL",
+        "3,000 mL",
+        "4,000 mL",
+        "1,000 mL"
+      ],
+      "answer": 0,
+      "rationale": "Total 24-hr volume = 2 × 80 × 25 = 4,000 mL. First 8 hours = half of total = 2,000 mL (titrated thereafter to urine output 0.5 mL/kg/hr).",
+      "optionRationales": [
+        "Correct. Half of 4,000 mL = 2,000 mL in the first 8 hours.",
+        "3,000 mL exceeds half the 24-hr calculation.",
+        "4,000 mL is the full 24-hr volume.",
+        "1,000 mL is one-quarter of the 24-hr total."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "ABA Burn Resuscitation Consensus (2 mL/kg/%TBSA); verified programmatically"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q051",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-cardiac",
+      "topicId": "amiodarone-toxicity",
+      "objective": "Identify the classic multi-organ surveillance labs required for chronic amiodarone therapy.",
+      "difficulty": "difficult",
+      "text": "Before and during long-term oral amiodarone therapy for recurrent ventricular tachycardia, which trio of organ systems requires routine baseline and periodic toxicity monitoring?",
+      "options": [
+        "Thyroid, lungs (PFTs/CXR), and liver (LFTs)",
+        "Bone marrow only",
+        "Pancreas, prostate, and spleen",
+        "Adrenal medulla and parathyroids"
+      ],
+      "answer": 0,
+      "rationale": "Amiodarone contains iodine and accumulates in lipid-rich organs, risking hypo/hyperthyroidism, potentially fatal pulmonary fibrosis, and hepatotoxicity (plus corneal microdeposits and blue-gray skin).",
+      "optionRationales": [
+        "Correct. Monitor TSH, LFTs, and baseline/symptom-guided pulmonary function.",
+        "Amiodarone is not primarily myelosuppressive.",
+        "Not the classic amiodarone surveillance triad.",
+        "Adrenal/parathyroid monitoring is not the core amiodarone panel."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Clinical Pharmacology & Cardiology Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q052",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-safety",
+      "topicId": "ace-arb-spironolactone",
+      "objective": "Recognize additive hyperkalemia risk from combined RAAS blockade and potassium-sparing diuretics.",
+      "difficulty": "medium",
+      "text": "A patient with heart failure takes lisinopril (ACE inhibitor) plus spironolactone (aldosterone antagonist) and starts using a 'salt substitute' containing potassium chloride. Which life-threatening abnormality should the nurse anticipate?",
+      "options": [
+        "Severe hyperkalemia",
+        "Profound hypoglycemia",
+        "Severe hypokalemia",
+        "Metabolic alkalosis"
+      ],
+      "answer": 0,
+      "rationale": "Both ACE inhibitors and spironolactone reduce renal potassium excretion via aldosterone suppression; adding KCl salt substitutes creates dangerous additive hyperkalemia.",
+      "optionRationales": [
+        "Correct. Combined RAAS inhibition + KCl substitute risks lethal hyperkalemia.",
+        "Not a classic electrolyte effect here.",
+        "All three agents elevate, not lower, serum potassium.",
+        "Hyperkalemia typically pairs with mild metabolic acidosis, not alkalosis."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Clinical Pharmacology & Heart Failure Safety"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q053",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-hematology",
+      "topicId": "hit-diagnosis",
+      "objective": "Recognize Heparin-Induced Thrombocytopenia (HIT) and immediate management.",
+      "difficulty": "difficult",
+      "text": "Seven days after initiating unfractionated heparin for DVT prophylaxis, a patient's platelet count falls abruptly by >50% (from 260,000 to 110,000/mm³) and a new proximal vein thrombosis develops. What is the immediate priority action?",
+      "options": [
+        "Give a prophylactic platelet transfusion routinely",
+        "Stop ALL heparin products immediately (including flushes) and start a non-heparin direct thrombin inhibitor per order",
+        "Switch immediately to warfarin alone without bridging",
+        "Double the heparin infusion immediately"
+      ],
+      "answer": 1,
+      "rationale": "HIT is an immune-mediated prothrombotic crisis (antibodies against PF4–heparin complexes). Stop ALL heparin immediately (even line flushes), avoid routine platelets, and substitute a non-heparin anticoagulant (e.g., argatroban, bivalirudin, fondaparinux).",
+      "optionRationales": [
+        "Platelet transfusions can fuel thrombosis in HIT unless life-threatening bleeding occurs.",
+        "Correct. Discontinue all heparin and switch to a non-heparin anticoagulant.",
+        "Early warfarin without non-heparin coverage causes venous limb gangrene.",
+        "More heparin triggers catastrophic arterial/venous thrombosis."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "ASH Clinical Practice Guidelines on HIT"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q054",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-antibiotics",
+      "topicId": "carbapenem-seizure",
+      "objective": "Identify the beta-lactam antibiotic class carrying elevated CNS seizure risk in renal impairment.",
+      "difficulty": "difficult",
+      "text": "Which intravenous carbapenem antibiotic carries a well-known heightened risk of lowering the seizure threshold, especially if not dose-adjusted in patients with renal insufficiency?",
+      "options": [
+        "Imipenem–cilastatin",
+        "Azithromycin",
+        "Doxycycline",
+        "Clindamycin"
+      ],
+      "answer": 0,
+      "rationale": "Imipenem–cilastatin binds GABA-A receptors in the CNS, raising seizure risk at high serum levels (e.g., unadjusted renal failure or prior CNS lesions); meropenem carries lower risk.",
+      "optionRationales": [
+        "Correct. Imipenem–cilastatin requires renal dose adjustment to reduce seizure risk.",
+        "Azithromycin is a macrolide associated with QT prolongation.",
+        "Doxycycline is a tetracycline causing photosensitivity and pill esophagitis.",
+        "Clindamycin is a lincosamide associated with C. difficile colitis."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Antimicrobial Pharmacology Reference"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q055",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-cardiac",
+      "topicId": "torsades-magnesium",
+      "objective": "Select the immediate first-line IV drug for polymorphic VT (Torsades de Pointes).",
+      "difficulty": "difficult",
+      "text": "A patient with prolonged QT interval (QTc 560 ms) develops recurrent runs of polymorphic ventricular tachycardia twisting around the baseline (Torsades de Pointes). What is the FIRST-line intravenous drug therapy (if patient is conscious/pulsed between runs)?",
+      "options": [
+        "IV haloperidol",
+        "IV magnesium sulphate 1–2 g",
+        "IV lidocaine only",
+        "IV amiodarone bolus immediately"
+      ],
+      "answer": 1,
+      "rationale": "IV magnesium sulphate stabilizes myocardial membrane repolarization and is first-line therapy for Torsades de Pointes—even when serum magnesium is normal. Defibrillate immediately if pulseless.",
+      "optionRationales": [
+        "Haloperidol markedly prolongs QT interval and triggers Torsades.",
+        "Correct. IV magnesium sulphate is the specific first-line treatment for Torsades de Pointes.",
+        "Lidocaine is not first-line for Torsades.",
+        "Amiodarone itself prolongs the QT interval and can worsen Torsades."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "AHA ACLS Guidelines – Polymorphic VT / Torsades"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q056",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-respiratory",
+      "topicId": "tension-vs-hemothorax",
+      "objective": "Differentiate massive hemothorax from tension pneumothorax by percussion note.",
+      "difficulty": "medium",
+      "text": "On bedside chest examination after penetrating trauma, which finding differentiates a MASSIVE HEMOTHORAX from a tension pneumothorax on the affected side?",
+      "options": [
+        "Tachycardia",
+        "Absent breath sounds",
+        "Severe hypotension",
+        "Dullness to percussion (blood) rather than hyperresonance (air)"
+      ],
+      "answer": 3,
+      "rationale": "Both produce shock and absent ipsilateral breath sounds; fluid (blood) produces DULLNESS to percussion, whereas trapped air produces HYPERRESONANCE.",
+      "optionRationales": [
+        "Both cause compensatory tachycardia.",
+        "Both conditions reduce/abolish breath sounds on the affected side.",
+        "Both can cause shock/hypotension.",
+        "Correct. Dullness to percussion confirms fluid/blood (hemothorax); hyperresonance confirms air."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "ATLS Trauma Assessment Principles"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q057",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-endocrine",
+      "topicId": "propylthiouracil-pregnancy",
+      "objective": "Select the preferred antithyroid agent during the FIRST trimester of pregnancy.",
+      "difficulty": "difficult",
+      "text": "Why is propylthiouracil (PTU) preferred over methimazole specifically during the FIRST trimester of pregnancy for maternal Graves' hyperthyroidism?",
+      "options": [
+        "PTU never crosses the placenta at all",
+        "PTU causes permanent maternal hypothyroidism instantly",
+        "Methimazole carries a higher risk of embryopathy (aplasia cutis, choanal/esophageal atresia) during first-trimester organogenesis",
+        "Methimazole is purely an oral contraceptive"
+      ],
+      "answer": 2,
+      "rationale": "Guidelines favor PTU in the 1st trimester to avoid methimazole embryopathy, then often switching to methimazole in the 2nd/3rd trimester to limit PTU's maternal hepatotoxicity risk.",
+      "optionRationales": [
+        "Both drugs cross the placenta to some extent.",
+        "Goal is euthyroidism, not sudden maternal hypothyroidism.",
+        "Correct. PTU avoids methimazole-associated 1st-trimester teratogenicity.",
+        "Methimazole is a thioamide antithyroid drug."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "American Thyroid Association (ATA) Pregnancy Guidelines"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q058",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-neuro",
+      "topicId": "parkinson-levodopa",
+      "objective": "Explain why carbidopa is co-formulated with levodopa in Parkinson's therapy.",
+      "difficulty": "medium",
+      "text": "What is the exact pharmacological purpose of combining carbidopa with levodopa (Sinemet) for treating Parkinson's disease?",
+      "options": [
+        "Carbidopa crosses the blood–brain barrier to directly stimulate dopamine receptors",
+        "Carbidopa cures substantia nigra degeneration",
+        "Carbidopa blocks acetylcholine in the gut",
+        "Carbidopa inhibits peripheral dopa decarboxylase, allowing more levodopa to reach the brain and reducing peripheral nausea/arrhythmias"
+      ],
+      "answer": 3,
+      "rationale": "Carbidopa cannot cross the blood–brain barrier; it blocks peripheral conversion of levodopa to dopamine, drastically cutting peripheral GI/cardiac side effects and boosting CNS levodopa delivery.",
+      "optionRationales": [
+        "Carbidopa does NOT cross the blood–brain barrier.",
+        "Levodopa/carbidopa manages symptoms, not neuronal cure.",
+        "Not an anticholinergic drug.",
+        "Correct. Peripheral decarboxylase inhibition maximizes CNS delivery and lowers nausea."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Clinical Pharmacology – Neurologic Agents"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q059",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "msn-gi",
+      "topicId": "boerhaave-syndrome",
+      "objective": "Recognize Mackler's triad indicating spontaneous esophageal rupture.",
+      "difficulty": "difficult",
+      "text": "Following violent, forceful vomiting, a patient develops excruciating retrosternal chest pain radiating to the back, subcutaneous emphysema (crepitus) over the neck, and left pleural effusion. Which surgical emergency is suspected?",
+      "options": [
+        "Acute viral pharyngitis",
+        "Simple heartburn (GERD)",
+        "Boerhaave syndrome (spontaneous full-thickness esophageal rupture)",
+        "Achalasia cardia"
+      ],
+      "answer": 2,
+      "rationale": "Violent retching causing a full-thickness tear in the distal esophagus allows air/gastric contents into the mediastinum (subcutaneous emphysema + mediastinitis), demanding emergent surgical repair.",
+      "optionRationales": [
+        "Pharyngitis does not cause neck crepitus or acute shock.",
+        "GERD never produces subcutaneous emphysema.",
+        "Correct. Mackler's triad (vomiting, chest pain, subcutaneous emphysema) defines Boerhaave syndrome.",
+        "Achalasia causes chronic dysphagia, not acute perforation."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Thoracic/Surgical Emergency Reference"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q060",
+      "sectionId": "sec-3-msn-pharmacology",
+      "chapterId": "pharm-toxicology",
+      "topicId": "digoxin-fab",
+      "objective": "Select the definitive antidote for life-threatening digoxin toxicity with hyperkalemia.",
+      "difficulty": "difficult",
+      "text": "A patient with intentional digoxin overdose presents with ventricular arrhythmias, confusion, visual yellow-green halos (xanthopsia), and serum K⁺ of 6.4 mEq/L. Which definitive antidote neutralizes free serum digoxin?",
+      "options": [
+        "Oral activated charcoal alone",
+        "Digoxin-specific antibody fragments (Digoxin Immune Fab)",
+        "IV calcium gluconate as sole cure",
+        "IV sodium nitroprusside"
+      ],
+      "answer": 1,
+      "rationale": "Digoxin Immune Fab directly binds free circulating digoxin to form inactive complexes excreted renally, rapidly reversing life-threatening arrhythmias and hyperkalemia.",
+      "optionRationales": [
+        "Charcoal alone cannot reverse systemic arrhythmias or hyperkalemia.",
+        "Correct. Digoxin Immune Fab is the definitive life-saving antidote.",
+        "IV calcium is historically approached with caution/avoided as sole cure in severe digoxin toxicity.",
+        "Nitroprusside treats hypertension, not digoxin poisoning."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "Standard Clinical Toxicology – Cardiac Glycosides"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q061",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-high-risk",
+      "topicId": "amniotic-fluid-embolism",
+      "objective": "Recognize the sudden catastrophic triad of Amniotic Fluid Embolism (AFE).",
+      "difficulty": "difficult",
+      "text": "During active labour, a multiparous woman suddenly develops profound hypoxia, cardiovascular collapse, seizures, and rapid-onset Disseminated Intravascular Coagulation (DIC). Which rare obstetric catastrophe is most likely?",
+      "options": [
+        "Supine hypotensive syndrome",
+        "Mild iron-deficiency anemia",
+        "Normal transition phase of labour",
+        "Amniotic fluid embolism (anaphylactoid syndrome of pregnancy)"
+      ],
+      "answer": 3,
+      "rationale": "Amniotic fluid entering maternal circulation triggers sudden anaphylactoid cardiopulmonary collapse, acute hypoxia, and severe consumptive coagulopathy (DIC) requiring immediate aggressive resuscitation and massive transfusion.",
+      "optionRationales": [
+        "Supine hypotension resolves simply by turning left lateral and does not cause DIC.",
+        "Anemia does not trigger sudden DIC.",
+        "Transition causes intense discomfort, never sudden collapse and DIC.",
+        "Correct. Sudden hypoxia + collapse + DIC during labour strongly suggests amniotic fluid embolism."
+      ],
+      "reviewed": false,
+      "source": {
+        "kind": "original",
+        "reference": "ACOG / SMFM Amniotic Fluid Embolism Consensus"
+      },
+      "examProfiles": [
+        "norcet-preliminary"
+      ],
+      "purpose": "mock",
+      "mockId": "norcet-preliminary-mock-04"
+    },
+    {
+      "id": "norcet-pre-m04-q062",
+      "sectionId": "sec-4-obg-pediatrics",
+      "chapterId": "obg-high-risk",
+      "topicId": "placental-abruption-dic",
+      "objective": "Identify the classic maternal coagulopathy complicating severe placental abruption.",
+      "difficulty": "difficult",
+      "text": "A 34-week 
+ Preview shows the beginning of the file. Download it to see the rest. 
+Difficulty mix: 1 easy, 40 medium, 59 difficult (Winter's formula, FENa, corrected Na⁺, norepinephrine mcg/kg/min, HIT, Torsades, AFE, CCHD, ODS, PPHN, SBP, PPV, NNT, OR 95% CI, Mann–Whitney U).
+
+Deduplication check (Mocks 1–4 = 400 total questions): 400 / 400 unique IDs and 400 / 400 unique stems (Mocks 1 & 2 excluded from reuse). Only 3 aptitude questions shared generic prompt templates (number series q017 and compound interest vs CI−SI m02-q012 / m04-q011), each with different numbers and answers. All math/dosage calculations—including the PULSE → QVMTF cipher on Q19—were verified programmatically.
+
+JustMockAI 6-Level Difficulty Coverage (so far):
+
+L1: Very Easy — remaining (Mock 5)
+
+L2: Easy — remaining (Mock 6)
+
+L3: Moderate — completed (Mock 1, Mock 3)
+
+L4: Hard — completed (Mock 2)
+
+L5: Very Hard — completed (Mock 4)
+
+L6: Expert — remaining (Mock 7)
+
+Reply to generate Mock 5 (L1: Very Easy), Mock 6 (L2: Easy), and Mock 7 (L6: Expert) next to complete the full 6-level suite.
